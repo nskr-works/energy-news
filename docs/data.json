@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T22:42+09:00",
+ "updated_at": "2026-11-30T01:28+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -153,6 +153,22 @@
    "published": "2026-11-29T13:28+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "O&M・保守"
+  },
+  {
+   "id": "d0670c127c8e9dcf",
+   "title": "屋上太陽光発電パネルの設置：蓄電池は必要か？",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSUxNa3NCekFJRGgxbGVkVkE5cTZqYzJkZEhfRldhVnVCM3hIQ3ZzcUxSWWg2X0s3dGwzdUc3RkVEV2FaMVJDMHpEanp3Z0dXSzdyYnF3T3hjOXJxNnhfM0p5ZXdQMldaVUVyWlBuSWpiWmdaRlVQbjNObVcwdWFUZU5R?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "屋上太陽光発電パネルの設置：蓄電池は必要か？ Vietnam.vn",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-11-29T10:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他",
+   "storage_topic": "その他"
   },
   {
    "id": "af8b1b79106e0898",
@@ -837,6 +853,20 @@
    "published": "2026-11-27T17:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "storage_topic": "家庭用"
+  },
+  {
+   "id": "8faf907a87fc00e8",
+   "title": "オリーブ畑の伝統守れ メガソーラーに農民反発 スペイン、再エネ推進",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04Z2dfcF9xSklGMk03MERfTmNmMlVxcXRUaGhsaF9zWFVKNzZ0aE9ZRVdtVTJ6MmxJalJ5dEV5TXAyZWx2cWFFWk5uLXg0RTJKcWc?oc=5",
+   "source": "山陽新聞",
+   "summary": "オリーブ畑の伝統守れ メガソーラーに農民反発 スペイン、再エネ推進 山陽新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-11-27T17:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
   },
   {
    "id": "94a0dbf25a48aaa3",
@@ -43049,35 +43079,6 @@
    "published": "2026-10-06T12:00+09:00",
    "via": "SOLAR JOURNAL",
    "topic": "海外"
-  },
-  {
-   "id": "a98b6f8204a7e172",
-   "title": "プレスリリース：ソアー、OPERA Solutions社とペロブスカイト太陽電池などの共同試作を実施（PR TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pR3JndGNNZTlVdXNHal8tR0pQRzAtWWpCemFrdlQ1WGoyUjRyVjR6eEJkb0lZNWg3M3VZSUJTRHpPT0VpMjBhNXd6QVNjZzdiMm5GS2IyRUcxcV9HNlJjWXA4dTh5aHB2?oc=5",
-   "source": "毎日新聞",
-   "summary": "プレスリリース：ソアー、OPERA Solutions社とペロブスカイト太陽電池などの共同試作を実施（PR TIMES） 毎日新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T11:53+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "064b99d8c9802085",
-   "title": "次世代太陽電池の施工に関する実証実験を開始_東光電気工事",
-   "link": "https://prtimes.jp/main/html/rd/p/000000009.000184331.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[東光電気工事株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/184331/9/184331-9-c5150116436ae772b56804e6b97fcf7e-1408x940.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&amp...",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-06T11:40+09:00",
-   "company": "東光電気工事株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "topic": "次世代技術"
   }
  ]
 }
