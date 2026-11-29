@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:21+09:00",
+ "updated_at": "2026-11-29T11:36+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,50 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "af8b1b79106e0898",
+   "title": "和歌山の山林メガソーラー、ドローン映像で森林破壊の実態露呈",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CcTE3VnBEUFAyMFlEbC1DcHMxRFNPdG1MZ2Z3TGdRVXZBR29nMmxnUVFqUE05YS05dVVCU3M0NE84SmtLTEFGbEd0d2V2bUVkaE0zUEw5TQ?oc=5",
+   "source": "X",
+   "summary": "和歌山の山林メガソーラー、ドローン映像で森林破壊の実態露呈 X",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-11-29T10:23+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "45fa05e5a841b12f",
+   "title": "日中に太陽光発電で蓄電し、夜間に利用する：太陽光発電蓄電池は数十億ドル規模のビジネスチャンスを秘めている。",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1M0YXVMVS1Yb0g0MEFCUVlPUWtqODhTb2N0dXdsZ0phT2JSRFVpZkFjUG9XYVU5b1pwamVMaHQ5U3lYZk4yYnk4QjB6OHlzZlZiNkNXU0NCVHRqNFdBcnE2NWF4QTZ6MksyY3l3akk5R0xsRXN5VGhpLUJ0d3g5T0N5MUhuRFBXM1N6LThiT2U0eTFYWHBHaUZvb052aGRISGhIQUlLSWNrM2plcEE?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "日中に太陽光発電で蓄電し、夜間に利用する：太陽光発電蓄電池は数十億ドル規模のビジネスチャンスを秘めている。 Vietnam.vn",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-11-29T01:32+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "6b0301b5f39ffaac",
+   "title": "KNホールディングスは、ダクラク省で総額76億6100万ベトナムドンを超える浮体式太陽光発電所プロジェクトの建設を開始した。",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU9OS25qdjU4RktLdWhwT1hkVlJ3TVdGeVNCOVJscFNGLXgtUS1yeWwwVk45ckk1T2hPenRIbHhESzJIRnNZb19TaHRtTmp0ZXBtRTVLemFCaTJ2ZGZLUHJVcGg5d1RuU1BmRzkzMndSb19pS0xXb1BLT2hBR3cxbGhVUi10aHppR2tqYUpJcW1pdUcySUxFeWlPQkFyb2ozeWtZYTk5ZUduZHpBS2c?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "KNホールディングスは、ダクラク省で総額76億6100万ベトナムドンを超える浮体式太陽光発電所プロジェクトの建設を開始した。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-11-29T00:10+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
+  },
   {
    "id": "072cdbffb6f44dd9",
    "title": "ENEOS Powerの特別高圧蓄電所向け系統用蓄電システムを受注",
@@ -1374,6 +1418,20 @@
    "published": "2026-11-27T04:00+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "トラブル・地域"
+  },
+  {
+   "id": "635b82fce100cd10",
+   "title": "太陽光発電用シリコンウェハ市場の規模と成長に関するレポート（2026年～2035年）",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMk1NZHFvemdza0E1V1VtMWxENDZUMllTcTdnZFRGLVg0RTlxcDJJeHB3eDhqTHBMM2ttRHFLbkh2X3VtUDFMOU4wZlJRb0NXSGVwZ3VCaXVXNFc4Q3RzMzhBd01uTVdiTGNPM0stWDVFeTZRYm5zSWNRMWRWLWlIbkVMSGFjZXNaanlRQUZFdXowemk5SEZnMUppRkx1SHNGcVRlcGJYQkdRMzdSMERRNVR2ZS1FaWw3aXlGWUlfX0NZZ1hmR3RsamNCMm4xWmZ2OUZPNEV3SjdRZ2hKOFFlRU5kQ0xoSXp6VXRleEVVNFFOYVFjbXhNUVdZakxJZGdZMjVGMzVBV091UQ?oc=5",
+   "source": "SNS Insider",
+   "summary": "太陽光発電用シリコンウェハ市場の規模と成長に関するレポート（2026年～2035年） SNS Insider",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-11-27T03:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
   },
   {
    "id": "841d9a17547238b6",
@@ -3146,6 +3204,21 @@
    "via": "PR TIMES（太陽光）",
    "topic": "発電所・開発",
    "company": "株式会社グッド・エナジー"
+  },
+  {
+   "id": "099e46cf9e60f406",
+   "title": "マキシオンの先進技術と特許をTCLグループが継承。M-IBCは、マキシオン製品に加え、2027年よりTCL製住宅用太陽光パネルの取扱いを開始予定",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pdjVnMDhwS3M4Z1pXendVS0JTSWNLalhBUHlkX1NGcmpRZXRBOEtLaWY2UTlvN0xtZGpiYlRJNXFTejlpQXRKTXd0RXFXUG9CZnJqekpTMlVfcm1PX0UxNFBia2dFaWtzeXc?oc=5",
+   "source": "PR TIMES",
+   "summary": "マキシオンの先進技術と特許をTCLグループが継承。M-IBCは、マキシオン製品に加え、2027年よりTCL製住宅用太陽光パネルの取扱いを開始予定 PR TIMES",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-11-25T10:00+09:00",
+   "via": "PR TIMES（太陽光）",
+   "topic": "住宅・自家消費",
+   "company": "M-IBC株式会社"
   },
   {
    "id": "da9b39423226eddd",
@@ -43002,76 +43075,6 @@
    "published": "2026-10-06T07:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "次世代技術"
-  },
-  {
-   "id": "8114a48e1d99dc52",
-   "title": "鶏舎の屋根上にフレキシブル太陽電池を導入、OKIクロステックが山口県で",
-   "link": "https://www.itmedia.co.jp/smartjapan/articles/2610/06/news010.html",
-   "source": "スマートジャパン",
-   "summary": "OKIクロステックは2026年9月30日、出雲ファーム（山口県山口市）が保有する鶏舎に軽量なフレキシブル太陽光発電システムを納入し、同月から運用を開始したと発表した。",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T07:00+09:00",
-   "via": "スマートジャパン",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "4b1ae15746a6de8d",
-   "title": "期待のペロブスカイト太陽電池､積水化学の開発者が語る商用化の道筋､｢2030年度以降大規模生産し､ビジネスとして自立｣",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95UktyLVc2d3BLbGV1Y0xfS0lFSlFlRDAzeGFOQ2dBUlRxcEMzSFRYbVowb2g0YjE3VHpsRlFMdnJpZ1JMNk5UOGY0NW13RVVENVRRMEw4OFZESlprR2JJ?oc=5",
-   "source": "東洋経済オンライン",
-   "summary": "期待のペロブスカイト太陽電池､積水化学の開発者が語る商用化の道筋､｢2030年度以降大規模生産し､ビジネスとして自立｣ 東洋経済オンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T06:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "e604e62c6a314c04",
-   "title": "「ペロブスカイト太陽電池」量産…エネコートテクノロジーズ、100億円超投資で初工場",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5aNTJlV21mdTRNTWtTM1EyRDJxRVA4empKRXAtZUlielNvR05SSVc4V1J3a3dkX3AzUGRhZ05QdXhBQQ?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "「ペロブスカイト太陽電池」量産…エネコートテクノロジーズ、100億円超投資で初工場 ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T06:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "9863da046fda0d6f",
-   "title": "住商、インドで大規模再エネ／蓄電池併設し常時供給",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pRWF2Qks0OVNSY0hSUkR3ZEZyRklDMmQyUHBocGJxWVZNenF1R3FwV3hGampFOGV6SWl3QmpWT0FNMDZTdEloOXlVVElpN2xWcFl4N1lUTQ?oc=5",
-   "source": "電気新聞ウェブサイト",
-   "summary": "住商、インドで大規模再エネ／蓄電池併設し常時供給 – 電気新聞ウェブサイト",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-06T06:00+09:00",
-   "via": "電気新聞",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "d518edb49b3b2bb1",
-   "title": "テス・エンジ、太陽光遠隔監視の安全性強化／脅威検知で通信を遮断",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKTS1teG5YSmZwX0lLeVMxTmVwX2tsZTZscENHZks4YzhnY0p6ZUl2SnBNMy1KZ242VldHLWFneVBNdlJHbUxCRjItS1k2SHpTVVpKVndfNA?oc=5",
-   "source": "電気新聞ウェブサイト",
-   "summary": "テス・エンジ、太陽光遠隔監視の安全性強化／脅威検知で通信を遮断 – 電気新聞ウェブサイト",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T06:00+09:00",
-   "via": "電気新聞",
-   "topic": "O&M・保守"
   }
  ]
 }
