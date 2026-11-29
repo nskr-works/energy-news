@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T16:17+09:00",
+ "updated_at": "2026-11-29T18:25+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -33,7 +33,6 @@
    "published": "2026-11-29T14:40+09:00",
    "company": "エコダ",
    "via": "PR TIMES 新着（直接）",
-   "pending_notify": true,
    "topic": "政策・制度",
    "storage_topic": "家庭用"
   },
@@ -2599,6 +2598,21 @@
    "published": "2026-11-25T23:05+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "市場・企業"
+  },
+  {
+   "id": "130c2ae11e663964",
+   "title": "「蓄電所の市場ノート」に毎朝更新の速報を追加 需給調整市場の一次調整力は2026年10月に応札倍率145.9%・平均落札価格3.22円",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000195288.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、蓄電所（系統用蓄電池）の市場の数字をまとめる「蓄電所の市場ノート」に、公表データを毎朝取り直す「速報」を加え、毎月1日に出す「月号...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-11-25T22:10+09:00",
+   "company": "サイエンスエックス株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "storage_topic": "その他"
   },
   {
    "id": "9d8fb950842bd9da",
@@ -43066,20 +43080,6 @@
    "published": "2026-10-06T07:51+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "次世代技術"
-  },
-  {
-   "id": "ba086bc0c75ce723",
-   "title": "FIT/FIP制度で支援を重点化する太陽光発電、温対法・農山漁村再エネ法の認定事業を対象に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UbVVSZHRBYVJpWDBpelNGcXV3TzNwMHBYMXJTSDRTS3N6R0tHR0tEbE9xOThEbXY4VF96WW9OdWRNd1RiRDBmM3B5MnAyeHpJdEI4ZV83RzJXMTU0X05aSVZ1SFd4VDVlMEt2X1JwRFo3Y2Vq?oc=5",
-   "source": "itmedia.co.jp",
-   "summary": "FIT/FIP制度で支援を重点化する太陽光発電、温対法・農山漁村再エネ法の認定事業を対象に itmedia.co.jp",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T07:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
   }
  ]
 }
