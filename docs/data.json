@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T11:55+09:00",
+ "updated_at": "2026-11-30T17:08+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,86 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "7fcac039ad327a6b",
+   "title": "「太陽光発電所リパワープラットフォームサービス“リパワぷらす”」の本格提供を開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000083.000111866.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[NTTアノードエナジー株式会社] NTTアノードエナジー株式会社（本社：東京都港区、代表取締役社長：岸本照之、以下「NTTアノードエナジー」）と、エレビスタ株式会社（本社：東京都中央区、代表取締役社長：石野拓弥、以下「エレビスタ」）、株...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-11-30T16:41+09:00",
+   "company": "NTTアノードエナジー株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "92b283aafa681d42",
+   "title": "酒蔵の田んぼに立つ垂直型太陽光発電が、2026年度「ソーラーウィーク大賞」優秀賞を受賞。11月5日に東京で表彰式",
+   "link": "https://prtimes.jp/main/html/rd/p/000000003.000189435.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社splight] [画像1: https://prcdn.freetls.fastly.net/release_image/189435/3/189435-3-ce78d0b6353aed0b6d6d8d0ce37eed97-2400x1800.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-11-30T16:41+09:00",
+   "company": "株式会社splight",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "市場・企業"
+  },
+  {
+   "id": "6d778a644e7bc0d0",
+   "title": "使用済み太陽光パネルリユース活用の取り組みをセブン‐イレブンの新規出店店舗へ拡大",
+   "link": "https://prtimes.jp/main/html/rd/p/000001398.000155396.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社セブン‐イレブン・ジャパン] [画像: https://prcdn.freetls.fastly.net/release_image/155396/1398/155396-1398-734e8484e7683bdfd966dc12aa81c29d-820x461.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds.",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-11-30T16:41+09:00",
+   "company": "株式会社セブン‐イレブン・ジャパン",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "住宅・自家消費"
+  },
+  {
+   "id": "35f545dd095f58dd",
+   "title": "クラダシ、辻・本郷スマートアセットと共同で運営する「岐阜下呂蓄電所」と「埼玉滑川蓄電所」が稼働を開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000755.000014485.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社クラダシ] [画像1: https://prcdn.freetls.fastly.net/release_image/14485/755/14485-755-8efcd6231ac023e84e148554e60cac88-2834x584.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-11-30T16:41+09:00",
+   "company": "株式会社クラダシ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
+  {
+   "id": "3f7cceecf5f190e5",
+   "title": "Sustechがアグリゲーターを担う、クラダシ、辻・本郷スマートアセットが共同で運営する系統用蓄電所が埼玉にて本格運転開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000098.000092942.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社Sustech] 株式会社Sustech（東京都港区、代表取締役：丹野裕介・飯田祐一郎／以下、Sustech）は、株式会社クラダシ（本社：東京都品川区、代表取締役社長CEO：河村晃平、以下クラダシ）が辻・本郷スマートアセット株式会...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-11-30T16:15+09:00",
+   "company": "株式会社Sustech",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
   {
    "id": "ba4f4af5d0812e5e",
    "title": "TAOKE ENERGY、群馬県太田市の2MW高圧蓄電所が需給調整市場で運用開始",
@@ -43006,79 +43086,6 @@
    "published": "2026-10-07T05:00+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "e1708cea5f2735d1",
-   "title": "系統用蓄電池をはじめとする発電等設備の 迅速な系統連系に向けた対応について",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQm1COUo2M3luVW14aEdXVnEwVHNZT1I1TTFHQlpHY2tWcGZLbHdmc3VSU2dwSkhwakN5dkdkX05xc3d6SjQ5YnZWVTZNOGJyRDRLUm52OGdWSHZWM0xjU2hMVGpLcm9zS1F2MHpHOGxCOGNRbVdpWGlXYXdkR01HWl84TmI2Um9IdF9fUWU1aW54MkRJX0lGUUJtWFNJREFQV2laTg?oc=5",
-   "source": "経済産業省",
-   "summary": "系統用蓄電池をはじめとする発電等設備の 迅速な系統連系に向けた対応について 経済産業省",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-07T03:10+09:00",
-   "via": "経済産業省（Googleニュース経由）",
-   "storage_topic": "その他",
-   "company": ""
-  },
-  {
-   "id": "2f6233ef3abbeaca",
-   "title": "太陽光パネル火災に特化した黒い泡の消火剤 北九州市立大学 河野智謙 ｜バックナンバー：みどりをつなぐヒト｜テレビ東京",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEFvLWlWbVMwT0Rkb05sWHpzUk4wZVlYMGRTT0dwT3VuaV9xekFTTzk5Z0F5UmduWXFYb2ZfMWN6bkQ1TDBnamI5Q0ROMmJZM0duUmdxMmNMV055M3g1dURrQnNMQ3hCS3R6cUR1eDFoMTN0WTVCRU93M1Z4S29acGVVM05mWE5Vb1E?oc=5",
-   "source": "www.tv-tokyo.co.jp",
-   "summary": "太陽光パネル火災に特化した黒い泡の消火剤 北九州市立大学 河野智謙 ｜バックナンバー：みどりをつなぐヒト｜テレビ東京 www.tv-tokyo.co.jp",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T23:09+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "c105ce63b8542e32",
-   "title": "太陽光発電と蓄電システムを組み合わせた発電効率の最適化。",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qb1VrU1ZwcUtveTRHUzctbWVqemFqQTVEZWVqY2VpZnZRTmNFdzhnUmNjWWsxcTBnRDFQOWZ3QV9PYTVUTWxCRWQ1QWNuTjhHa0dHNVhCOU5HTUZZMDUySkZPT1dRclM4VHVmYW5hMjNZUWVvOEh5SUNVQzE3SGM?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "太陽光発電と蓄電システムを組み合わせた発電効率の最適化。 Vietnam.vn",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-06T22:27+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "995b3d7981ca94b4",
-   "title": "栗林商会、物流事業から系統蓄電へ事業領域拡大",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aS0FkemJEaUZJd3hKWEtNaWtBVVhPT1BiZzRlVGFCbGpCampSM0NhUFQwSW8tbXB3aHNEZXpoMEtXT2F2cnM0bTZ3?oc=5",
-   "source": "LOGISTICS TODAY",
-   "summary": "栗林商会、物流事業から系統蓄電へ事業領域拡大 LOGISTICS TODAY",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-06T19:52+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "1dd4ce298a973583",
-   "title": "ペロブスカイト太陽電池導入検討に着手 県有施設に向け知事 次世代の再生可能エネルギー",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11YTVsWEFfcFpUV0dUX2I3Y1NEcFBFOVQ1R1JnNzJwSENFbVhVMERFT19mUDRMZVUzajdMT0hKZmNpTTc0dGhGNGV0d0ZYSkpZSGNGVE9aWm1VS0pBS3c?oc=5",
-   "source": "福井新聞社",
-   "summary": "ペロブスカイト太陽電池導入検討に着手 県有施設に向け知事 次世代の再生可能エネルギー 福井新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-06T17:10+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
   }
  ]
 }
