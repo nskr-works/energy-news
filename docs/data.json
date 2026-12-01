@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T03:03+09:00",
+ "updated_at": "2026-12-02T08:01+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,64 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "876a35a2a9927a9d",
+   "title": "地域経済と電力システムを支える分散型エネルギー 共生を軸とする太陽光発電の新たな役割 太陽光発電協会系統技術部長 小出 直城",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Oc0UxYVJOMGo1R1RoWDRjcFVBWWpDVzdKZFFXVmh5TUN3aUtzVXl3ZmVEaVhBMEdLTlB2MzViMVB0RlFQaEdSczAycUs5SGV5am5ndDdvNWVVYURya0dBTEszTDBQRlluYXpmZ1I4NEpvYkJKM0tEQl93bw?oc=5",
+   "source": "環境新聞オンライン",
+   "summary": "地域経済と電力システムを支える分散型エネルギー 共生を軸とする太陽光発電の新たな役割 太陽光発電協会系統技術部長 小出 直城 環境新聞オンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-02T07:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "114392be5f9cc519",
+   "title": "系統用蓄電所の事業撤回へ要望 いわき市に守る会",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DUDFMUzBMa2t1SWxzendIZFpFTUtkaUctUUZPblFKT3J1cG5GYlRteWo3Z1A3STNnbmk5VGYyaFg2WjZ4RFdrTm54cGp5ajQ?oc=5",
+   "source": "福島民報デジタル",
+   "summary": "系統用蓄電所の事業撤回へ要望 いわき市に守る会 福島民報デジタル",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-02T05:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "e6fbc3f543a5fd7a",
+   "title": "編集者の視点 「メキシコで大型太陽光・蓄電池」",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYNEV6TnJYYlNud2xqR280el9makJtUUcxTnFfZlk2cTRBWXdKazc5ejhFMjZDRW5fNElkT3lGenRLQXhmb1dFS1FTdzI2V2JXdEZkSkpEZGNIdWdRdkNwdE9fME5UclQtX1cyY05Vbk83clJYRFV3?oc=5",
+   "source": "日本経済新聞",
+   "summary": "編集者の視点 「メキシコで大型太陽光・蓄電池」 日本経済新聞",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-02T05:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "topic": "その他",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "0139483047a4c6f6",
+   "title": "菊川・流通サービス 茶畑上にパネル設置 「ソーラー大賞」優秀賞受賞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkNVB1blBuQkg1dXZGTWU5eHY2NUZaT0l2Zm44ZmFtLVo2N0pmbXkzZmFJQXR4OWd2eDhZNVVTRkFEdC0wdUJwckZGSkpIQQ?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "summary": "菊川・流通サービス 茶畑上にパネル設置 「ソーラー大賞」優秀賞受賞 静岡新聞DIGITAL",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-02T05:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
   {
    "id": "8823be57d31bf38e",
    "title": "太陽光FIT・FIP制度、優先支援順位は屋根置き→カーポート 政府方針",
@@ -76,6 +134,20 @@
    "topic": "住宅・自家消費"
   },
   {
+   "id": "376fe419dfe9c133",
+   "title": "【日経解説】日本に勝ち筋は ペロブスカイト 東電･積水化協業",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81bGsySjd2VmJoRXFNZlM4bW5uN05LOVhFOXpiVDFqT1JoaldhR3Rua1FaeVNUdDBhbU52VzgzaXVVRXN3THJ5UjBaSXluTWwtZTNXd01vVjBBME1GZjhxeGllN0dfQkRl?oc=5",
+   "source": "テレ東BIZ",
+   "summary": "【日経解説】日本に勝ち筋は ペロブスカイト 東電･積水化協業 テレ東BIZ",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-01T21:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "9e260df48f93e21b",
    "title": "レスター＜3156＞、台湾の太陽光発電子会社を現地企業に譲渡",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQnJRMEEyMGNwdlI0U2N1N1dJYm9CaFNrZVYtWHN5UmVlNXRtMi1odGNQV1dOUjNvMUI3SjNONUl6UThOTkFndy10R280dndDYmx0d1VETk1YQ1pPWmtCMTBWU1pMZmE4SE43elMxQ0phT1VGYzlfNEpMamFlTVZsUlFlMy1CSTR2dllVUHIxcXJCOVhPaUF4NWNpQ005UHRBaGlXVU9KNG9JOUxwRzl0VlRVVkUwR3AtQ1ViNDFudHgzbkd6UjMweUxkbW80TFp2ZDViYU80d9IBhwFBVV95cUxObUNNdllxTDFObXRYblJYSm5yVjQ3RTdUVGdmUkxabmtQb0tkVXo3dlpxdmFHSDBxdXJVZ29Wb3l5Tm9ENEgycHZvY1U4dXUyaVFxMzZLdWc4NlQyTDFpdmpycEtKR0xoZjczejBFNnl1anl6RnhKZ1YwdV9jakFsTGw2eHk5aVU?oc=5",
@@ -115,6 +187,20 @@
    "type": "news",
    "published": "2026-12-01T20:32+09:00",
    "via": "Googleニュース「太陽光発電」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "10ed3bc065c34968",
+   "title": "【画像】ペロブスカイト太陽電池、東電ＨＤと積水化学が生産や販売で協業…量産し自治体や法人向けに",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43UEoxOFVXd1lfd2d6RkRQYTVZNWN5dlhSVlR0bTFXR1VzMDM5d1JXdUVqbjhncXFBRTVqUUJsMTJWVHcxX3hmM2dLeDh1TV9jQkFlWWdkdjB1aTVMZXVtQ2JPd0o1TTBEWDNaTDctVW1mQmJTalFmZTFjclo?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】ペロブスカイト太陽電池、東電ＨＤと積水化学が生産や販売で協業…量産し自治体や法人向けに ライブドアニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-01T20:32+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
   },
   {
@@ -160,6 +246,20 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他",
    "storage_topic": "その他"
+  },
+  {
+   "id": "18f8673f7e584aea",
+   "title": "【フィルム型ペロブスカイト太陽電池】積水ソーラーフィルム、東京電力ホールディングス、テプコカスタマーサービス、普及に向けたパートナーシップ協定締結",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPanhXU1ctbDZ6aHJPUHY4ZFF5RHNEQ1ZYVTBQalFwcldyQlhiM19EV3ZJVHdVejlland0V0t0MElTblZ2ZnJYNzRSZ1liNmJaOE5oRmZOODNFYWE0bFFKQXhOTVl1eWxNc1h0eG1lX3JWTkJuR0ZPVGczVXVKWW5MUGZnZXdyYlpNa3d5azdnN0o0SU1nOEs4bVJhODZBbU05VEhyOUwtQ0lkZDdJSklDNktuTElUZFlHX1JCTGpNelZzZllnRnBrXzhHbERwVGZhemtiRll2LU1aQ29XX2pIdk5YeXo5WG5ZQmpiYWJfOUVpX2dubHd3U1dEU0xLVTdJVTlVYWhsNndMdDhuTkN5VjhXLU1Td2FIeS1xdnN5aktLRVpDRFJ0YkM1ZEt2OEotMXMwUFVDc01kZ3ZyZ1hoaXRUbWcwRHZDd09TV3Fpb1pRT0FFZ1E?oc=5",
+   "source": "www.ctiweb.co.jp",
+   "summary": "【フィルム型ペロブスカイト太陽電池】積水ソーラーフィルム、東京電力ホールディングス、テプコカスタマーサービス、普及に向けたパートナーシップ協定締結 www.ctiweb.co.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-01T19:12+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
   },
   {
    "id": "a41dd3064cec332d",
@@ -232,6 +332,20 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "次世代技術",
    "company": "東京電力ホールディングス株式会社"
+  },
+  {
+   "id": "2f7550aed1970110",
+   "title": "【天方能源 FY2026 Q3 決算説明会】林辺43MW太陽光発電は来年全量系統連系へ、電子大手へ転供給で1kWh当たり5.5台湾ドル、年間売上寄与は2.8億台湾ドル超",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yNjREVmlvSlZTU0luRUhjMl82LTFkWkk5SWN1V2lBSU9ObmVXeDRXdktrS2RYTVpQOFVab0pxV0NOdzdueHU2andieDkzYTltTmtFRTY3MW13cm82bjQ3Wg?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "【天方能源 FY2026 Q3 決算説明会】林辺43MW太陽光発電は来年全量系統連系へ、電子大手へ転供給で1kWh当たり5.5台湾ドル、年間売上寄与は2.8億台湾ドル超 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-01T18:04+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
   },
   {
    "id": "aceea039c1c2195d",
@@ -885,6 +999,20 @@
    "topic": "政策・制度"
   },
   {
+   "id": "d00f9cca6c25ec9e",
+   "title": "「ペロブスカイト」なぜ日本発？ 東電と積水化学の協業で注目",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03UW5kWVJiZ1lOX0gwczlkUWtIVXVsdDdnN2t6TE1ZLS1qZHJXZmVRMW9pYVNvckZ5SzlzOWFxQi1hMF83NDA5Z01CTGtsZENmY2RkTnVjNW5JM0hTTDhuZ3ZOWlM?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "summary": "「ペロブスカイト」なぜ日本発？ 東電と積水化学の協業で注目 千葉テレビ放送株式会社",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-01T09:11+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "a5de1989b8885d43",
    "title": "積水化学工業－底堅い 東京電力と全国でペロブスカイト太陽電池 販売・施工へ協業＝日経(トレーダーズ・ウェブ)",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3RUcXRfU3hxVE53dTRlT2RyLUFud0c1WU9hLVBTd2tYLXB0b21QNVl2eHZiNXY5LUxjTVQzeVlHWUxORkVVRlFHRUlnS0JiMVRzaHVVNE9ZMmxLQ19aNXVNSG1xU2h5VjF4X2ptMTZrVGpOVUFGZF9aaWJZS0pYSkltX3A2VUk?oc=5",
@@ -967,6 +1095,20 @@
    "published": "2026-12-01T06:00+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "d34ef29b1038563d",
+   "title": "堺市が国内自治体初の「バーチャルPPA」を開始 堺区匠町の太陽光発電で年間846トンのCO₂削減見込む｜サカイタイムズ",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BYUN5X3FHLVdkZmhSZ1VsaTlOajNyNzJpUlRVZGdlQmY4RWVUWWRBazhLbl9PakQ2RU41Ri1LM3haLUdBeFB5WDh4aw?oc=5",
+   "source": "サカイタイムズ",
+   "summary": "堺市が国内自治体初の「バーチャルPPA」を開始 堺区匠町の太陽光発電で年間846トンのCO₂削減見込む｜サカイタイムズ サカイタイムズ",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-01T06:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
   },
   {
    "id": "b0bef5715d6499a7",
@@ -3239,6 +3381,21 @@
    "type": "release",
    "published": "2026-11-27T16:30+09:00",
    "via": "環境省",
+   "topic": "政策・制度",
+   "company": ""
+  },
+  {
+   "id": "15765a813b5363bb",
+   "title": "事業用太陽光発電における FIT/FIP制度の支援重点化について",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ0llS2pRTGxQUWtLeU5ZX0lRNkpRZWlpOEZYaFdVRlN0cERIVVVsdi1rYlVxYS03SThyaHoyUEltOHRYZDkzREpyMTI5TElOX1V0bnRYcU9WdV9Nb2k5VGV2dHpTSTVyX25LS1hlTVdZMFMwZ19lbHhnUXR4SjhaMjdJU3lHeUZfamJleDVKbw?oc=5",
+   "source": "経済産業省",
+   "summary": "事業用太陽光発電における FIT/FIP制度の支援重点化について 経済産業省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-11-27T16:30+09:00",
+   "via": "経済産業省（Googleニュース経由）",
    "topic": "政策・制度",
    "company": ""
   },
@@ -42911,162 +43068,6 @@
    "published": "2026-10-09T10:42+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
-  },
-  {
-   "id": "c407f855c39371e9",
-   "title": "（11月25日開催分）「フィルム型ペロブスカイト太陽電池」施工見学会開催案内について",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11enRWUGFxM1JLRTJMcjR3X2VnSnJHa3ZjNWw2VzBSc0JuSEZwb0xDYkMtNmtUWHdUWFVoalpkcE1mdUl1LXJ6TmZZeXBOLXVoaDgyX2JvTQ?oc=5",
-   "source": "滋賀県",
-   "summary": "（11月25日開催分）「フィルム型ペロブスカイト太陽電池」施工見学会開催案内について 滋賀県",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-09T10:31+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "725f11770de8f33b",
-   "title": "小矢部に系統用蓄電所／ヘキサ出力５０ＭＷ、北陸で初／ＥＰＣはしろくま電力",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Nby1WT215cEc5RUNxNUVReXBzUVVnRWdCdW1BMmxGQi1hMWxLODhCYmx2YkVwTmtVSG9IOXFBeXRvdVVxdEFVX2tnR0V3UkxrN3dFN180Ul9haVU?oc=5",
-   "source": "北陸工業新聞",
-   "summary": "小矢部に系統用蓄電所／ヘキサ出力５０ＭＷ、北陸で初／ＥＰＣはしろくま電力 北陸工業新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-09T10:10+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "41ac1201d822f6df",
-   "title": "【系統用蓄電池の複数案件を契約】複数拠点で開発を進め、順次引き渡しへ",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZbUJvaFdwYkQ4THFKeThQQ2NWZlowTGF3dlBNTkhxLUNkRGdmQzh1R1JsUFBPUmpBRUhzc0NKMWNmanMzbDNwTDVpSDR2ZE9IXzVSQUtRcEFINmhTSEhqTFVSNjRUV016VXc?oc=5",
-   "source": "PR TIMES",
-   "summary": "【系統用蓄電池の複数案件を契約】複数拠点で開発を進め、順次引き渡しへ PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-09T09:50+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "storage_topic": "その他",
-   "company": "サステナブルホールディングス株式会社"
-  },
-  {
-   "id": "e75ef3dcc0a86d57",
-   "title": "次世代型の提案も可 公共施設へ太陽光導入",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrYlNhQmVXaS1iTGNCSXdCSDVlUWNVbkFHVU5lenRnb1JrQl9mc1hQV2NabnA2NUx0SmhfTS1FSzFESmUydXdNMk13cHRFVWtvRmt0WVVZMTA?oc=5",
-   "source": "日本工業経済新聞社",
-   "summary": "次世代型の提案も可 公共施設へ太陽光導入 日本工業経済新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-09T09:29+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "ae17d71e64121ec8",
-   "title": "日本太陽エネルギー市場、2026～2035年のCAGR 8.54％で成長｜再生可能エネルギー政策・分散型電源・太陽光発電設備需要の拡大が市場成長を牽引",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQZmJiSldEeWFSODJKM3NxR0s4cGNNcVlZRnFlU0RjMnRNbHF1UzhhZmpmZ0F3QW14b296YjRKNEhqN190Skpva0pKNVlOaGc?oc=5",
-   "source": "Newscast.jp",
-   "summary": "日本太陽エネルギー市場、2026～2035年のCAGR 8.54％で成長｜再生可能エネルギー政策・分散型電源・太陽光発電設備需要の拡大が市場成長を牽引 Newscast.jp",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-09T09:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業",
-   "company": "株式会社レポートオーシャン"
-  },
-  {
-   "id": "8e8d0fc55b9b348f",
-   "title": "スマートエナジー、系統用蓄電池分野におけるアグリゲーション事業を受注",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HM0FIUXhMSHJLSC1EYnZCRWdzV0FJbmpFUm5IN09DYnNUd1gtWGNBblZsUmdqajNQY0RHTmJqRm1sZ1NKeVFPRnoxZ3Rhd01TdzY0NlZLRkNWWkU?oc=5",
-   "source": "朝日新聞",
-   "summary": "スマートエナジー、系統用蓄電池分野におけるアグリゲーション事業を受注 朝日新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-09T08:55+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "ffe4692a6014e07c",
-   "title": "大和エネルギー、系統用蓄電所のＥＰＣ事業に本格参入 第１号は50メガワット出力、容量１０９メガワット時",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ENFhGdmJfbW9IbE0tQWlTQ0xTV0NhQkl4M0ctNjhUY0hkRWsyV21nX0RqNGZrWVMwU2MycUNpRTZJOUI2V0ExUUFqNUhmRkJHdVhaeERWTW9uSmg5ZVppUWNLbE5GU0VoRTh6TDktWGs4ZlJJS0FXOUJ3QQ?oc=5",
-   "source": "環境新聞オンライン",
-   "summary": "大和エネルギー、系統用蓄電所のＥＰＣ事業に本格参入 第１号は50メガワット出力、容量１０９メガワット時 環境新聞オンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-09T07:48+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "9571be8d28c97a5a",
-   "title": "静岡市清水区の系統用蓄電所設置計画の中止決定",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sdjVFVXduc2JGUmdiNDNWRXFzRmNqaGhkZXBRbTZEWEktcVlkc1FsVGpQWXlhMzBkMDJROC1od0UtRVhQai1VLVJnaUlxdw?oc=5",
-   "source": "静岡新聞DIGITAL",
-   "summary": "静岡市清水区の系統用蓄電所設置計画の中止決定 静岡新聞DIGITAL",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-09T07:06+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "3323dee44b8999d3",
-   "title": "増える「太陽光ケーブル」盗難…SBI損保、対策サービスに付帯保険",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqemNDVHNmbU8xdU5nVXpCNkJGd0dxU3RjMzMtdk5yM2FYa2ZPbVAyYzR5N1RMbkFEdzI3VlRlSUJYRlF5aGdv?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "増える「太陽光ケーブル」盗難…SBI損保、対策サービスに付帯保険 ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-09T06:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "139ab96613cfd103",
-   "title": "太陽光発電所で銅線ケーブル窃盗 交際中の外国籍男女、生活費目当ての犯行か 4県で84件裏付け 茨城県警",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aOTN4WF9fVzZubWtDbmVLdm1oTy10Ui0tVkZ4WGdIdTVJRnpJZ3h0eVE2V1piQjhlNmRjWUtxMW1td0JCYnZ5NFhWV0gwWi1pVXVXblN4M2dCa3hZWHFUXzBhaGxKT25UVmJramRrM2hJOWJLOVJpUWlKTWZ4V00?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "太陽光発電所で銅線ケーブル窃盗 交際中の外国籍男女、生活費目当ての犯行か 4県で84件裏付け 茨城県警 Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-09T06:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "73f01e4367c06e03",
-   "title": "滋賀県の産業立地戦略「重点分野」に航空・宇宙など追加へ ペロブスカイト太陽電池など次世代産業後押し",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyX2lSRi1yQXJ3VHZ2bnBMaXBJS3RQM1h3UlkwWFpIV1MtRU9pQ1prejNqMksyUDc3OHZOVFZvSVh1RGV1ZG5qMGROY1BkRFUzRE43U0RPOU0?oc=5",
-   "source": "京都新聞デジタル",
-   "summary": "滋賀県の産業立地戦略「重点分野」に航空・宇宙など追加へ ペロブスカイト太陽電池など次世代産業後押し 京都新聞デジタル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-09T05:54+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
   }
  ]
 }
