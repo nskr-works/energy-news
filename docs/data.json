@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T11:31+09:00",
+ "updated_at": "2026-12-04T12:14+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,20 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "f0eeab02370d1bb8",
+   "title": "敷地内に大量の廃棄物 二本松市のメガソーラー 工事を請け負った業者に福島県が行政指導：ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZcEpqSHpHVkljLUJaLTdfbEdNMkw4eDNnbGdjeXhqOHh4N3RMZzluUWtPaC05STlNa0lWN3E2S2U2TUE2QndwVXdiZk5pUkE5V3B5Sm5lMDN5NVNXLXpPRVR1ZnZOdzgwa2dHRHNZeld2UkZnMTdqV2h3?oc=5",
+   "source": "FTV 福島テレビ",
+   "summary": "敷地内に大量の廃棄物 二本松市のメガソーラー 工事を請け負った業者に福島県が行政指導：ニュース FTV 福島テレビ",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:52+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
   {
    "id": "e9a2e5e4eed4dddf",
    "title": "太陽光発電撤去費に質権 埼玉県東松山市が条例案 小規模業者も対象（朝日新聞）",
@@ -62,6 +76,34 @@
    "via": "PR TIMES（蓄電池）",
    "topic": "その他",
    "company": "トリナ・ソーラー・ジャパン株式会社"
+  },
+  {
+   "id": "8f64f8914a160405",
+   "title": "ＫＬａｂ、低圧系統用蓄電池の販売事業に参入、野村屋ホールディングスと業務提携",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qVkdVOW5haFlFNUNjNDBrRXBEYnN6Y3QxaTBRNmd4YlZkN3NJSjVlYWxYNEJjUVJuTzhjS0VUaERhc0ZSbS1CandxRjVwTWVVWjFndA?oc=5",
+   "source": "https://kabu-ir.com/",
+   "summary": "ＫＬａｂ、低圧系統用蓄電池の販売事業に参入、野村屋ホールディングスと業務提携 https://kabu-ir.com/",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "低圧"
+  },
+  {
+   "id": "e2c70f6a61170a9b",
+   "title": "プレスリリース：蓄電所（系統用蓄電池）の売買の場「蓄電所マーケット」、登録してすぐ価格と資料へ 2026年11月24日からフリーメールでも登録可（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GOFlaTkdzZmE1cUFFZDNmYlZyVkxKQ0hPVjVlU0lCQ3BqbGpDUG04UGF4Mkg1SnZScmZsQ2hPdGFkeDlQTnB2NThadTl5THZmMXhTLVhxdks0WU55TmsxTnNZcGdDSDU3?oc=5",
+   "source": "毎日新聞",
+   "summary": "プレスリリース：蓄電所（系統用蓄電池）の売買の場「蓄電所マーケット」、登録してすぐ価格と資料へ 2026年11月24日からフリーメールでも登録可（PR TIMES） 毎日新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-04T10:53+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "53fb7f4209051647",
@@ -664,6 +706,20 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "高圧（特高含む）",
    "company": "Aurora Energy Research株式会社"
+  },
+  {
+   "id": "c17d8486ef062077",
+   "title": "「遊休屋根」に太陽光を10MW開発、三井物産系など",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVdNOXV5dU01WkJMSERKQjVXeF9CUUxHQmE1WUZXdkNHRkM4SHlXTGdSZnBkMkFhQkU0U2lmbkVzR3FjZTVMZlo4UnhOZDVzYkpYWmhFbkZIVXhDWFdQMUFpRGRqUFg1YlI2ci1mT21VNm1Vem1Lb0dkMmdadXNJOTdDT3VhMjBOa2RsaEdjOHY2c28?oc=5",
+   "source": "日経BP",
+   "summary": "「遊休屋根」に太陽光を10MW開発、三井物産系など 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-03T15:52+09:00",
+   "via": "メガソーラービジネス（日経BP）",
+   "topic": "住宅・自家消費"
   },
   {
    "id": "a0a690be0bc6e650",
@@ -6634,6 +6690,20 @@
    "published": "2026-11-27T13:59+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "c644524347dcb976",
+   "title": "窓や壁がエネルギーを生み出す ガラス型ペロブスカイト太陽電池、本格量産への挑戦 | PR TIMES STORY | 生活情報 | くらし",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iaU9sbURqSGJJd1RNQXZpMUFKSGktejJJallpU01pX2FLc09NYWpzcDY0R2xzZC01U19fdFNHenNNUVVDYUZ2bVRaLWtfUVB2YWR4TTA4VGR5QS1FRXo4NXJ5NDlTVnVaR3pteHAxQQ?oc=5",
+   "source": "南日本新聞",
+   "summary": "窓や壁がエネルギーを生み出す ガラス型ペロブスカイト太陽電池、本格量産への挑戦 | PR TIMES STORY | 生活情報 | くらし 南日本新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-11-27T13:54+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
   },
   {
    "id": "9a1426d96d78f28f",
@@ -42977,78 +43047,6 @@
    "published": "2026-10-14T16:39+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "営農型"
-  },
-  {
-   "id": "ce92961c1d338cdf",
-   "title": "日揮、ホンダ工場でフィルム型太陽電池「シート工法」実証",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zSGlvXzhiV1lRTmV1WERpeWhHcS1ncXdDRWUwMWhxcG82eGVGV1JWN2s3WDI2cTQxTFZyY1ozMVE0RVE3dmFrYVZhQmVqTFN3RUl0RXJqNjBXWW1HWHFtRHM0SDd6TWhoc24tUFBqMk5zTWVn?oc=5",
-   "source": "日経BP",
-   "summary": "日揮、ホンダ工場でフィルム型太陽電池「シート工法」実証 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:04+09:00",
-   "via": "メガソーラービジネス（日経BP）",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "87d4386e6db6ff7a",
-   "title": "東光電気、ペロブスカイト太陽電池の建物設置を実証",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZm5YTXl0bHdhUzN1MTBlX2hJVnZTVlVVOWZaWWxqLXZOVmY4WHBQdFVwWDU0aWtrc1JLbHZmd0Z4S3hFQXlnQmV3eS1URUtBV3pQaVIwM29LRUluMzV5cnFrcU14bEdsSDVJSENhLUlZNVFn?oc=5",
-   "source": "日経BP",
-   "summary": "東光電気、ペロブスカイト太陽電池の建物設置を実証 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:01+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "3778dddb98c2ab92",
-   "title": "太陽光発電所の災害復旧サービスを本格化 復旧計画から発電再開まで一貫対応",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JR2IwNy10dER5ZmN2RUQyRVF0VFo2Q3BCRzYzVlMzNmw4OFlZU0tHOU1MbTBHbV9pb2FmcnFNb1pYODEwYlBwTHQ2UUhCOG1yZFB4cTFwdzZydkRKYnlQOTh3OFRMVXUwRmc?oc=5",
-   "source": "PR TIMES",
-   "summary": "太陽光発電所の災害復旧サービスを本格化 復旧計画から発電再開まで一貫対応 PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発",
-   "company": "株式会社エンバイオ・ホールディングス"
-  },
-  {
-   "id": "29b3c8e8272560f2",
-   "title": "NextDriveと自然オペレーションズが系統用蓄電池事業に関する戦略的提携の基本合意書を締結",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4weENBbUNPVTMtY0tvX2dCQlZia1VoZFZnS2FkRHpDTjFlMXlrclR6RXFRcks2NFJDTGlMM1ZiVWQyQy0wZGxSLWgwTGNwVklnTDhQSmdUR3hkLTFxcml4U3hHZ0xjdWFrOS05REFxXzRpUHB5clE?oc=5",
-   "source": "山口新聞 電子版",
-   "summary": "NextDriveと自然オペレーションズが系統用蓄電池事業に関する戦略的提携の基本合意書を締結 山口新聞 電子版",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "de8c33ef1980b21d",
-   "title": "環境省の二国間クレジット制度を用い、ベトナム工場に1.24MWの太陽光発電システムを設置",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SajNJM2FxZlBQRldETFpvTmoyc0JCc2luT2pTQzUyWnhkU3ZybktIVG5vSGdXbHZUUHNMRWhKVlllZnRVWHNfX05vdmZhTVhMY2h2OG5ydFNNQzhNS1hMbnlKU0ZUcFVGeUE?oc=5",
-   "source": "PR TIMES",
-   "summary": "環境省の二国間クレジット制度を用い、ベトナム工場に1.24MWの太陽光発電システムを設置 PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度",
-   "company": "株式会社ヨコオ"
   }
  ]
 }
