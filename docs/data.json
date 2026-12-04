@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T14:09+09:00",
+ "updated_at": "2026-12-04T14:30+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,36 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "9a581f71291a5a37",
+   "title": "【12月24日開催】系統用蓄電池「Raptor」単体販売セミナーの参加申込受付を開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hVzZ3Z01MTk9XZk9NVjlTc2Nfc0M0T0doaWhzU3pwT3l1dkQ4cnZHaS1yeHQ2RzQ2R0pCdExZSGcwejV5ZlNVMkZrVmVTOE5EUkNvdUZ4R0FROVdlZ3padlhlMV94TVZ6U2c?oc=5",
+   "source": "PR TIMES",
+   "summary": "【12月24日開催】系統用蓄電池「Raptor」単体販売セミナーの参加申込受付を開始 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-04T14:24+09:00",
+   "via": "PR TIMES（蓄電池）",
+   "storage_topic": "その他",
+   "company": "サステナブルホールディングス株式会社"
+  },
+  {
+   "id": "ce93e31bbd737afc",
+   "title": "【参加無料・申込受付開始】系統用蓄電池ビジネスの入門セミナーを12月18日・23日にオンライン開催",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53T2NIcXBKY0NvcHFwWkRHeXZ2TGdpeTBrWDNrY3J4S1ZBZkw0UFBxQXdIVjd5RllaaVp5UFNxS0tyeDZYMkFtZXhTZ3lZX1k4SE5hUU9fd0dGS0g1cTc0c2ZveU1fcGpKelE?oc=5",
+   "source": "PR TIMES",
+   "summary": "【参加無料・申込受付開始】系統用蓄電池ビジネスの入門セミナーを12月18日・23日にオンライン開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-04T14:23+09:00",
+   "via": "PR TIMES（蓄電池）",
+   "storage_topic": "その他",
+   "company": "サステナブルホールディングス株式会社"
+  },
   {
    "id": "772d031ad8ccdc01",
    "title": "【日本の技術、世界の主役へ】第４回 ペロブスカイト太陽電池、量産へ加速、建物を発電拠点に変える日本発の新産業",
@@ -120,6 +150,21 @@
    "company": "電源開発株式会社"
   },
   {
+   "id": "2745542d65bda194",
+   "title": "株式会社dotD、2027年4月開始の自動車LCAサービスへの参画に向け、「LCA Conductor」機能強化版を2027年4月にリリース",
+   "link": "https://prtimes.jp/main/html/rd/p/000000101.000060864.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[dotD] 事業創造ファームの株式会社dotD（本社：東京都港区、代表取締役CEO：小野田 久視、以下「dotD」）は、自動車業界・一般社団法人 自動車・蓄電池トレーサビリティ推進センター（以下「ABtC」）が2027年4月から展...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-04T12:00+09:00",
+   "company": "dotD",
+   "via": "PR TIMES 新着（直接）",
+   "storage_topic": "その他"
+  },
+  {
    "id": "f0eeab02370d1bb8",
    "title": "敷地内に大量の廃棄物 二本松市のメガソーラー 工事を請け負った業者に福島県が行政指導：ニュース",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZcEpqSHpHVkljLUJaLTdfbEdNMkw4eDNnbGdjeXhqOHh4N3RMZzluUWtPaC05STlNa0lWN3E2S2U2TUE2QndwVXdiZk5pUkE5V3B5Sm5lMDN5NVNXLXpPRVR1ZnZOdzgwa2dHRHNZeld2UkZnMTdqV2h3?oc=5",
@@ -183,13 +228,15 @@
    "source": "PR TIMES",
    "summary": "トリナ・ソーラー 「2025年 ESGレポート」日本語版を公開 PR TIMES",
    "categories": [
-    "solar"
+    "solar",
+    "storage"
    ],
    "type": "release",
    "published": "2026-12-04T11:00+09:00",
    "via": "PR TIMES（蓄電池）",
    "topic": "その他",
-   "company": "トリナ・ソーラー・ジャパン株式会社"
+   "company": "トリナ・ソーラー・ジャパン株式会社",
+   "storage_topic": "その他"
   },
   {
    "id": "8f64f8914a160405",
@@ -43001,48 +43048,6 @@
    ],
    "type": "news",
    "published": "2026-10-15T07:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "2920352c79db644b",
-   "title": "系統用蓄電池事業、第1号案件が運転開始 追加5件を受注 ～発足約2ヶ月で第1号案件を受注・2026年9月運開開始",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWNUVyVE1MZG1vc3FTajd3ZzFSczB0LUxMNUtmLVRidmpEZUF0akstRDV0N3N2ckFKMzcxVTFFUE4yV0p2S1huSFhweGhOaXNobXFPR0Vtb3BLWkRrXzk4YTdnMmdRUjlINWlEb0xFTkE2cnVUbU1pNy1Qcw?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "系統用蓄電池事業、第1号案件が運転開始 追加5件を受注 ～発足約2ヶ月で第1号案件を受注・2026年9月運開開始 ニコニコニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-15T06:30+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "c05d9974829c8e88",
-   "title": "ペロブスカイト太陽電池実証…三協立山、アルミ加工・設計技術生かす",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lQk5VVm5BblFyMGdacmZyMXFKbVpWZ2Z6NWduZWwxRXZQMk9YYjgtNmIzNDBxSmxYNkxnaGxqaGZyUQ?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "ペロブスカイト太陽電池実証…三協立山、アルミ加工・設計技術生かす ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T06:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "86e8eb9771a50e5a",
-   "title": "ペロブスカイト太陽電池実証参画…三協立山、アルミ加工・設計技術生かす",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lQk5VVm5BblFyMGdacmZyMXFKbVpWZ2Z6NWduZWwxRXZQMk9YYjgtNmIzNDBxSmxYNkxnaGxqaGZyUQ?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "ペロブスカイト太陽電池実証参画…三協立山、アルミ加工・設計技術生かす ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T06:00+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
   }
