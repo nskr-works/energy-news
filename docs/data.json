@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T12:14+09:00",
+ "updated_at": "2026-12-04T12:34+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -114,10 +114,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-04T10:45+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "低圧"
+   "storage_topic": "低圧",
+   "company": "KLab株式会社"
   },
   {
    "id": "d0f9282fc55ad1a6",
