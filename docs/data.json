@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T22:40+09:00",
+ "updated_at": "2026-12-06T01:31+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,22 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "236303ebdd69259e",
+   "title": "テス・エンジニアリング、鹿児島県のFIP太陽光向け蓄電池設置工事を受注",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1VbmhsRFowZmZMd0dCS2w2TmpIemlnelN1ZWtiZy0wYlRSQnlhR1NMM0NHVmszMGJsN3pZc3lGaVZTd25qbWc?oc=5",
+   "source": "Dellows News",
+   "summary": "テス・エンジニアリング、鹿児島県のFIP太陽光向け蓄電池設置工事を受注 Dellows News",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-05T21:20+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "政策・制度",
+   "storage_topic": "その他"
+  },
   {
    "id": "08f4d8790d0fe680",
    "title": "太陽光発電と水産養殖を組み合わせ、農村振興を後押し 中国安徽省樅陽県",
@@ -173,6 +189,20 @@
    ],
    "type": "news",
    "published": "2026-12-05T08:53+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "7687268b22dc015c",
+   "title": "メガソーラー許可取り消し 静岡地裁、災害対策不十分",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05Y2QzQ1hKWXpVWURsSkh1SFJFTVlyZ0ZtTjVmaFVhWW9ZVXhmemt3dmJla3VTTFlYeW9ZUGRldlg2YmNMejItQlAzTmJTS241ZG95MTg2azFzUDZhMEpHOFpuZ28?oc=5",
+   "source": "山陽新聞",
+   "summary": "メガソーラー許可取り消し 静岡地裁、災害対策不十分 山陽新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-05T08:51+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "発電所・開発"
   },
@@ -5213,6 +5243,22 @@
    "published": "2026-12-01T07:25+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "e16ca6182ae8ee7f",
+   "title": "AmpotechとBuskowitz Energyが提携、エネルギー効率・太陽光発電・蓄電池を組み合わせた統合エネルギーソリューションを提供",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkhXQm9RVlN1Z1h4Qm5remdla0wtZzlXdTBxc0tOaGZ3aU40ZHE1Z3BRVVk3QkxJQjdranBsMnJaMVcySDVwUkxCTk5fT0diRWlBQkpGWXY3MUVyNGVfNV9oakhWeENYbnE0ZWxXLU5VME9VNDZfQ3h6Z2NGSjUwdkNfM1FiR2lK?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "AmpotechとBuskowitz Energyが提携、エネルギー効率・太陽光発電・蓄電池を組み合わせた統合エネルギーソリューションを提供 北海道新聞デジタル",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-01T06:48+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業",
+   "storage_topic": "その他"
   },
   {
    "id": "8dc574e86f509642",
@@ -43002,48 +43048,6 @@
    "published": "2026-10-15T20:24+09:00",
    "via": "メガソーラービジネス（日経BP）",
    "topic": "次世代技術"
-  },
-  {
-   "id": "acbf6d3ccd464e3f",
-   "title": "静岡・伊東のメガソーラー許可取り消し 静岡地裁「住民軽視、本末転倒の事務処理」と非難",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LQUpENHFGRGN5N2MwV09RUzRyTzZwQ29pMmFlZzI0V0NyNmswX0p6aDhJV3FscHQ4OW5VemNFdjNpemhoUF9IdE1PWE5lbXVMQjl5eUhocWxYQmJxVFhCNzhaVzNrLWxpQlRzNmZWTXZkVXZaSEE?oc=5",
-   "source": "産経ニュース",
-   "summary": "静岡・伊東のメガソーラー許可取り消し 静岡地裁「住民軽視、本末転倒の事務処理」と非難 産経ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T20:09+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "ea45c56b7a1c5102",
-   "title": "リカレント・エナジー、スペインで200MWの太陽光発電プロジェクトを開始 執筆",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tczZ6TEgtZTE4VDNHQTlqazhOUm8wZG1JbVRaRURNZ2s2TFlfLUQwVTVfQzJEbTJzQlM0SVAyMXU4UnVIM0NUSDhCU2tPNGNndTZpb3k2Z0FlZW9NWjIxT0ZmUE1ZS3RpU1g3eHQxSmE?oc=5",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "summary": "リカレント・エナジー、スペインで200MWの太陽光発電プロジェクトを開始 執筆 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T20:09+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "4e07161f249e7e52",
-   "title": "静岡地方裁判所 - メガソーラー許可取り消し 静岡地裁、災害対策不十分 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EZTNwSTJXbnN1MWNtZ0s3M0std2c4dGZ3VFVmbWp6M09lOEdLUXdselJKbXF1clZiUWZma2VEY0JEa0x4UHpYaFppVl9INDNYZFZsNWhDOA?oc=5",
-   "source": "西日本新聞me",
-   "summary": "静岡地方裁判所 - メガソーラー許可取り消し 静岡地裁、災害対策不十分 - 写真・画像(1/1) 西日本新聞me",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T20:05+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
   }
  ]
 }
