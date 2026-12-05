@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T18:45+09:00",
+ "updated_at": "2026-12-05T22:40+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,20 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "08f4d8790d0fe680",
+   "title": "太陽光発電と水産養殖を組み合わせ、農村振興を後押し 中国安徽省樅陽県",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQmtSeGo3WmpEc1NlWjlUS2NQSXhKblctRk5xYUZBZUpNRzJBM082Tk9iVUdKaUQ3MUttTkl6UHlINzlhak9uSi1TalIzSlVTc0o0VjQ0NUc4cGpYTVpBYWhNd2lZQlpEbmZmUGFR?oc=5",
+   "source": "au Webポータル",
+   "summary": "太陽光発電と水産養殖を組み合わせ、農村振興を後押し 中国安徽省樅陽県 au Webポータル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-05T18:27+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
   {
    "id": "8914126829a4b991",
    "title": "系統用蓄電池には誰がどう関わっているのか――開発・EPC・運用・資金の業界構図を読み解くウェビナーを開催",
@@ -318,6 +332,20 @@
    "published": "2026-12-04T20:10+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "政策・制度"
+  },
+  {
+   "id": "94dd929f28e627b2",
+   "title": "「目が痛い、まじでやばい」メガソーラー反射光 通学路に“危険”「信号見えなくなることも」 調査結果に市と業者で“最大41分差” 福島市",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMEZwbkJvSmtfMTRiYmY2czM4VVBqcVRBSEZEQnlOTDJLdzhSTy1ta3ZTUktpYTRTX3Y2ODB6NUtuMjAzVU5sa3ZoN0pmSjNUdnJvQXZMMWpueWk5Y1NR?oc=5",
+   "source": "千葉テレビ放送",
+   "summary": "「目が痛い、まじでやばい」メガソーラー反射光 通学路に“危険”「信号見えなくなることも」 調査結果に市と業者で“最大41分差” 福島市 千葉テレビ放送",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-04T20:06+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
   },
   {
    "id": "4fe00a933e2682a7",
@@ -4547,6 +4575,22 @@
    "published": "2026-12-01T17:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "c21ba01fe048fd1c",
+   "title": "白浜町個人向け太陽光発電設備・蓄電池導入支援事業補助金について／白浜町ホームページ",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42QjJtdVpBR21wcUZULUNOMGlWTUhCQTJwZVZPS0lLZjNxZWl1dU1QUzN1YUZMb1lqWmp2SElTeE9qcjUyZ3FtdzBwT0Mzbl8yWWdGaWd4b0RUdmppYmJxRDN1TmVMaUhIVDB2eE41aXF2ZHVIWUNkYmhmSlFMYTQ?oc=5",
+   "source": "白浜町ホームページ",
+   "summary": "白浜町個人向け太陽光発電設備・蓄電池導入支援事業補助金について／白浜町ホームページ 白浜町ホームページ",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-01T17:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度",
+   "storage_topic": "その他"
   },
   {
    "id": "1622f35586fbef64",
@@ -42998,48 +43042,6 @@
    ],
    "type": "news",
    "published": "2026-10-15T20:05+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "17bcfaf8827dc573",
-   "title": "軽くて柔らかい「フレキシブル太陽光発電」",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZXcyNnV1N1ZWYUxYVE4wdHhkX29hT0FrLXlTbzh6SEF5c1FQQThNaWNUTVRHanRFN3hsSlB5dlpyMjdZakxOODdhSGl0U0VOeHppbDl2aw?oc=5",
-   "source": "奄美新聞",
-   "summary": "軽くて柔らかい「フレキシブル太陽光発電」 奄美新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:52+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "05e7b5349540cc1d",
-   "title": "【画像】メガソーラー許可取り消し 静岡地裁、災害対策不十分",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ub0NORVdyRkFIY0dlM3RoOVlXQzZ2SmlXX045cURSMWRMWXItTmFjUF9FVXF0VlV3NjA5dC1EOTJuazh0Z0dTWFI2X3JYd0hsTkRvRS1CclVWVGdJTVl1bFhJU0l1QWh3eE8wXzFxS2czaGdxeV81VlBjTEY?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】メガソーラー許可取り消し 静岡地裁、災害対策不十分 ライブドアニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:50+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "7687268b22dc015c",
-   "title": "メガソーラー許可取り消し 静岡地裁、災害対策不十分（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oUnptSVk1SnRjaHVnUEtLZnpsMWQzck1fQ1p0M1BOV3lfZEh0bC1fUXJWUmNZb09WOFYtZHhzbF9WaGVXd1VqWjk2aEZtVnFqajRudWdvUnZZMjlYTWxQem5xeDQ4bHpPRk01MzJ4b1EzdlNZQm5lczdoWTNHQTg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "メガソーラー許可取り消し 静岡地裁、災害対策不十分（共同通信） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:49+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "発電所・開発"
   }
