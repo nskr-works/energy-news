@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T16:37+09:00",
+ "updated_at": "2026-12-05T18:45+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,64 @@
  ],
  "items": [
   {
+   "id": "8914126829a4b991",
+   "title": "系統用蓄電池には誰がどう関わっているのか――開発・EPC・運用・資金の業界構図を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSG51Wm5HQnRLZWtZVnBzelJtMk5GU3NOSjJFRVcwcFZqWUVfY0ROWGxnbURDYXY4ZDVSNDF6OVQya2VHZThxRmtqYVZrRElLVFcwUjlUa1FBQlRCM0s1RHJHS3NsSnplRWc?oc=5",
+   "source": "PR TIMES",
+   "summary": "系統用蓄電池には誰がどう関わっているのか――開発・EPC・運用・資金の業界構図を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-05T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "959b216e8ecde803",
+   "title": "岐阜県のNC揖斐川町谷汲名札蓄電所が受電開始",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KTzZlb21xTWxidDdyRXhOV1VRSXJ6NFJMXzhMbXJ1ZlhSa3Axd3U1OFRmT3VpTTJxVVpKdm5KaTZGZVF2N3Nj?oc=5",
+   "source": "Dellows News",
+   "summary": "岐阜県のNC揖斐川町谷汲名札蓄電所が受電開始 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-05T16:48+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "69edf52309977f0e",
+   "title": "ソーラーバッテリーフレームの世界市場（2026年～2032年）、市場規模（シングルアームフレーム、ダブルアームフレーム）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yMGhuajJwcElKMnBxWGd4OElkcmdWZkYybU1pWnl2cWJqOXBsZnpKenpoZjVYUXVaNWd0bGRjMzExclFGNnBQZXdZZjM4UVE?oc=5",
+   "source": "Newscast.jp",
+   "summary": "ソーラーバッテリーフレームの世界市場（2026年～2032年）、市場規模（シングルアームフレーム、ダブルアームフレーム）・分析レポートを発表 Newscast.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-05T16:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業",
+   "company": "株式会社マーケットリサーチセンター"
+  },
+  {
+   "id": "6379c70c8011c6ca",
+   "title": "静岡市 系統用蓄電所やデータセンター設置規制の条例の制定について環境審議会に諮問 各地に蓄電所設置など計画（静岡）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQ2pLU3FqNmdZMTl5aDZ2REZHVldMRG1rS3ZyR1FndVJGeWpQaHZpTTRKTlpMYkJpdVcycF9uWW1uLUFjemVsVnZkeVR0ZEM0bUtzTVlsM2JkeGFDWk9Sdk9HVUgtUWxG0gFuQVVfeXFMUFlKcWREQ1dmc09rUncwaUM0bTBIWWhMamNyTmpMczZqaHNIOURnb0g4TktGRlM4aE1PTUwwUXB6Tl9WRFNSNEdGN2J5RmdjeXdQOGxvT2NBalNhd3k3S05vSC1lZEFKX01hbXRVa0E?oc=5",
+   "source": "Infoseek",
+   "summary": "静岡市 系統用蓄電所やデータセンター設置規制の条例の制定について環境審議会に諮問 各地に蓄電所設置など計画（静岡） Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-05T16:20+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "ba0c5111fc6d6baf",
    "title": "1月22日(金) AndTech「次世代バイオ半導体・電子材料開発の最新動向～セルロース・キトサン蓄電体、光トランジスタとバイオナノ材料の展望～」WEBオンラインZoomセミナーを開催予定",
    "link": "https://prtimes.jp/main/html/rd/p/000001942.000080053.html",
@@ -32,7 +90,6 @@
    "published": "2026-12-05T14:10+09:00",
    "company": "AndTech",
    "via": "PR TIMES 新着（直接）",
-   "pending_notify": true,
    "storage_topic": "その他"
   },
   {
@@ -48,6 +105,20 @@
    "published": "2026-12-05T11:33+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "8a67bc039f8413f5",
+   "title": "二本松メガソーラー 県、関係２業者に行政指導 敷地盛り土にコンクリ片",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2WDc2aUpTbGZyZGxWbE96U0dKSUNESkdFbVhJdEk2VFc5dkVDNHVVQXZFR0FFckVEdnh4aWhwMURnR1NSa0V2ZG1UNA?oc=5",
+   "source": "47NEWS",
+   "summary": "二本松メガソーラー 県、関係２業者に行政指導 敷地盛り土にコンクリ片 47NEWS",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-05T11:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
   },
   {
    "id": "f9a582066364285a",
@@ -76,6 +147,20 @@
    "published": "2026-12-05T10:01+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "9ee4985bf482a45f",
+   "title": "福島県二本松市のメガソーラー工事 廃棄物処理法に基づく行政指導を行いました。",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBheGVfLTdQUmtfSHdWODZjWkFwYmNOSmxjNWZkQjZWTV8tWTBOMmY5S25JZU5qRzVKU3hFbG41U1hhaXAwcmF6aUs5TnV2dThINFM0alhzekU2RVpvWVJV?oc=5",
+   "source": "選挙ドットコム",
+   "summary": "福島県二本松市のメガソーラー工事 廃棄物処理法に基づく行政指導を行いました。 選挙ドットコム",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-05T08:53+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
   },
   {
    "id": "f2d205d203e87afa",
@@ -42957,90 +43042,6 @@
    "published": "2026-10-15T19:49+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "発電所・開発"
-  },
-  {
-   "id": "4b6d18e71525a54d",
-   "title": "メガソーラー許可取り消し",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ta1ZoTkdRWWV5cjRjUk1kUEdqVzF4eV9pZmQ2QVZSS00xMlZpdC1qZzJReTdzZlMxdTNOTWVVU29rTkw4Rm1RUFJ1T2d5MDc4T3cyY214ZFpqZw?oc=5",
-   "source": "中国新聞デジタル",
-   "summary": "メガソーラー許可取り消し 中国新聞デジタル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:49+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "bb242b8ece1e6355",
-   "title": "【写真】メガソーラー許可取り消し 静岡地裁、災害対策不十分",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lTFh6bVJHNUJZMGQzck1DYm54ZG4zb1F1RW5QbzhxcnM1NVU4Wi1qcF9hRU9xOFhCdVV6UkluUm1vSnJ3cUlSQ1BTMzNNT01tbVBGWUNQNE5WYXJZdVBqalVqQnpqWlZa?oc=5",
-   "source": "南日本新聞",
-   "summary": "【写真】メガソーラー許可取り消し 静岡地裁、災害対策不十分 南日本新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:49+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "ac6e4e334fb94cb5",
-   "title": "【速報】静岡地裁、メガソーラー許可取り消し",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwSDdUTVUyMEdnNzBiQ0NZMmYzeU4wLWs5emt3Vng3dWpSUGtrcjlGRm5EakF4bEJPRTd0ZUhxN2EyazJTWXRlUW1xVQ?oc=5",
-   "source": "47NEWS",
-   "summary": "【速報】静岡地裁、メガソーラー許可取り消し 47NEWS",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:29+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "a128e59f64e64228",
-   "title": "静岡地裁、メガソーラー許可取り消し",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BM2ZLQ0Y2cFRTVlhsdk9mUkFfLWdTQTlkWl9RSVdjaHAxV18zek1lcXN3cWNjTDVSdGQ4cHNVbjkwSjlUb1R2QmtRX3JyUGwwZEppbXY1WWo?oc=5",
-   "source": "京都新聞デジタル",
-   "summary": "静岡地裁、メガソーラー許可取り消し 京都新聞デジタル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:29+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "a52d3bc334203263",
-   "title": "メガソーラー建設許可取り消す判決「防災の観点を考慮してない」 弁護団「期待以上の判決」 静岡地裁（静岡朝日テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13Tk9pUkh6cEtQVk1UaTR5UWtXbXBXN3lkRXJkUk4xTjZIYTJvZzZxQzcyU1FsUGVRQ3JIalY3UGFQZWY0b21yWHpzQmtVbWlSNGVfQV9NT2dSUmxzMTFXdTBOWHNFdkJXNlNjNm5XQndvdkQzZFR6Tk91R1FpbjQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "メガソーラー建設許可取り消す判決「防災の観点を考慮してない」 弁護団「期待以上の判決」 静岡地裁（静岡朝日テレビ） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:26+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "fb923b6079d6d88f",
-   "title": "ウエストHD、27年8月期純利益17%増へ 蓄電所事業がけん引し最高益更新",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DMWVBdnhPdWRxV0VFNlQtbEwxc1p1alk5OXMxeUpQUzFCYVAxVWhkM3pXUEZkQnhzWTFtaV9YYkpxQnZUX0czQ2x0Rk5IVDV0RGdsbmJLYzBPWUpzVjAxOFlhanNtM1BfQVFKZnc5LW8wbjRi?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "ウエストHD、27年8月期純利益17%増へ 蓄電所事業がけん引し最高益更新 BigGo ファイナンス",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:25+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
   }
  ]
 }
