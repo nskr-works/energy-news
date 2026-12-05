@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T12:03+09:00",
+ "updated_at": "2026-12-05T16:37+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,22 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "ba0c5111fc6d6baf",
+   "title": "1月22日(金) AndTech「次世代バイオ半導体・電子材料開発の最新動向～セルロース・キトサン蓄電体、光トランジスタとバイオナノ材料の展望～」WEBオンラインZoomセミナーを開催予定",
+   "link": "https://prtimes.jp/main/html/rd/p/000001942.000080053.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[AndTech] [画像1: https://prcdn.freetls.fastly.net/release_image/80053/1942/80053-1942-4b3651fe7174efbbb87e4ffe5c3ad7f2-1920x1005.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-05T14:10+09:00",
+   "company": "AndTech",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
   {
    "id": "2a8997e64e953032",
    "title": "耐荷重10kg/m²以下という設置条件 福岡県が県立高校6校に入れるフィルム型ペロブスカイト太陽電池",
@@ -43025,20 +43041,6 @@
    "published": "2026-10-15T19:25+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "1fe977d4439c2b73",
-   "title": "伊東のメガソーラー訴訟、住民側が勝訴 静岡地裁が工事許可取り消す判決",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wbTRCVFNoSWk3UDZNSk12cU5TSS1BcVZRNVVLYVV3cW0xTUYwMUhQdThjei1hcDBITFBLZnU5UGVqVXJDSzM0ZTNNb0JNQQ?oc=5",
-   "source": "静岡新聞DIGITAL",
-   "summary": "伊東のメガソーラー訴訟、住民側が勝訴 静岡地裁が工事許可取り消す判決 静岡新聞DIGITAL",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:20+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
   }
  ]
 }
