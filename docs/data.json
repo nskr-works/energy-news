@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T11:43+09:00",
+ "updated_at": "2026-12-06T18:26+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,36 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "56253c6a3f5025ae",
+   "title": "系統用蓄電池のよくある思い込みは正しいのか――参入・収益・電池・安全をめぐる10の誤解を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RUkRrdTNMNFo0c1BibkRBUERqS2FhSW5va3hVUmp5eGtweV9YOUNTVXhZRHRFUjNvWnJYYTB1TXpDRlJFTkl3MElnRm5weDhQbFVVeVlSTzg4RkxXcUpOSElvYjBnRWRqcHc?oc=5",
+   "source": "PR TIMES",
+   "summary": "系統用蓄電池のよくある思い込みは正しいのか――参入・収益・電池・安全をめぐる10の誤解を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-06T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "dc428951ad13cc44",
+   "title": "アルミニウム合金製太陽光発電構造部品の世界市場（2026年～2032年）、市場規模（シングルアームフレーム、ダブルアームフレーム）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wZjRia0FjbFBYV2N1LTJBSjhWMnBveUVyOFNkNWR5eDd4b2g5SUhMeno4SDFsdk5lc0hYWHR3WGpDcUtYZW9QenJ4bmlxcGs?oc=5",
+   "source": "アットプレス",
+   "summary": "アルミニウム合金製太陽光発電構造部品の世界市場（2026年～2032年）、市場規模（シングルアームフレーム、ダブルアームフレーム）・分析レポートを発表 アットプレス",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-06T12:30+09:00",
+   "via": "@Press（太陽光・蓄電池）",
+   "topic": "市場・企業",
+   "company": "株式会社マーケットリサーチセンター"
+  },
   {
    "id": "1e18eee0f01c08a9",
    "title": "メガソーラーに蓄電池 チョープロ新事業 雲仙国見に導入、初期投資抑え再エネ活用（長崎新聞）",
@@ -120,6 +150,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "18cf934b33778694",
+   "title": "SSKが系統用蓄電所の今後を考察するセミナーを2026年12月9日に開催へ",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oUjVkcTgxV3ZjWTBUMFRMTVhwUUZ2akY0NzV4VkNUYUpHNDM3eDViQkpKcHFSbmM4eUZYS1pEUl8zNHpaaElR?oc=5",
+   "source": "Dellows News",
+   "summary": "SSKが系統用蓄電所の今後を考察するセミナーを2026年12月9日に開催へ Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-06T02:12+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "fe05b69698fae6fd",
    "title": "Gridwatchに系統用蓄電池の運用収益レビュー機能のベータ版が登場 参加企業を募集",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WSTJmbFhJTWIyYnEtSUNyeU5yYk9sS3dHNk5pRm1FRWdwMi05UWJ0c29qOHpfd0lrWkxTWkE0SFo0RzZGYV84?oc=5",
@@ -162,6 +206,20 @@
    "published": "2026-12-05T18:27+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "dde17695badfe236",
+   "title": "蓄電所とデータセンターの系統接続をより早く、シンプルに 「Grid Connector」シリーズを発表",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLdi1KRXZBUVpBdGRnWG1FY0l0RGR0M2FOeEdRTHpfOS0yRF8zZ2xaX1lqM1ZuVkpmZXY1bkRiN000Z0NtblFTZXJoOGtzdkZYbnc?oc=5",
+   "source": "山陽新聞",
+   "summary": "蓄電所とデータセンターの系統接続をより早く、シンプルに 「Grid Connector」シリーズを発表 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-05T18:09+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "8914126829a4b991",
@@ -42996,64 +43054,6 @@
    "published": "2026-10-16T07:43+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "3f76c0949f135544",
-   "title": "【太陽光発電】クリーンエナジーコネクト：りそな銀行と5億円の融資枠契約、累計資金調達額811億円",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83SnBRQmhFS3p1N0RpeXk3TWlTaE81bFVVay1WMl9xM1NQcW5BT05ZYThXaktESnZ0Rk9MRmh2dzZLejNHWGVYdzI2d2J1VGhHLWFjczlCMlBxNUJNMWt2S2tCQXZlNFZEUjF5T1M5Yzhkdw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【太陽光発電】クリーンエナジーコネクト：りそな銀行と5億円の融資枠契約、累計資金調達額811億円 みんなの広報宣伝部",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-16T07:23+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "ab1f550bc12e7223",
-   "title": "【蓄電関連】テスホールディングス：飯塚のFIP太陽光に6MWh蓄電池、FITからFIPへ移行",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CcGJHY3lWTUwwYTJrZXZJUDRnMlNVQzljWF9vVnV1a3NmMDFreDJjUTRFZmxtRTRMbWhkYXl1bmZMWGFnaWRCUVZMSUx5ejlvdF9HVHp6c1lyN3p4TWlaNGdYcTFVZEd5Y2VIbzlpemlCdw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】テスホールディングス：飯塚のFIP太陽光に6MWh蓄電池、FITからFIPへ移行 みんなの広報宣伝部",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-16T07:18+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "f2a6afc9cab4bcb1",
-   "title": "再エネ活用の進展へ 太陽光発電設備の実証試験で協定 知名町と東洋製罐グループホールディングス",
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOWV9mcFMwVkE3WUNFSHg5Ykl4a3lZLTBvQ0VYUWo2aEwwVW5WSDBGa1VYallhaC1lNXdqYWdVbV81TWZvY3FJd1d2ck5SSlJVemUtLUZlYl95U21QMUFzbzRfSllWNHJBOEtFUFFXWHJuWnNXanNPQkx5eC1wc1RyMEd4ZzFZeFdpTndXUTRzTTBZemNwTlB5aVNCVDYxVHdPTDlSamFpel9YQU5rS3BCcTdVcnJVeUdKbHhEX0ZLc2ZNaVEtVDhsWHRLOVNXeWNZeFF1SXFoWDcyY1hsOUVnYWxvWFRjdEVtUGMxT0JYS0tZWTR6NklhQTVkYWpDbTdGWHpvM1BjTnNjQlR4bENHemtQMDEteVdVRl9fb3dIZG15S2NhcElxV0xNY3A4S0V4TjRnUkZBRThwdXBSaWthLVg5NFRDS3I1WEpFSWlaa3FSSXMyR0phbXhBeVY?oc=5",
-   "source": "南海日日新聞",
-   "summary": "再エネ活用の進展へ 太陽光発電設備の実証試験で協定 知名町と東洋製罐グループホールディングス 南海日日新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-16T06:02+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "75fcdf6dfed1d257",
-   "title": "薄型・軽量かつ高効率…ペロブスカイト×カルコパイライト、タンデム太陽電池量産へ",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfd1RCRE52REpqSEJtMnFlS05acWNLOW5KSnU3LUliT0lRSlpxclJKZlV2SGx6WUtTRmxsTjBZRkcyUQ?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "薄型・軽量かつ高効率…ペロブスカイト×カルコパイライト、タンデム太陽電池量産へ ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-16T06:02+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
   }
  ]
 }
