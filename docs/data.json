@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T22:52+09:00",
+ "updated_at": "2026-12-07T01:33+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,20 @@
  ],
  "items": [
   {
+   "id": "d04287ee53546861",
+   "title": "電力・エネ省、屋上太陽光発電事業の投資再要請",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOcHBPR0xNdnNWR05WNlNXbDcyRWFCVWRqeHVaWmpoM0dfRE1ILUZlLUgwLWliSmxyRFlBVmcwVGRUT251T3c?oc=5",
+   "source": "NNAアジア",
+   "summary": "電力・エネ省、屋上太陽光発電事業の投資再要請 NNAアジア",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-07T00:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
+  },
+  {
    "id": "7b86396ced1e10c6",
    "title": "荒漠地資源活用の太陽光発電複合プロジェクト実施 中国寧夏・石嘴山市",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoNnVPdDRlYTJvXzE1THhzUlJNbTFlanJVRXpvTWtPcWRQMnYxdnNuZUxYRnp3VDVPLUJ1em5pUGM4UEtZbzVSbG9lcHFvaGd5SGQyS3BkOUJMenozZXcycldDaUZaTHhfaWowWmlB?oc=5",
@@ -32,6 +46,20 @@
    "published": "2026-12-06T19:33+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "caeef7beb7538544",
+   "title": "UPDATER、三葉興業の営農型太陽光発電所を千葉・市原で着工",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9hNkRBdmdRMVg5T1BPYmU4ZjQ2NXNmRE5Wa2NodWFZWl9uZUttaVE2QXFCaVNyYk9HZjZSQmRPQVU2aTBYcVE?oc=5",
+   "source": "Dellows News",
+   "summary": "UPDATER、三葉興業の営農型太陽光発電所を千葉・市原で着工 Dellows News",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-06T18:52+09:00",
+   "via": "Googleニュース「営農型太陽光」",
+   "topic": "営農型"
   },
   {
    "id": "79967debd5bb0130",
@@ -48,6 +76,20 @@
    "topic": "その他"
   },
   {
+   "id": "2952d789c701aa4b",
+   "title": "TAOKE ENERGY、系統用蓄電所4カ所の運転を開始",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nR0cxUzdWWVhnX1ZPWmpMbXA4eGdlbGh6WUwyUlpmRjlMMDl4cDBZbTNVbk5ERGhQSV9hNVEyUWF1ZjRNN2hKTklXMkF4QXNjalBGVjF4RzlkQzFabVQ1SWxUMFZMVXlDNGVxZVJtVHN6QzRtZS1DM1Jn?oc=5",
+   "source": "山陽新聞",
+   "summary": "TAOKE ENERGY、系統用蓄電所4カ所の運転を開始 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-06T18:24+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "56253c6a3f5025ae",
    "title": "系統用蓄電池のよくある思い込みは正しいのか――参入・収益・電池・安全をめぐる10の誤解を読み解くウェビナーを開催",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RUkRrdTNMNFo0c1BibkRBUERqS2FhSW5va3hVUmp5eGtweV9YOUNTVXhZRHRFUjNvWnJYYTB1TXpDRlJFTkl3MElnRm5weDhQbFVVeVlSTzg4RkxXcUpOSElvYjBnRWRqcHc?oc=5",
@@ -61,6 +103,20 @@
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他",
    "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "be35302bbb1a1d19",
+   "title": "ジャパンブランディング、系統用蓄電池のウェビナーを2027年1月中旬に開催",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwdE9vekdPNi02S0R3WUxkQ1FoMExzZmZkLU5rTEtaTHM4elU3VWhQRURUd2xhcFBQQWt5d2I0ZzZhTGFLNE1z?oc=5",
+   "source": "Dellows News",
+   "summary": "ジャパンブランディング、系統用蓄電池のウェビナーを2027年1月中旬に開催 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-06T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "dc428951ad13cc44",
@@ -192,6 +248,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "4d65cf8aaf73b4fe",
+   "title": "日本蓄電池が福島県のNC南会津町田島蓄電所に系統用蓄電池を設置",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9xMjMzZmxaMHo0WmQwQ1RsY3RQMnNfcVdJd2owTlVSV3ZubDRwTU5FMHRKcV9ZMHFkdVFfZ1JZYnRpTnhwcXc?oc=5",
+   "source": "Dellows News",
+   "summary": "日本蓄電池が福島県のNC南会津町田島蓄電所に系統用蓄電池を設置 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-05T22:28+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "fe05b69698fae6fd",
    "title": "Gridwatchに系統用蓄電池の運用収益レビュー機能のベータ版が登場 参加企業を募集",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WSTJmbFhJTWIyYnEtSUNyeU5yYk9sS3dHNk5pRm1FRWdwMi05UWJ0c29qOHpfd0lrWkxTWkE0SFo0RzZGYV84?oc=5",
@@ -219,6 +289,20 @@
    "published": "2026-12-05T21:20+09:00",
    "via": "Googleニュース「FIT・FIP 太陽光」",
    "topic": "政策・制度",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "7108019ccd1a5315",
+   "title": "RIA PARTNERSが系統用蓄電池取引プラットフォームBLUEHOURを公開",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82ZzlUcXBxdE1ESVEtZDFmRWpCNDRaOXNjcXE0dGFvVk84VWZibWJVTFZsUlhveGF5dnFOWncwVUdzS1o0UXFz?oc=5",
+   "source": "Dellows News",
+   "summary": "RIA PARTNERSが系統用蓄電池取引プラットフォームBLUEHOURを公開 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-05T20:40+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
   },
   {
@@ -625,6 +709,20 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbW9jQ19GSlVoWXBvQzIxM0d3dUpVendNaXItOUhEWjZxb2xNZklic0p5Z3FOZE1WVm40amdjR1B5UzZaYkNmRzh4VVVfX3FmTUh2SDEtbDl0UG1CVUVvVFlSN210R2hMQjNxQ1NPUUhLQlVyNG5zWnQ1OE90TmM?oc=5",
    "source": "Yahoo!ニュース",
    "summary": "大雨で土砂流出のメガソーラー 盛土から大量の廃棄物見つかる 福島県が工事業者2社を行政指導（福島テレビ） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:12+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "dfcc0554f87a290a",
+   "title": "大雨で土砂流出のメガソーラー 盛土から大量の廃棄物見つかる 福島県が工事業者2社を行政指導：ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tX2puRGRveTFmZG5aMXFiYUVzZkRkVklhcHF0STA5OWoyeExmZEJLaTVTWWgzWkl4Rk41LW1VZTFHeE1DeGxhWTdvc2hZVDZ2RTBVQ3JGUUZTWUFNMHJreXZMcnRqcG9sRnlXdjJLN09GTFJiQTBGdXJn?oc=5",
+   "source": "FTV 福島テレビ",
+   "summary": "大雨で土砂流出のメガソーラー 盛土から大量の廃棄物見つかる 福島県が工事業者2社を行政指導：ニュース FTV 福島テレビ",
    "categories": [
     "solar"
    ],
@@ -2422,6 +2520,21 @@
    "storage_topic": "その他"
   },
   {
+   "id": "f933f9dc8f60c4fe",
+   "title": "飯島グリーン工場の太陽光発電設備を拡充 年間約51万kWhの発電を見込み、工場使用電力の約13％を再生可能エネルギーで賄う | ひかり味噌株式会社のプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XSFppWVd3dThrTk1QOWZkWjRiNGNnQWwtMFNXWk9MQ0Y5NS1GQjFZOWRFVllmTnl2RENpaVc5NThEMWNXUUZBbU0xT2dycEJibXZYbDktcUw2ZnF5Q2RWU2QxTUVRUXpRemc?oc=5",
+   "source": "PR TIMES",
+   "summary": "飯島グリーン工場の太陽光発電設備を拡充 年間約51万kWhの発電を見込み、工場使用電力の約13％を再生可能エネルギーで賄う | ひかり味噌株式会社のプレスリリース PR TIMES",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-03T14:00+09:00",
+   "via": "PR TIMES（太陽光）",
+   "topic": "住宅・自家消費",
+   "company": "ひかり味噌株式会社"
+  },
+  {
    "id": "53b85694e74f0dfd",
    "title": "クアンニン省は、住民が屋上に太陽光発電システムを設置するのを支援する計画だ。",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONWNtUVNoRzBIOGVkemh2dlZ4aFBlMUtWaXRjVTUtM1c1bnFZOHN4U0V1Nm1JY1Uwa0NkYThyMkxZY2RNOTR0MkFfREUwN1oxdENuU1JKb1EwTlloTW9FUnp5dUcxVmx1V3QwR2J2WTFpcHotSWNuZnY2MGhabDJuOHBpS1Z5MWxTcEhOZjJEVXI?oc=5",
@@ -3392,6 +3505,20 @@
    "published": "2026-12-02T17:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "発電所・開発"
+  },
+  {
+   "id": "e668d40363d3ffb6",
+   "title": "ファンド組成で蓄電所の資金調達、一気に3カ所 TAOKEが愛知などで",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IMTZadTRIRi1Lb2lpOEttU3Y0WmtKdVZHUURwX3RWSGlVa3l0a3d6RmpYNDBJLXpnblVFMUtMQndXY1RaWU1QcDBObkRTSjNmWjNYMFdUdlAtLW5Ibk04RjJJTVhVSmpHbFlpNHRld0JVb1hTV2pFdTd2MGw?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "ファンド組成で蓄電所の資金調達、一気に3カ所 TAOKEが愛知などで 環境ビジネスオンライン",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-02T17:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "06228149f1bff14d",
@@ -42925,132 +43052,6 @@
    ],
    "type": "news",
    "published": "2026-10-16T10:08+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "7332018dd93da631",
-   "title": "伊東市のメガソーラー許可取り消し 静岡地裁 住民勝訴、弁護団長「期待以上の判決」｜Quebee キュエビー",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zZk90aFBmc3d1Y2FwNHJrUHNGemNXcHBHSnhnVXJSNGM4Y0RUSTh1UmdFYnhhRjNhc0tBVV9LSVVyZUd1ZHltX1pHQkZteEZEdklkQUhiYzg?oc=5",
-   "source": "QAB 琉球朝日放送",
-   "summary": "伊東市のメガソーラー許可取り消し 静岡地裁 住民勝訴、弁護団長「期待以上の判決」｜Quebee キュエビー QAB 琉球朝日放送",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-16T10:08+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "edc81091c135375e",
-   "title": "伊東市のメガソーラー許可取り消し 静岡地裁 住民勝訴、弁護団長「期待以上の判決」（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40dUZrMUVsZzlvdlp1S2E4YUlzSVZsLVJFUlNMMDBwVzZzLVB3VVlNV2s1LU9yNTliSE81ZmUtQ2dNQjduMml1MmprYWJRYnJKbF9vTjBFd29tTGVwNmU5LVZXS1lTOWthbnFFU0xDX2hZSmFEb3NsNU1JcnJUVVE?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "伊東市のメガソーラー許可取り消し 静岡地裁 住民勝訴、弁護団長「期待以上の判決」（テレビ朝日系（ANN）） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-16T10:08+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "18c313e13b4d25da",
-   "title": "テスホールディングス、島根県で容量8.2MWhの系統用蓄電所を受注",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iaGRFV0lFdVVISWR5LWpYY1JJQUxjWVBtZ0d1UnljVF8tMXNlWUlpOWNBaXJZTHRXaXY5QmJURHpwSE1Ba3lHOEp3R2NEcXkyekJZ?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "テスホールディングス、島根県で容量8.2MWhの系統用蓄電所を受注 ニュースメディアVOIX",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-16T10:03+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "d43551830401f32d",
-   "title": "「系統用蓄電池プロジェクトの基礎と主要契約・交渉等に係る重要ポイント」と題して、ベーカー&マッケンジー法律事務所（外国法共同事業） 玉川 雅文氏によるセミナーを2026年11月18日(水)に開催!!｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jZ2hpMG9hLXVRQl9HN3JzRzhTM1doWkcydDBMTHF2dThPQnFWMDVHRkQyeXM5dC1kTzAxenFQUVlteVpwRFZGRlZxdExKTGxDdUpkaThDUDJLM3hzU18wWE1qUDZ1Y1Q0QUFGQVRkelVfZw?oc=5",
-   "source": "Infoseek",
-   "summary": "「系統用蓄電池プロジェクトの基礎と主要契約・交渉等に係る重要ポイント」と題して、ベーカー&マッケンジー法律事務所（外国法共同事業） 玉川 雅文氏によるセミナーを2026年11月18日(水)に開催!!｜Infoseekニュース Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-16T10:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "211de6e102a8ef1f",
-   "title": "【系統用蓄電池の複数契約案件が開発段階へ】2026年9月末時点の事業進捗を公表｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91SndQcUx0STU5Q1VkYkgtdlNIZGFSMm1tQThKcVpJZXJOQ0ZEQUsyUVR5dFhTUmlaM3VXYVpHbGM1TTRIQ3pCUGl6bHp4ZkxGYXNzWGtpMFhIRmhsRENiZDFDSXJna25UYi1iaEoyN3czUQ?oc=5",
-   "source": "Infoseek",
-   "summary": "【系統用蓄電池の複数契約案件が開発段階へ】2026年9月末時点の事業進捗を公表｜Infoseekニュース Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-16T09:50+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "c11db6e3d1ae9f9a",
-   "title": "蓄電池の収益性向上へ、日本気象協会の市場価格予想×台湾外資のアルゴリズム",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01cDBOd2htUngzTXlXOFpKN2U0UFowallVbXlZdS03bFJUVm1lWjN2WFVoYm44R1dGSWxnbjRsWndyY0NXa0c3aWw3Y1RCbkpXa2djcFlsTm1QcjcyUkFOcUNGT2hpQ0dRT21YeWF4MW9hOW12RVRUN2dadFI?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "蓄電池の収益性向上へ、日本気象協会の市場価格予想×台湾外資のアルゴリズム 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-16T09:27+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "1dba1b43d970679e",
-   "title": "系統用蓄電池の収益性向上へ 日本気象協と台湾系会社、市場価格予測で連携",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01cDBOd2htUngzTXlXOFpKN2U0UFowallVbXlZdS03bFJUVm1lWjN2WFVoYm44R1dGSWxnbjRsWndyY0NXa0c3aWw3Y1RCbkpXa2djcFlsTm1QcjcyUkFOcUNGT2hpQ0dRT21YeWF4MW9hOW12RVRUN2dadFI?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "系統用蓄電池の収益性向上へ 日本気象協と台湾系会社、市場価格予測で連携 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-16T09:11+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "3d266c8f9ddad91e",
-   "title": "太陽光発電の余剰をテスラへ自動充電、NatureのスマホHEMS新機能",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NR1hQWHI0VFhpeE5aSFJqVXNxNFRSVWVISjBMMnBmOW04b1BIbHd3UllvLVlCTDZpXzdVcDdVVUxSdURBZk1QdHhOSVFJZWtOenk5bV9Nc2o0MFhoYVpBczdCT3NROGs?oc=5",
-   "source": "家電 Watch",
-   "summary": "太陽光発電の余剰をテスラへ自動充電、NatureのスマホHEMS新機能 家電 Watch",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-16T09:04+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "eff10d79895317ea",
-   "title": "【朗報📣】【静岡・伊東のメガソーラー許可取り消し 静岡地裁「住民軽視、本末転倒の事務処理」と非...",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ya3ZOVVVkVVVRUjU3VzJDMG9JRGdCVGRZOTJON3pQTkRMQkFjZzQ5TThCb3RYYWY3aDZzUUU4VGhuZmtZZXIxYlFQc1NKZ2MxVEF6NUZSREVzbXR5MWc?oc=5",
-   "source": "選挙ドットコム",
-   "summary": "【朗報📣】【静岡・伊東のメガソーラー許可取り消し 静岡地裁「住民軽視、本末転倒の事務処理」と非... 選挙ドットコム",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-16T08:03+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "トラブル・地域"
   }
