@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T18:26+09:00",
+ "updated_at": "2026-12-06T22:52+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,34 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "7b86396ced1e10c6",
+   "title": "荒漠地資源活用の太陽光発電複合プロジェクト実施 中国寧夏・石嘴山市",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoNnVPdDRlYTJvXzE1THhzUlJNbTFlanJVRXpvTWtPcWRQMnYxdnNuZUxYRnp3VDVPLUJ1em5pUGM4UEtZbzVSbG9lcHFvaGd5SGQyS3BkOUJMenozZXcycldDaUZaTHhfaWowWmlB?oc=5",
+   "source": "au Webポータル",
+   "summary": "荒漠地資源活用の太陽光発電複合プロジェクト実施 中国寧夏・石嘴山市 au Webポータル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-06T19:33+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "79967debd5bb0130",
+   "title": "鉱山排水の湖で太陽光発電、グリーン発展に貢献 中国寧夏回族自治区",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YYms3aFFQY0h5c1hIQzVLZnFGQnJFMjhMTHdWY3dUZFh0LWJBc2phMDNEYk84T19mSHIxVG1yOXctMlFWbWxqeEprdXZpdFk1NjNIVmh5SThmbmU5bGhIWEM2UjVxb2RlUHA2QkFn?oc=5",
+   "source": "au Webポータル",
+   "summary": "鉱山排水の湖で太陽光発電、グリーン発展に貢献 中国寧夏回族自治区 au Webポータル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-06T18:47+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
   {
    "id": "56253c6a3f5025ae",
    "title": "系統用蓄電池のよくある思い込みは正しいのか――参入・収益・電池・安全をめぐる10の誤解を読み解くウェビナーを開催",
@@ -43025,35 +43053,6 @@
    "published": "2026-10-16T08:03+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "トラブル・地域"
-  },
-  {
-   "id": "84045bdf45c465ef",
-   "title": "GBP株式会社、JEMA「第75回 電機工業技術功績者表彰」において優良賞を受賞 ～太陽光発電所の銅線盗難・コスト高騰などの課題に対応する「幹線アルミ化ソリューション」の開発が評価～ | GBP株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBETXZJQ256R0VaZVFFZ09rS3V6S1Vrd0lsSDRRUm5HVUVYMG9YQTJ1RkZ1M1dEOUxPODFJME9CSkVobGlNT216RkdJdDdjUlJZY1ZIUHdsb1VIejExcnh1ZFdieG5PSjlEWkE?oc=5",
-   "source": "PR TIMES",
-   "summary": "GBP株式会社、JEMA「第75回 電機工業技術功績者表彰」において優良賞を受賞 ～太陽光発電所の銅線盗難・コスト高騰などの課題に対応する「幹線アルミ化ソリューション」の開発が評価～ | GBP株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-16T08:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "トラブル・地域",
-   "company": "GBP株式会社"
-  },
-  {
-   "id": "85328b7b574b1e61",
-   "title": "オーロラ・エナジー・リサーチ、AMP-lifyの美浜町蓄電池計画の分析支援",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YekdPOTI4MnRDWEI5d25wYTNKdDlTeUlyaWFWUkVRckpOUE1lckJZcmVjeGh0dzFiZ19nM2JTQldEdVJWZnZmUFZLWkU5MmRRTnZYNXBRQVN6SVN1ZjFtRU85cjhDcWQt?oc=5",
-   "source": "Dellows News",
-   "summary": "オーロラ・エナジー・リサーチ、AMP-lifyの美浜町蓄電池計画の分析支援 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-16T07:43+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
   }
  ]
 }
