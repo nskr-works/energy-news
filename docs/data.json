@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T01:04+09:00",
+ "updated_at": "2026-12-08T05:58+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,48 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "dd2a08ab5a73f7a9",
+   "title": "福島で太陽光パネル工場稼働 長州産､27年春にも米輸出",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZRmV6N1NIcWs2T2w0RnFpZ1d6b0twa1JFRldaakRkR3hBLWF5SVhlWFg4aThxMzZjaUlFZjdEcU42bzl1Z1VQSUt5TXdESDNtMmFTZkpQb0o1THZCeUJjcnBjZlhrUm5Gd1ZyejdGanB1N0tMQWpF?oc=5",
+   "source": "日本経済新聞",
+   "summary": "福島で太陽光パネル工場稼働 長州産､27年春にも米輸出 日本経済新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T05:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
+  {
+   "id": "f21ee81eb03af36a",
+   "title": "電磁砲で10連射 防衛装備庁、民生用蓄電池で急速充放電",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02438/111800052/",
+   "source": "日経クロステック",
+   "summary": "防衛装備庁が実用化を目指している「レールガン（電磁砲）」において、課題とされている電源の小型化や連射の実現に向けて一歩前進した。今回、民生用の蓄電池を用いて電源システムを構築するとともに、連射に対応したレールガンシステムを新規に開発することで、発射間隔10秒で10連射することに成功した。",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T05:00+09:00",
+   "via": "日経クロステック",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "64b3880ba5f72e8e",
+   "title": "ロシアが軌道上で超軽量ペロブスカイト太陽電池の試験を実施。",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWlKOHNJbDQxR1RWSVoxaEhma3NUb0ZLbkd0OHV1SUJRMXFDNjVfZXU5cG1LOFRvRG1BN0ZSQWxUY2VSOGpQbkpYR09TYmNEaFlrNWlGM1h2N2JVUlhGM2h4ZU9nN18teWRScTZPMmcyOWdNc2NVU21ydi1Cdjh6bDFCZ1V3OWJhbkNxZ2Q4WQ?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "ロシアが軌道上で超軽量ペロブスカイト太陽電池の試験を実施。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-07T23:39+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
   {
    "id": "760dbe2408678880",
    "title": "中国「砂漠に太陽光パネルの海を作れば、緑化もできて一石二鳥じゃん」",
@@ -46,6 +88,20 @@
    "published": "2026-12-07T22:30+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "797886edbd4697ec",
+   "title": "使用済み太陽光パネルを板ガラスに再生、AGC・関電など5社が27年度めど国内初実証",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVR0lmcUJxVVl1QXEtbWwwMXN5aUdHM19vQkFnTU9IbGZOdGE5YnFzb3owVHNhalpoTko0U0tQeXJUWmpvRHpjZjl4UGYxZjM5UmJkVEZYbFdVYzhOUkF6MFRKNVozVTQzTDZyVG5CeS1mTTVB?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "使用済み太陽光パネルを板ガラスに再生、AGC・関電など5社が27年度めど国内初実証 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-07T21:37+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "f4fee42760194816",
@@ -1295,6 +1351,20 @@
    "published": "2026-12-05T18:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "9b3653f0830be615",
+   "title": "中国、ＡＩ技術の輸出規制強化 太陽光発電も対象",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oNGhNZloyd0dodjNsUlVwRGZqQUI1S2g4U0tzSUY0VFVLcmtrM205RWN1WHpvNVR4TlozZEdic240NThQQVNpdjd1UTY0WHNMR0M3Rl9lR2w?oc=5",
+   "source": "山陽新聞",
+   "summary": "中国、ＡＩ技術の輸出規制強化 太陽光発電も対象 山陽新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-05T17:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
   },
   {
    "id": "959b216e8ecde803",
@@ -42993,76 +43063,6 @@
    "published": "2026-10-17T13:14+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "トラブル・地域"
-  },
-  {
-   "id": "561084338abf8db8",
-   "title": "メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野（Daiichi-TV（静岡第一テレビ））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81cnlXWGRmcUxWWGVaRUY5ZW5ja3lvdU9YYmgxbXZqUFB2UU5FYVVQb0FseE1qMFlHMFdqS1NDbmIwVmFITEdSNUhLRW02aW9fR3NlT09RcjhsenVBcGRNLWdOdlQ5VlJhTkJMOTFpWmNKSXRUTHBheFZUNXFBMXc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野（Daiichi-TV（静岡第一テレビ）） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-17T13:13+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "bea8c27796a4c39c",
-   "title": "メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野（2026年10月16日掲載）｜Daiichi-TV NEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUQ5eXpSU3lIcHg2MGxsRWExNjQ0RkJubC1ITlZBMFpGRDNmTlNTSXVybTRfeGNzSjBoVk03c2JvcUo2RzFmNHR4TjNOcHE0d0o5OVRhZ3NreG1PaDJUeG5oZkc5d1luLXJOQUtMRDBqajBuQkhaTDVLMjR1Y2pPVDIxNlFKV00?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野（2026年10月16日掲載）｜Daiichi-TV NEWS NNN 日テレNEWS NNN",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-17T13:13+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "c1209d063e04b9fa",
-   "title": "【画像】メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZVFhZGVBY0FoUWs4dmtfSjhlZ3hOUlRKMjRGd1VBSVRYZG5fbkJWd3c1M1Q5MG5icjQ5Umo1T3hhSlJoWWxuQXdnaUIxRHhIQkE5bTFGb1hTQ3JXemZ5eW9UTmNGTUZiNFYySmFfSlZlcUx5eF9lYXlFMWI?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野 ライブドアニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-17T13:13+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "67d9fe6be3ac7e66",
-   "title": "【想定年利25％・運用約11ヵ月】系統用蓄電所の開発から販売までを支える『熊本市東区小山町 蓄電インフラ開発・販売ファンド』開示＆募集開始｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ib3RiRzdGbHZzRk5VWHhMMEZzcTFlUjlzdzg1bm5RSjZyZlAyLVBaUk15cThGT3ZJNFZ0bDlhSjZNZWZMdnRvN2pCZzlhMWdCZW5BTTFZOVExRnh0YmhQWGNLMTFCMzZBTTU3NTBOSXFTZw?oc=5",
-   "source": "Infoseek",
-   "summary": "【想定年利25％・運用約11ヵ月】系統用蓄電所の開発から販売までを支える『熊本市東区小山町 蓄電インフラ開発・販売ファンド』開示＆募集開始｜Infoseekニュース Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-17T12:15+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "25f3f5c3c168f047",
-   "title": "【想定年利25％・運用約11ヵ月】系統用蓄電所の開発から販売までを支える『熊本市東区小山町",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OVlVTeWxUWERsRFNFd1pfcjY0dFZ0eU1tZHotN1hTTV9WaTMxcVRsaDZRVmpFblBoQkVSM3dxOTZPNGdlTl8tbGx3UWx0RjBOT3V3bw?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "【想定年利25％・運用約11ヵ月】系統用蓄電所の開発から販売までを支える『熊本市東区小山町 ニコニコニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-17T12:15+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
   }
  ]
 }
