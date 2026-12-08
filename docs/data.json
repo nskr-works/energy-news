@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T00:50+09:00",
+ "updated_at": "2026-12-09T04:42+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -92,6 +92,21 @@
    "published": "2026-12-08T20:43+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "0c39ac5190e9838a",
+   "title": "「（仮称）新発田太陽光発電事業計画段階環境配慮書」 に対する環境大臣意見 本事業は、合同",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XLWRrbDNMcGtLVkRIbDZBOWlWZHExUHBhaUdMZklmWllqQUxGNnV0LUZ0S1kwQU9FY21WRDVrYmd3cXVBVDR3YnhHY0s3c2FWVWVlNkhn?oc=5",
+   "source": "環境省",
+   "summary": "「（仮称）新発田太陽光発電事業計画段階環境配慮書」 に対する環境大臣意見 本事業は、合同 環境省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-08T20:42+09:00",
+   "via": "環境省",
+   "topic": "政策・制度",
+   "company": ""
   },
   {
    "id": "551a0b21c5d92ed1",
@@ -662,6 +677,20 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "その他",
    "company": "株式会社グローバルクラウドエステート"
+  },
+  {
+   "id": "55319fcbbcac5619",
+   "title": "CAMEL、栃木那須の系統用蓄電池ファンドを再募集",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LVkUzdFp3dUk5Z0lyRWx6bHFpWGRneEFUbUxtLVotWUpRaURuV0k5ZFdKSTRuSy04eERmYlFWVzRZNmpjcmpZ?oc=5",
+   "source": "Dellows News",
+   "summary": "CAMEL、栃木那須の系統用蓄電池ファンドを再募集 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T08:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "c6ead3f6de4f8772",
@@ -4251,6 +4280,20 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "その他",
    "company": "日本蓄電池株式会社"
+  },
+  {
+   "id": "973e7cb4485c86dc",
+   "title": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC池田町八幡蓄電所」受電開始｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTYm9IcFNIbzRFbm9XbWxZOVZqTEFfQ09CckNBVEdPbkoxTGgzTEF5TlM0dkwwZUtXZVg4dzM0R2gzRVVCaUlGTEdlNnc4M0FydzhXYVIweDk2SHJFMkJUR25vVW9aTHRNMEVURjRqTFl2dw?oc=5",
+   "source": "Infoseek",
+   "summary": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC池田町八幡蓄電所」受電開始｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-03T15:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "cdcd6d7522dae960",
@@ -43021,50 +43064,6 @@
    "published": "2026-10-19T10:14+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
-  },
-  {
-   "id": "ccc917e93e90ce75",
-   "title": "富士電機と日本気象協会、系統用蓄電池の運用領域で事業連携 ～蓄電池運用の最適化と収益性向上に向けた意思決定支援を強化～ | ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2TWNwSEhvd1RSb2NOWjV5dWczWm84bXAxZy1DeHdFLVdzT3lkTVAzdW12TENyTFAtNmdhNjBXZlJzMHFUSTl6NHNydVFOY3dQUU9r?oc=5",
-   "source": "一般財団法人 日本気象協会",
-   "summary": "富士電機と日本気象協会、系統用蓄電池の運用領域で事業連携 ～蓄電池運用の最適化と収益性向上に向けた意思決定支援を強化～ | ニュース 一般財団法人 日本気象協会",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-19T10:04+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "30bb8165d4cc1f59",
-   "title": "【日本蓄電池株式会社】系統用蓄電池事業ファンドの組成及び運営開始のお知らせ",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52TUFnT0ZnMWxIT3g2X3l3aTNjU3U0cnpkMGM4NWFvVXdTQmF2Y3NCUS02YTIwQVJVRDVxTjMxUFZqdldXbkpCZXJDZzhBa1J1R3hFUVIzbEdXODk4SHBJejRCOW9veDJUcVE?oc=5",
-   "source": "PR TIMES",
-   "summary": "【日本蓄電池株式会社】系統用蓄電池事業ファンドの組成及び運営開始のお知らせ PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-19T10:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "日本蓄電池株式会社"
-  },
-  {
-   "id": "d285322490eea168",
-   "title": "系統用蓄電池事業ファンドの組成及び運営開始のお知らせ",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EMFpFRWVfbENxRjktWElKa19tRm1QbFAzSjI2SVIzMEoxdEV6VlhmbEp4cU14eFBTR1JydWw0X2R2MW1zV2lCRjZKVTItUnRyaVVPZDlCaGl1M1ItRjc5R1Z3bHRWQlNiRGc?oc=5",
-   "source": "PR TIMES",
-   "summary": "系統用蓄電池事業ファンドの組成及び運営開始のお知らせ PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-19T10:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "storage_topic": "その他",
-   "company": "RSアセットアドバイザーズ株式会社"
   }
  ]
 }
