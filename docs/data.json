@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T05:58+09:00",
+ "updated_at": "2026-12-08T16:16+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,401 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "adb43280c8a23338",
+   "title": "使用済み太陽光パネルのガラスを水平リサイクル AGCなどが実証へ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHSVoxVzB6SEEwTXR5aW9HbVlCMFd6TFNtamhXY3pxekVOaWtFc2wxN2djQ0gyR1VZOGtRUWM1UVJkTWkxMTZzRFo3NGFWRXVlMEpDeVdMbnlxMjdTRlh6a1pCZHVyUTQ?oc=5",
+   "source": "朝日新聞",
+   "summary": "使用済み太陽光パネルのガラスを水平リサイクル AGCなどが実証へ 朝日新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T15:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "27e4181d23996f9c",
+   "title": "需給調整市場・卸電力市場への接続機能をモジュール化した「ENES 市場接続キット」を提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VRVBPMDc2M3MxNGJKX0dQNy12NHk4el9UWkN0d28tUS1BUmRzaWpLQUNCMVc4SktXQ1k4d0dlc0hVTFZ2TExqTEVMWUo2ZkFPTjFFYzFQNHlDX0kya3BaTkxxWEU4R2hk?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "需給調整市場・卸電力市場への接続機能をモジュール化した「ENES 市場接続キット」を提供開始 ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T14:15+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "ff5446ebe4367ad0",
+   "title": "蓄電所（系統用蓄電池）の待機の値段は、なぜ管区で違うのか 北陸が高く四国が安い理由を解く記事を11月30日に公開、連載は全7本に",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iaWd6RHNSM01yU3N6bFlEZmdVWDh5WUs2ak1Fb2Z1WTBRcGxJTWp2UFA2cjVZTWp0R2NYLUgxRE01b2ZMS1MxX09fV3htRkFtWm9VZVhTYzRyZEk?oc=5",
+   "source": "valuepress",
+   "summary": "蓄電所（系統用蓄電池）の待機の値段は、なぜ管区で違うのか 北陸が高く四国が安い理由を解く記事を11月30日に公開、連載は全7本に valuepress",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T14:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "164e9cb31ef25662",
+   "title": "太陽光パネルの下で農業 「エネルギーと食の自給自足」狙う14代目 [香川県]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PeXRqUjRyeGdHXzBOX0pqRUVycUlwZmNFSHJIVzRUUWFkVjB6WTBWQmEtbmJfU1EyYXJiSWdtcS1xcFZOajN4TXlJVFkzbHNHMjJOV1QwQm8xMnYzQzMyQzlsMkc5eTQ?oc=5",
+   "source": "朝日新聞",
+   "summary": "太陽光パネルの下で農業 「エネルギーと食の自給自足」狙う14代目 [香川県] 朝日新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T14:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "75aeb54f06a5f6ed",
+   "title": "蓄電池向け需給調整市場の枠、11月は中部96%、東京81%",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16QVlxLTdfUk1fZDlwMWNnNnhmRFdkUFZIRmFVTlN6TF9FakdwN0tvNWl5b2tUMWhkanNIM0pQWk9hV0NtUG1V?oc=5",
+   "source": "Dellows News",
+   "summary": "蓄電池向け需給調整市場の枠、11月は中部96%、東京81% Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T14:00+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "23ff4a270446c327",
+   "title": "希少金属の代替になる合金粒子開発、有機薄膜太陽電池に活用 28年度事業化",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NcGZrUDhNQ1lTOWJCY1dFNTFkclpCcVY1Y0dtR1ByenVibks4OExhbmRZMHZBQ2doYVpHRTBOd3AtaWh5WERRZEtqcHFBQ2hZbEVGM2VDcDRSQVpvYkpuc0Q0YzBOZWlCTXVLNkxqSEtBTC1GNVQ4RDIxTTg?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "希少金属の代替になる合金粒子開発、有機薄膜太陽電池に活用 28年度事業化 環境ビジネスオンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T13:49+09:00",
+   "via": "環境ビジネス",
+   "topic": "その他"
+  },
+  {
+   "id": "0036316e08b7bd8c",
+   "title": "電力・エネルギー省、屋上太陽光発電事業への投資を呼びかけ – ミャンマー最新ニュース・情報誌",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtU2lFT3NqRWNyTGFGMzlYY0ZJSXlzdHNVLUVMZ3JLSUxsbEQyWFNvR2Fhb0l3QjhDVTUtZ3NLNnhJLW1sSk1pa3NHSVByenJTLVg4bVN4VlNUblduWFU0cHpQdE9aOTQ?oc=5",
+   "source": "MYANMAR JAPON",
+   "summary": "電力・エネルギー省、屋上太陽光発電事業への投資を呼びかけ – ミャンマー最新ニュース・情報誌 MYANMAR JAPON",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T13:46+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
+  },
+  {
+   "id": "bb29f6810fe4c727",
+   "title": "東急建設／大分県臼杵市の太陽光発電所の事業方式をＦＩＰに転換",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTd2dxTC1SWF9UYWxYckk4Rnp1N3RCdXc5QUJMTFNPN3h5WkNwTWh1TUtRSEt3UlJkb0prN1lkNFhNVXFHVm5J?oc=5",
+   "source": "日刊建設工業新聞",
+   "summary": "東急建設／大分県臼杵市の太陽光発電所の事業方式をＦＩＰに転換 日刊建設工業新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T13:19+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "be73d71987242eca",
+   "title": "中国：ペロブスカイト長寿命化に新技術、１０００時間稼働後も効率９５％維持(サーチナ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzVUVmYyYVdiSFBmQW51TjREVmlFWlB0bk4wdzhqekI1WkRCSG9wdHc2dVFzS3dKME1uazFEMnZaN25wVWN0RFNtZW5vZnZlWFFyS2NrSUdRbFQ0eTJ2YWhkM1Rud1FDMUxSLWtwd2RFSHNEbW5LejJPeXlrMWctZHFrZ3ZVZG8?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "中国：ペロブスカイト長寿命化に新技術、１０００時間稼働後も効率９５％維持(サーチナ) Yahoo!ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T13:12+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "1c4d855238604772",
+   "title": "Bluefield Energy、ハンファジャパンの低圧系統用蓄電所事業にアグリゲーターとして参画 需給調整市場と時間前市場を組み合わせたAI運用｜プレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11YjlDQTNlTDVNcnhORi1IeVZsa0FKN2pUOE8wbHh3R0ZvdHRteWZWLTZjRXAwV3dTTU5JdGVrZkJkd0prM0VN?oc=5",
+   "source": "新電力ネット",
+   "summary": "Bluefield Energy、ハンファジャパンの低圧系統用蓄電所事業にアグリゲーターとして参画 需給調整市場と時間前市場を組み合わせたAI運用｜プレスリリース 新電力ネット",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T13:10+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "低圧"
+  },
+  {
+   "id": "8fdb4495ba634b16",
+   "title": "二本松のメガソーラー 敷地内に不法投棄 県が事業者に行政指導",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9USkpMMEI5cFFjcFpneHlJaWJkYVVWMElYeTRia1FPdmlRenNFTWJqT1lVYy1tb3Fua2w0Nzd4SUptMWNURjdqTllKcUFObE9kVHVWMnFocUZRQ2pyWHow?oc=5",
+   "source": "NHKニュース",
+   "summary": "二本松のメガソーラー 敷地内に不法投棄 県が事業者に行政指導 NHKニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T12:48+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "fa74e3261d21f3e3",
+   "title": "三井不動産、使用済み太陽光パネルを建物ガラスに再利用",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GVUtXVHE0bGZyQXNvbGFReThsTk41ZXVBUnp0Szd2NldjQWNOc3IzaHB1VzBtZnZHdjJnSFlyckpiNDNYNlhCc2R4Ymh0dVpMaWFPS0xn?oc=5",
+   "source": "Housing Tribune Online",
+   "summary": "三井不動産、使用済み太陽光パネルを建物ガラスに再利用 Housing Tribune Online",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T12:35+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "その他"
+  },
+  {
+   "id": "5d0c6bc20ddf9518",
+   "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】長野系統用蓄電所担保ローンファンドID1222』を募集開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56M2tDUVJMZDJwdldyWTdNdXkwZm1zNGJyX21NNU1FYkdCNk1kQUttSGI4WUxZNktRMDZGa2I4dTNycXNDeFdCUUtxemk3Vkl3bEtaRWtIa2VCajNDWmV4MHZ5dGxNX0FZblE?oc=5",
+   "source": "PR TIMES",
+   "summary": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】長野系統用蓄電所担保ローンファンドID1222』を募集開始 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-08T12:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他",
+   "company": "SAMURAI証券株式会社"
+  },
+  {
+   "id": "7d36b5e34f604a8a",
+   "title": "オルタナバンク、長野系統用蓄電所担保ローンファンドを募集へ",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiNVlJVy1IZEhXMk5JcWlaVmtSLWJBUEg1bkVveUtfc2QxOXNCN0tlNDRzQVluNmJsTmlRY0JxSkxPMWEwVmlN?oc=5",
+   "source": "Dellows News",
+   "summary": "オルタナバンク、長野系統用蓄電所担保ローンファンドを募集へ Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T12:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "3ad2fde655c02f2a",
+   "title": "オルタナバンク、長野系統用蓄電所担保ローンファンド募集",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvZ1lCb01NaWE4NndyLUZxSVpZenhRNS1za2hQdVl6WnBIc3hJNDV6SnEtMFFQMGdIZU01Ym4xSGgzZzE2cEIw?oc=5",
+   "source": "Dellows News",
+   "summary": "オルタナバンク、長野系統用蓄電所担保ローンファンド募集 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T12:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "1cc509455a54eab7",
+   "title": "Tensor Energy、Univers、novis、ふくしまエナジーの4社、福島県内で低圧系統用蓄電所100カ所を共同展開。第1号蓄電所が受電開始 - 写真・画像(1/1)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfZFZRYlNWb05abXZybnBfN25WNFVZMnoxUk84Q3JlVldCVUNpczBlQzEtdXNHc1BnblV2QVUtRFVTNW1LbHN5b3llWGxFbkwzMVpZX0JBbw?oc=5",
+   "source": "西日本新聞me",
+   "summary": "Tensor Energy、Univers、novis、ふくしまエナジーの4社、福島県内で低圧系統用蓄電所100カ所を共同展開。第1号蓄電所が受電開始 - 写真・画像(1/1) 西日本新聞me",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T11:41+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "低圧"
+  },
+  {
+   "id": "3c2609c870cbd6a7",
+   "title": "商船三井、東京ガス向けのウインドチャレンジャー搭載LNG船を開発",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEWlNtQ196bE5jRHFLNFVMYnRydW0ydDZTMGhfc1RNNkJjX2V2ajIzMC1ZbGk3eUFjb1E1Xy1zdTBhS1NYN2VGRUlNTDhQbDZOaldYZG5vUzEzc2NJSm1mTlEzMmEzdENZMnljeV9uS3pER05Y?oc=5",
+   "source": "日経BP",
+   "summary": "商船三井、東京ガス向けのウインドチャレンジャー搭載LNG船を開発 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T10:54+09:00",
+   "via": "メガソーラービジネス（日経BP）",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "023f2a2ce52d4b92",
+   "title": "Jパワー、ベトナムの太陽光発電事業者に出資参画",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MYVYxem1zSkRvVUR5dS1zSE1UNmlQRE1hbFh1ZC13bFBXNTlxMmRPVDVzVUZhV21sQjV1dVpvWUNZNWk3TWZCRHNjbXNOUFZaT0kyMFNHNUhac0ZuX2pHSUZad2pJYVBTT1AxWTJBMFdISkFU?oc=5",
+   "source": "日経BP",
+   "summary": "Jパワー、ベトナムの太陽光発電事業者に出資参画 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T10:49+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "52f34ac743c1e6b3",
+   "title": "日本が育てたソーラーシェアリング、「農家主役」でアジアでも普及へ",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE90SF81RjVMdHZGTkNWeGRrT1NreUF4ZUFJbzM0d1RqMDdCazBPZjZLSVJyOFpKTWs5RG9leEh0TW5Pa1RsRm5jTA?oc=5",
+   "source": "オルタナ",
+   "summary": "日本が育てたソーラーシェアリング、「農家主役」でアジアでも普及へ オルタナ",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T10:32+09:00",
+   "via": "Googleニュース「営農型太陽光」",
+   "topic": "営農型"
+  },
+  {
+   "id": "5dc9b61eb4abd282",
+   "title": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL94号 栃木那須系統連携蓄電池シリーズ",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JVm9qRVc4Mi0xWXRFLUljUjA4eXhlVkswZlVpNDNtYVhSN2RWM0NHYlJxaXBmUUhaLWkxcEtUeGZfMmlTTVlIMmJRLWlHQTlyMjFXNHlvTlhhMmQyNmlERUx3VnFxX2V6SWhCY212ODBCVERKbmc?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL94号 栃木那須系統連携蓄電池シリーズ ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T10:15+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "0ebe9fdc93bd3be8",
+   "title": "蓄電所マーケット英語版、登録なしで売り案件253件を公開",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE96VldLaWc3eWRWNjhCUVBaQl8xV3YxeHYySXJrQlZEdTc0ZW9mZ090YWVMWDVxLU1GcE9oNlhxTnRaRWY4N2tv?oc=5",
+   "source": "Dellows News",
+   "summary": "蓄電所マーケット英語版、登録なしで売り案件253件を公開 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T10:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "909f8df0c4fb8859",
+   "title": "新南愛知カントリークラブ様にソーラーカーポート設置",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NQWxZQV9XS0ZrYUk4Z0NSTm9ZdjlDWXpJZWpBbjZ2eDlVaTFNS3VRbHF0bE9tTG5xVmtsdG9uX3pnU25oa0JuekItazB5SUFuTlRJU1p4REhwU2N3ZnFGZ1JKS2xkM2hnTUE?oc=5",
+   "source": "PR TIMES",
+   "summary": "新南愛知カントリークラブ様にソーラーカーポート設置 PR TIMES",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-08T10:00+09:00",
+   "via": "PR TIMES（太陽光）",
+   "topic": "住宅・自家消費",
+   "company": "CPower株式会社"
+  },
+  {
+   "id": "b7de4cfd797a6d70",
+   "title": "日本のペロブスカイト太陽電池製造市場：100MWの生産能力拡大、フレキシブル太陽電池の革新、新たな製造投資機会",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XT3lxaElLY3IxTktLMXpnLURXR0Z3OVViU0EzSWNpcFh4bnYwTFF4ZjZwUkFhMF9RZlZUdS1UaFVGZ3NkUGVkdUtfUUZGWXBGQXJr?oc=5",
+   "source": "ドリームニュース",
+   "summary": "日本のペロブスカイト太陽電池製造市場：100MWの生産能力拡大、フレキシブル太陽電池の革新、新たな製造投資機会 ドリームニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T09:24+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "c0c6902062495ea2",
+   "title": "Tensor Energy、Univers、novis、ふくしまエナジーの4社、福島県内で低圧系統用蓄電所100カ所を共同展開。第1号蓄電所が受電開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jbXhrSno5WUNNZGNQN3V0MmY1b0NEOHhsX0pBazRERTBiUk8yaks2V2ZTRnVla3dXMFlHQ0plWlpsNjJjVVhndWlvWXF4anVIaHNnb2tMOEZNUmRnVkVLU2diUXVCM1F6UGc?oc=5",
+   "source": "PR TIMES",
+   "summary": "Tensor Energy、Univers、novis、ふくしまエナジーの4社、福島県内で低圧系統用蓄電所100カ所を共同展開。第1号蓄電所が受電開始 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-08T09:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "低圧",
+   "company": "Tensor Energy株式会社"
+  },
+  {
+   "id": "e6e79e28cdaf01b2",
+   "title": "福島県内の低圧蓄電所、第1号が受電開始 4社が100カ所を計画",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDWkRDNm1vaXlFQ0xlS281OEV2VEZicjdsMTQzS0RsVXhfSEVUNkw5bGcwU3VCdVRaVHlPd3F6MnpmSVgxd3VF?oc=5",
+   "source": "Dellows News",
+   "summary": "福島県内の低圧蓄電所、第1号が受電開始 4社が100カ所を計画 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T09:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "低圧"
+  },
+  {
+   "id": "c6ead3f6de4f8772",
+   "title": "【日本】積水化学と東電HD、フィルム型ペロブスカイト太陽電池の普及で提携。製造から施工まで | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MZXY4TENmWVM5d0dBdTlJVjhtTHRvcGF0ci05c1QwcUZsTmNLOXNsOVZWODhHc1doYmczNTJRVzl3M1JUWlFLekdqT0p6ay1COWdRLTVlblNBUlFDc0Z4UmE0ZnFTMFdzZ2pB0gFwQVVfeXFMT2JzZ3JBUjhOdkhzWW1XeDIxdEtVaEc5MGt5SHYyUGhHbHlpTzZlOWJ2ZTZ0NDVxMWZvNUs2elFCLUZRczY2OWxaQmxHQVdKbzBfOEpqNndPb0lTTk14MkFfcTB1bDVrRWRKaFZ1NEFnaA?oc=5",
+   "source": "Sustainable Japan",
+   "summary": "【日本】積水化学と東電HD、フィルム型ペロブスカイト太陽電池の普及で提携。製造から施工まで | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs Sustainable Japan",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T07:51+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "3020a302ce91a8b0",
+   "title": "事業用太陽光と住宅用の導入ペースが逆転 太陽光・風力発電の導入・コスト動向",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Fb3RWQV9VYkpleGhqdTRqVll6M0tLc04yd0NCblo5RFh2Rlh2bm1EdWZlbWx1QTJ4VC1Ra2hUQ1Z4X0gxOFhuUW4wUnF6SWY0dDU5UGJNYkpzN05SVVNOMHVOUW5rbmdIaExEcm9EeHVXOVNhQWtV?oc=5",
+   "source": "ITmedia",
+   "summary": "事業用太陽光と住宅用の導入ペースが逆転 太陽光・風力発電の導入・コスト動向 ITmedia",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T07:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
+  {
+   "id": "de42a2d4fa3bd320",
+   "title": "大阪ガス社長・藤原正隆氏に聞く／蓄電池の受託開発に期待",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNYVZHVncyRHJ2dkdtWjdtLWd5Wk1XX3Zwa215djhfZnc4aUhraWRmWWhuUFRaRkExandwNEJBVlVUWC1oUUdyM01kemQydko2blNIMldCMA?oc=5",
+   "source": "電気新聞ウェブサイト",
+   "summary": "大阪ガス社長・藤原正隆氏に聞く／蓄電池の受託開発に期待 – 電気新聞ウェブサイト",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T06:01+09:00",
+   "via": "電気新聞",
+   "storage_topic": "その他"
+  },
   {
    "id": "dd2a08ab5a73f7a9",
    "title": "福島で太陽光パネル工場稼働 長州産､27年春にも米輸出",
@@ -46,6 +441,20 @@
    "published": "2026-12-08T05:00+09:00",
    "via": "日経クロステック",
    "storage_topic": "その他"
+  },
+  {
+   "id": "b87f04f4d7761949",
+   "title": "ひかり味噌、飯島町の工場で太陽光発電拡充",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsV2laMGtUX0JvTWVUOWx6d01RLVIwZDZ3b2I2c01oRU9Va1BYeUhDTUZuMDRsc2dub0JOZzBPaWJpX2RtRHpkcTd1d2FCaHZVRmJRbF9mbWhYTnJRSHlNbUpQR1NIQjhrME5BSmwtSHk?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "summary": "ひかり味噌、飯島町の工場で太陽光発電拡充 信濃毎日新聞デジタル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T05:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
   },
   {
    "id": "64b3880ba5f72e8e",
@@ -926,6 +1335,20 @@
    "company": "エナジーサプライ株式会社"
   },
   {
+   "id": "829ea4dc048ee931",
+   "title": "蓄電所の買主リクエスト18件を集計、権利渡しが10件",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Ec1R1NF94N3lyZkNXZ3ctcWI1NlU4YkxIck94bm55Xzdjc2RTaTREMy1GVDlwQ082R2N5dkVfcWh5RU52Mzlr?oc=5",
+   "source": "Dellows News",
+   "summary": "蓄電所の買主リクエスト18件を集計、権利渡しが10件 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-07T10:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "22d98d439f1a8729",
    "title": "広島大学発ベンチャー、良品計画などと連携 太陽光発電所でコケ栽培",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvVENxWk9KbDNtRkhGcWZsTVhGSmdrcERpZUI5QVhIMUc2cmtHNlZWVFNRZGJ5WVEwcXFRam5xSEU2RFpONG9TTFhYMDhDOE5PMy13MFNqdUZVUQ?oc=5",
@@ -1173,6 +1596,20 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZeVYteE9iWW50SUNfVGQyMG1iY0lDUkdMaGxCdk13RjhyWjBDVEw5YWRYa1QyQmx3N2F6N3V1d0F0SURoQTRucnZ0dVhhajdBbVM4T2hMdw?oc=5",
    "source": "西日本新聞me",
    "summary": "福岡魁誠高体育館の屋根に設置されたペロブスカイト太陽電池 - ［福岡県］県立高体育館に次世代太陽電池 福岡魁誠から順次導入 - 写真・画像(1/1) 西日本新聞me",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-06T06:09+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "27b257f21f4d6717",
+   "title": "福岡魁誠高体育館の屋根に設置されたペロブスカイト太陽電池 - 福岡県立高体育館に次世代太陽電池 粕屋町の福岡魁誠から順次導入 - 写真・画像(1/1)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZeVYteE9iWW50SUNfVGQyMG1iY0lDUkdMaGxCdk13RjhyWjBDVEw5YWRYa1QyQmx3N2F6N3V1d0F0SURoQTRucnZ0dVhhajdBbVM4T2hMdw?oc=5",
+   "source": "西日本新聞me",
+   "summary": "福岡魁誠高体育館の屋根に設置されたペロブスカイト太陽電池 - 福岡県立高体育館に次世代太陽電池 粕屋町の福岡魁誠から順次導入 - 写真・画像(1/1) 西日本新聞me",
    "categories": [
     "solar"
    ],
@@ -3222,6 +3659,20 @@
    "published": "2026-12-03T16:59+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "発電所・開発"
+  },
+  {
+   "id": "21c2a2c0a91eb36a",
+   "title": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56M1k1ZXhZMFVWQjMwVGhpY1VlTzBpUkhfN1RRV3ppclptbXcxbzZaMFpxTmZHcXRSUHllekJ6dXFmUmk5OTE1YXFieU4zNXRJT2VFQ3lOZGVFMk41Z0xBWHktRFB3bXQ3MUNETEVKd01fZw?oc=5",
+   "source": "Infoseek",
+   "summary": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-03T16:45+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "88d75f52d78c184e",
@@ -42608,461 +43059,6 @@
    "published": "2026-10-19T03:15+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "次世代技術"
-  },
-  {
-   "id": "eb45f0adc78f9939",
-   "title": "グッドフェローズとロケットモバイルが業務提携 太陽光発電の遠隔監視で提案力強化へ",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yZTQzanh5b1p5LTJUOV9VY20yaE1sMUJkNzEtR1lncXZPUGxqN0hZWjJnQ1Nac3hzSEh4NXBvc213QjVkVlctTE8yNWhYTHJ2VTRRU1YxUGVIWHIzNFJNWHgzMV82T3NP?oc=5",
-   "source": "Dellows News",
-   "summary": "グッドフェローズとロケットモバイルが業務提携 太陽光発電の遠隔監視で提案力強化へ Dellows News",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T02:28+09:00",
-   "via": "Googleニュース「FIT・FIP 太陽光」",
-   "topic": "O&M・保守"
-  },
-  {
-   "id": "54f57d02ca72165f",
-   "title": "北欧２カ国の政府ファンド、比太陽光発電に出資",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1qM3ZSdnREZENWMUg0cjQybS1LclBycGEwZk9IS0ZSNmZNalBVTFBHb1B5N282QXltX1J0Y0ppYm1VWGRPN3c?oc=5",
-   "source": "NNAアジア",
-   "summary": "北欧２カ国の政府ファンド、比太陽光発電に出資 NNAアジア",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T00:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "b4c220c3b2e9b870",
-   "title": "ジャパンブランディング、系統用蓄電池の制度解説ウェビナーを2026年10月開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKSXhLYjI3VTZTNzByaVd6R04yUEFNNzJfSGJha3FuV0ozNWsxWTE1M3VIa3BXamcwRjVtSWhnLUE4U3Z5OUE?oc=5",
-   "source": "Dellows News",
-   "summary": "ジャパンブランディング、系統用蓄電池の制度解説ウェビナーを2026年10月開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T22:45+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "971218f8f57ccaf8",
-   "title": "中国、太陽光発電設備の製造技術に輸出規制を提案",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZF9ha3pSVV9BMmQybmZVb3pESTB0bmMxZDNKQWRzNFlwZ3pvbkVrN0ctVjBIVjN2M1hJcjhnUWwtdkwwczVsOFpQdjZQY2hGcXNYR0k0cEFCUlFqa0NkMUFfWW9Hc1NSYUNPT212bEloZnYwUFZGWW9pUnJROGJFcWQ5WkE4alV0V2lNdXBQcTM2V0JiRHVpd2hxU3QtZw?oc=5",
-   "source": "Mezha.net",
-   "summary": "中国、太陽光発電設備の製造技術に輸出規制を提案 Mezha.net",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T19:08+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "bb3f0318733d60ce",
-   "title": "系統用蓄電池はどこまで法規制の対象になるのか――技術基準とJIS・JET認証を読み解くウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01dDVnOXhfY2dPdTQzQTlIX2hsbXlPd1ZnR2JEdWdCek5ENlZHVTVPdlVkc1VOcUVscGVUXzhpM3dQTDhDZHJIUlc3Y1ZpNHhObTd6SnB1cXZzTi1FUlIyYzVBRXZsYldOemc?oc=5",
-   "source": "PR TIMES",
-   "summary": "系統用蓄電池はどこまで法規制の対象になるのか――技術基準とJIS・JET認証を読み解くウェビナーを開催 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-18T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "ジャパンブランディング株式会社"
-  },
-  {
-   "id": "268885ecda95293b",
-   "title": "系統用蓄電池はどこまで法規制の対象になるのか--技術基準とJIS・JET認証を読み解くウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83dFQ4NkJkc2x3T2VRV2V3SDFJckdFb21qd09URno4eFk5b3docktRd1FidUZzN0I1VnVoVWpCeklnMHBCcnRxeURWSktnQUdkbWNsbDlRQlpOMHQ5aGJtZ0dR?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "系統用蓄電池はどこまで法規制の対象になるのか--技術基準とJIS・JET認証を読み解くウェビナーを開催 ライブドアニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "dafa060667f890a0",
-   "title": "中国、太陽光発電の主要12技術に輸出規制を提案 執筆",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kaUpQTFRYOU10U0VveGcySjNTTV9RaERHLThxR3gtTHNSejZlX3VlQW1TaWR0U01UZUVsMXczNGRQMDZmeTlsMW1tM1VNNGhjSVIwMm5VVkowMERETm1rSmV6QW9MaWxKcmc?oc=5",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "summary": "中国、太陽光発電の主要12技術に輸出規制を提案 執筆 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T17:06+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "3f3f187982f35b2a",
-   "title": "屋上太陽光発電：コスト削減から収益創出へ。",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGQyQTZCYUJ6WVhfUzMtdlRGdWlfWDNLSTZaekVER0l2bTN4bm5IMTgxWUU5OEV0MXdPOUxYM0tELXRjbGNpa3hlS3dWdUxKVUlneG0tSVdYQ2tsdlhBSjR3MDdLelY1MTRSQXVYazlZNUotWjdoSzRCWkJ0SWJiRnZvVVdYR0diMHdXYzlvUQ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "屋上太陽光発電：コスト削減から収益創出へ。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T16:35+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "e653235c20d89c39",
-   "title": "系統用蓄電池の届出義務を解説するウェビナー開催へ 出力1万kW超の基準など焦点",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sb1RfNUhiaWdDQUhCZHVqLVBpT1JjOHpFeDRldmlIc0ZLN2NDMXkzdG9Ha3RUSzFOMjlmdWFLcndNYzZiVzFmU2I2OHo0dnl0X01Zd05nT2M4N3dqVjNOaThCa3FtaVR6?oc=5",
-   "source": "Dellows News",
-   "summary": "系統用蓄電池の届出義務を解説するウェビナー開催へ 出力1万kW超の基準など焦点 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T15:08+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "9a5ff7eb26d7c697",
-   "title": "HYBRID、佐賀市でRE.U511蓄電所を推進 2027年4月運転開始へ",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmZ0syVG9CR19zQmx3RGlybzlUbWswYkZMYkNPZmZWdVZmZ1JWaFBFeEpiNG5ueFY5RGlFdkRtaTYtQkJDQnZWRmNLNzlpVkJnckhDakdZcUxDQlhHdmdkMjhTY0NtOFQ0MFA0?oc=5",
-   "source": "Dellows News",
-   "summary": "HYBRID、佐賀市でRE.U511蓄電所を推進 2027年4月運転開始へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T13:32+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "864848743596e3d2",
-   "title": "太陽光発電モジュール用フレーム接着剤塗布機の世界市場（2026年～2032年）、市場規模（半自動、全自動）・分析レポートを発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wMU5GYmx4dE9HRkpqcUl1eWZJVTljZm5EVUxpU1NNa2xDOFBfazJfT2NvRzhoeldnZlFoNjBLcWZTT0ktaHZpVDFLUm9JQUE?oc=5",
-   "source": "アットプレス",
-   "summary": "太陽光発電モジュール用フレーム接着剤塗布機の世界市場（2026年～2032年）、市場規模（半自動、全自動）・分析レポートを発表 アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-18T13:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "1248bf8e85de40d8",
-   "title": "EX4Energy、系統用蓄電所向けEMSを2026年10月1日に本格展開へ",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yOV85c19MM2RxejRxdkZXTWpHY3Utd05VRUdYRXhUMTVqQ1dZY3duVGxNVDRUOFhVdjZpQjdOQWNXV1FwUldLMnN0QkQyWTQ5Z1h2dVpxY1RTNGVlaHpqOA?oc=5",
-   "source": "Dellows News",
-   "summary": "EX4Energy、系統用蓄電所向けEMSを2026年10月1日に本格展開へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T12:58+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "ad33becae3f80f51",
-   "title": "統合型太陽光・蓄電・充電ステーションの世界市場（2026年～2032年）、市場規模（大型、中小型）・分析レポートを発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QX3o1SkUzTE96UmFCeDhaUXZhUkhxdjhFUE0zQTVrVm5JalFCN0puam1DTDUyU3djcm04b0c4VDhuZjA2cWJUZ0pMaGpsclU?oc=5",
-   "source": "アットプレス",
-   "summary": "統合型太陽光・蓄電・充電ステーションの世界市場（2026年～2032年）、市場規模（大型、中小型）・分析レポートを発表 アットプレス",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-18T12:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業",
-   "storage_topic": "その他",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "67436c5f9daff3ff",
-   "title": "ジャパンブランディング、系統用蓄電池の料金体系を解説するウェビナーを11月開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SVjZaWEFTYzFaa1QyOXZSSTZwT2JSekR4WnRTS0ttOHNocEQwQU5jTmJMdy1WbkhwYVFjdU9PdzljcXEwb3doRHd0OWdEZktWRGZOVDRHdFpuM2dKbUo1bWtKLTA?oc=5",
-   "source": "Dellows News",
-   "summary": "ジャパンブランディング、系統用蓄電池の料金体系を解説するウェビナーを11月開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T09:40+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "6c95ba5c65cd94b5",
-   "title": "【蓄電関連】京葉ガス：群馬・伊勢崎で2MW・8MWhの系統用蓄電所を稼働、国内蓄電池事業に参入",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ybU1IRDdMUkV3czgwcDdWS1VnSHpqY2daRGdGeHZhS1dkWmpEMUJBb01OZXpaS2JFbF9PMkxscWtqMElQZjN0eVRnTWZEOXVKMTZ3WDV5X2VJUHZsZEs0NG5DallBNkVJMXNXVWFHWF8yZw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】京葉ガス：群馬・伊勢崎で2MW・8MWhの系統用蓄電所を稼働、国内蓄電池事業に参入 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T07:35+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "e61b8bb5e87dcd10",
-   "title": "【太陽光発電】川田工業：富山・安居工場に519.68kWのPPA導入、余剰電力を他3拠点へ供給",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmMHlacXZTTWo2bnZYNzNvTUlVa0MzTHUyakdoSEQ4NWExVEZPTmR6bGNIREpiXzZqRDMyZTQ4TUdZZ1Ixdzg0bVNqdWNDWWtCdVNCcWN5ZHBRVzBlUGhLXzlXUmJfeUUwSENhQVJGQzNRZw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【太陽光発電】川田工業：富山・安居工場に519.68kWのPPA導入、余剰電力を他3拠点へ供給 みんなの広報宣伝部",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T07:35+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "9e3086a0813667f9",
-   "title": "【蓄電関連】Tensor Energy：ポートの高圧系統用蓄電所をAIで運用、約2MW・8MWhを2027年度上期に開始へ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KQmNodGh6ampBdEc2NTlvTWFVcGpCOU9Ndm53bkFKMTdZVG9tWC1RQmVOdDZLYl94aWluSWtEdWI5SUtZYW5NbFBqX3RVOU9yQjhLR195VlFuRXBTUDBlTm5lVjJvMXJiTXdTX1dEVzlaUQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】Tensor Energy：ポートの高圧系統用蓄電所をAIで運用、約2MW・8MWhを2027年度上期に開始へ みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T07:25+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "c6e7228ea2347fc6",
-   "title": "系統用蓄電池の契約や交渉を解説するセミナーが2026年11月に開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VbTJhOFNiWWFxdUN4bzQ4eXBLd2VaNHg4WjhuWDZyNGtvR2FsZXplbDQwMEZrajdLVkJfOFRZNmk3XzYxSHFlSHVhYTB6ZlVNSXZ1TjJUSDd0dFFyamtLNlpjS0Q5Tjhv?oc=5",
-   "source": "Dellows News",
-   "summary": "系統用蓄電池の契約や交渉を解説するセミナーが2026年11月に開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T06:40+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "d966399c9f5f3f00",
-   "title": "【クローズアップ】営農型太陽光発電の新規開設が伸び悩む 電力買い取り価格下落、普及へ企業は試行錯誤",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92NzQ5NVMxUTVPS1NIcmd6RTdLQlJYZnplYmowWnVWanh6eHBmcmRJUWNCYkV5WUVqZFNHZ0wzamVxQkdnMWFtZFZQNnp4RVhvaEM5Ym1B?oc=5",
-   "source": "徳島新聞デジタル",
-   "summary": "【クローズアップ】営農型太陽光発電の新規開設が伸び悩む 電力買い取り価格下落、普及へ企業は試行錯誤 徳島新聞デジタル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T05:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "営農型"
-  },
-  {
-   "id": "a7f3d71d0f481316",
-   "title": "福島・先達山のメガソーラー問題 アメリカの大学生が現状を取材 光害や景観は？ドキュメンタリー映画制作：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzRkEyUUU3VFhZV1RZSmgxS01jV1k3N0Vib3RmaTN4OFFIUHJLM0FkOEx5bkUxWWEwenJmS0dZazNiXzJleUxBRFpUM0IzQkpreTZWWlQ3X05tMzFfUkd3SFJiZ0RfZ0tiQ1RqY2RNMWVGRWI2U0s4bVZB?oc=5",
-   "source": "FTV 福島テレビ",
-   "summary": "福島・先達山のメガソーラー問題 アメリカの大学生が現状を取材 光害や景観は？ドキュメンタリー映画制作：ニュース FTV 福島テレビ",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T05:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "4b7e054c5eafb48c",
-   "title": "福島・先達山のメガソーラー問題 アメリカの大学生が現状を取材 光害や景観は？ドキュメンタリー映画制作",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGMnBJQ0hzUkFBcjZ2Qm9LRVpIOW15S0UxOHR0OVkxcVBfQmJsYVNNOFA3U3dZWmU2QV9lNHpTNlVBbzQ0LWprRHkzend0dw?oc=5",
-   "source": "FNNプライムオンライン",
-   "summary": "福島・先達山のメガソーラー問題 アメリカの大学生が現状を取材 光害や景観は？ドキュメンタリー映画制作 FNNプライムオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T05:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "2f6f5f4b89c0ff89",
-   "title": "営農型太陽光発電の新規開設が伸び悩む 電力買い取り価格下落、普及へ企業は試行錯誤",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92NzQ5NVMxUTVPS1NIcmd6RTdLQlJYZnplYmowWnVWanh6eHBmcmRJUWNCYkV5WUVqZFNHZ0wzamVxQkdnMWFtZFZQNnp4RVhvaEM5Ym1B?oc=5",
-   "source": "徳島新聞デジタル",
-   "summary": "営農型太陽光発電の新規開設が伸び悩む 電力買い取り価格下落、普及へ企業は試行錯誤 徳島新聞デジタル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T05:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "営農型"
-  },
-  {
-   "id": "4043e4506a1cf439",
-   "title": "イオンモール白山 駐車場1000台分にソーラーカーポート 2027年稼働へ（北國新聞社）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qTHkxY2I3cHNEdVNIbXVIN1A4UE5yRmdSbTBNd2ZDRmJXWkU3NjZYWVVGckhXWERuY2IyUS1TUExBZUxESUR3dHBaRXVsamxydHVoYmRVT3ZYYTRKazdSUDZmaTF6ckVHenV5Y1FDbGpSRmdRRVZ2TFd3UWlsLTQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "イオンモール白山 駐車場1000台分にソーラーカーポート 2027年稼働へ（北國新聞社） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T05:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "9dfbd2aaa6d8f17c",
-   "title": "サンヴィレッジ、京葉ガス初の系統用蓄電所を群馬県伊勢崎市で建設し運転開始",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JMm1qMDE0bi1XbVN4alRxR2RRdWpPTHZ3SFlQaXpsRTBJTnJaZlJLVW9HM3RVbHYyZGFMbXI4cDRpeFRHeWc?oc=5",
-   "source": "Dellows News",
-   "summary": "サンヴィレッジ、京葉ガス初の系統用蓄電所を群馬県伊勢崎市で建設し運転開始 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-18T04:10+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "17156be4ed455bb2",
-   "title": "ケミトックス 大型ペロブスカイト太陽電池の信頼性試験や出力測定サービスを提供",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QVXdkekNOcEdDZ1ViMFZsV0FlRDcxWmRRTUZjenYzOV82d19nWHZia3l1SnRUOENMODFmcjBHaWpVUWFIS3c?oc=5",
-   "source": "Dellows News",
-   "summary": "ケミトックス 大型ペロブスカイト太陽電池の信頼性試験や出力測定サービスを提供 Dellows News",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-18T04:10+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "843565d35ac03c93",
-   "title": "スリランカでは、太陽光発電の過剰発電により全国的な停電が発生した。",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR2xLQ3hZMEhFVDk1X3hHcVlmS1VuU3B3RkpDaHBfTkRiblIxSTgyRzZUMjd4VjNEQ0VRRmo5TWJTZ2pyUVBScVhPSE1sYVJwVDVkRThONk9xVkZzU19aeU1YbHpPZnkxWXhqS0VkMmJydndsSHhiU281c0p0dWRUb0tsdWFOZw?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "スリランカでは、太陽光発電の過剰発電により全国的な停電が発生した。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-17T22:45+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "f6bc26c72a350fd5",
-   "title": "【四国地方銀行グループ初】とくぎんトモニリンクアップ（徳島大正銀行）が系統用蓄電所のオーナーとして事業に参画、系統用蓄電所完成記念セレモニー開催",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4Z2dlYU1Obk1wcUhDaUpsTTlqRDc1dExtRHZvZG91eFZOci13MHVqQnNXeVZITWxmSk1qMS0ta0lIcHc5S3dtS0U3WVV3bnoxOHc?oc=5",
-   "source": "山陽新聞",
-   "summary": "【四国地方銀行グループ初】とくぎんトモニリンクアップ（徳島大正銀行）が系統用蓄電所のオーナーとして事業に参画、系統用蓄電所完成記念セレモニー開催 山陽新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-17T19:38+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "764601cf2affdeab",
-   "title": "系統用蓄電池はなぜ「需要家」にも「発電設備」にもなるのか――託送料金の二重構造を読み解くウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15b3BHSnRVVW9VNnBELTFDbEpGR2FvRGlmT1ZtNENkSGZablN6NHhMc1VlZDVOLW85cFEwX1dvbzN2bjlnZGtwdjJGa3NMSUV5VHVnajdlRk5ucWM3cG9yZ0tQc1hJTFh1Tmc?oc=5",
-   "source": "PR TIMES",
-   "summary": "系統用蓄電池はなぜ「需要家」にも「発電設備」にもなるのか――託送料金の二重構造を読み解くウェビナーを開催 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-17T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "ジャパンブランディング株式会社"
-  },
-  {
-   "id": "447aff0f978227d0",
-   "title": "系統用蓄電池はなぜ「需要家」にも「発電設備」にもなるのか--託送料金の二重構造を読み解くウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MSUJSSFFubG9wM0QzME02VVBxenZHNzQwRENabHQyc3RDaVliUzFubF9XRFQtRTFKMWdpYnQ3Y2lxQmNRUUFBSy1wZVdNNGtoWEU4YTRueVdXUlV1aWtFaU5B?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "系統用蓄電池はなぜ「需要家」にも「発電設備」にもなるのか--託送料金の二重構造を読み解くウェビナーを開催 ライブドアニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-17T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "390e1c509a53be65",
-   "title": "【グリーンエナジー&カンパニー】低圧系統用蓄電所向けパッケージ「GREEN CHORD」提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95UkFRemJLNDN1bUNHYnpxN2cxTVNlY25Od3ZCbTdNc1F5MDVMaXE4NjZVOHNMOGRfWkJ6akxxcXkydmNaYUxPbEgwY0JnRFBWblE?oc=5",
-   "source": "山陽新聞",
-   "summary": "【グリーンエナジー&カンパニー】低圧系統用蓄電所向けパッケージ「GREEN CHORD」提供開始 山陽新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-17T16:00+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "低圧"
-  },
-  {
-   "id": "b6967233a1795c76",
-   "title": "太陽光発電モジュール自動洗浄ロボットの世界市場（2026年～2032年）、市場規模（据え置き型、移動型）・分析レポートを発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sYWYxMkVwMDVMRUpIeTU2MDJ6bjRzYWs2aW1Sdm5hVGV4WVhyQVFxV3l5TFNaVlk3LTZxWjZIMUxORDl0QlZwcFNodHk0MzQ?oc=5",
-   "source": "アットプレス",
-   "summary": "太陽光発電モジュール自動洗浄ロボットの世界市場（2026年～2032年）、市場規模（据え置き型、移動型）・分析レポートを発表 アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-17T14:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "a16b095d995650b9",
-   "title": "メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tWTFzMmxQOUo0ZmwwM25tQ1RvVm1qOXNJZW1rOC1NT2NyVVZYOGloMEN6b0Q0N2RBZmlFUkN1dlJXMU1nWTRYWnJlVVB4dy1OcllSQnozZnFZZEpIQWVkNmRkUzVQR2F6NlBKNmNveWZMZw?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "メガソーラー訴訟で住民勝訴 県に工事許可取り消す判決 伊東市八幡野 Excite エキサイト",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-17T13:14+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
   }
  ]
 }
