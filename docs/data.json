@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:21+09:00",
+ "updated_at": "2026-12-09T00:50+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,52 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "888def7f8871b73e",
+   "title": "蓄電所の建設が続く中、蓄電池向けの「待機」の枠が2026年11月に埋まっていた時間は、東京81%・中部96%で、関西",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95c3VGSFB5aUctdWhWbFZUUnJXWHRUbEJtR1RXcEpSODhTRkpsTmxfUTA0NTJ5UnZJcUFRUy04RDNNQVMzOC1IaUJadHZ4VnJldmZFMEtmdEQ5WHBUU0Q3MDcxVkwtYzBRSGQtMmdrR001MzdtSkRBQg?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "蓄電所の建設が続く中、蓄電池向けの「待機」の枠が2026年11月に埋まっていた時間は、東京81%・中部96%で、関西 ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-09T00:21+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "c4c20419dbdc7b68",
+   "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】岐阜系統用蓄電所担保ローンファンドID1227』を募集開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000981.000013809.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[SAMURAI証券株式会社] 個人投資家の皆様にさまざまな投資機会を提供するオルタナティブ投資プラットフォーム「オルタナバンク」を運営するSAMURAI 証券株式会社（本社：東京都港区、代表取締役社長：山口 慶一）は、新商品『【3ヶ月毎...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-09T00:10+09:00",
+   "company": "SAMURAI証券株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "5e73fe8761bcde56",
+   "title": "[独自レポートVol.57]メーカー本部担当者の78.6%が販売先で試算がずれると回答、前提を「すべて把握」は35.0%",
+   "link": "https://prtimes.jp/main/html/rd/p/000000161.000086246.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[国際航業株式会社] 太陽光・蓄電池の経済効果診断「エネがえる（https://www.enegaeru.com/(https://www.enegaeru.com/)）」を提供する国際航業株式会社（本社：東京都新宿区、代表取締役社長：藤原 協）は、太陽光発電・蓄電池・住...",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-08T23:10+09:00",
+   "company": "国際航業株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "topic": "市場・企業",
+   "storage_topic": "その他"
+  },
   {
    "id": "62437a1c8d31e85b",
    "title": "森・駒ケ岳地区の太陽光発電計画 町長「住民説明会開催へ調整」",
@@ -120,6 +166,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "a4caf753f729582e",
+   "title": "【画像】系統用蓄電池の「卒業後」はどうなるのか――バッテリーパスポートとリサイクルを読み解くウェビナーを開催 1/3",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FaDl0TW9IYkdpaGxkMU1zdkNrbTQyY2N1cW9PVFh4VzRPUWNQU1Q3Mjh2THJkRTh5ek5TX1IxVXJfLUFBUlUzVXA5bmp1djQzN3lFdC1JLVp3UmdST3VkeEdBaVMwVFlXN1VQRG1jMG1memZJRVYw?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】系統用蓄電池の「卒業後」はどうなるのか――バッテリーパスポートとリサイクルを読み解くウェビナーを開催 1/3 ライブドアニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "cac535cc4412e4e1",
    "title": "次世代太陽電池市場の規模・シェア、2026年～2036年の予測",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBabWxBNVVSYWJramE3bVR1aHdhYlRqVG1OT2hHNlliQ25lNkk4ejhSRzYyVUtKNG5LQnZWNFRQd1NhM0YwZGczZXJNTmtzcnJjUmExUjAtR2FKWFV4QTR1Tm5qQmRDSU5tbFotVFp5NWkzcUk?oc=5",
@@ -149,6 +209,20 @@
    "company": "サイエンスエックス株式会社"
   },
   {
+   "id": "b51fe907a54da8c0",
+   "title": "蓄電所の建設が続く中、蓄電池向けの「待機」の枠が2026年11月に埋まっていた時間は、東京81%・中部96%で、関西・中国は0%でした｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42Yi16bjJDeFB2Q2ZtY05DMG5DZldUSUNZVUNCVW94WFJEblY1SjZiX0VLc3FGLV9rcngyRjVPOWE3ajUyNUZ1cWZEWkZuSldiM3VXMXp6ejFfMFI2Z1RFZXNGeVZBZWUxdUZ4Q0pDUFAtQQ?oc=5",
+   "source": "Infoseek",
+   "summary": "蓄電所の建設が続く中、蓄電池向けの「待機」の枠が2026年11月に埋まっていた時間は、東京81%・中部96%で、関西・中国は0%でした｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-08T16:45+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "720ccccb01a138d2",
    "title": "有機薄膜太陽電池向け レアメタル代替の合金粒子、民間が28年度事業化へ",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NcGZrUDhNQ1lTOWJCY1dFNTFkclpCcVY1Y0dtR1ByenVibks4OExhbmRZMHZBQ2doYVpHRTBOd3AtaWh5WERRZEtqcHFBQ2hZbEVGM2VDcDRSQVpvYkpuc0Q0YzBOZWlCTXVLNkxqSEtBTC1GNVQ4RDIxTTg?oc=5",
@@ -161,6 +235,21 @@
    "published": "2026-12-08T16:39+09:00",
    "via": "環境ビジネス",
    "topic": "その他"
+  },
+  {
+   "id": "8cf7b5dbe3658ed0",
+   "title": "（仮称）新発田太陽光発電事業に係る計画段階環境配慮書に対する環境大臣意見の提出について",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MN2Q5cHU1eUExQTdGRWVnVXBqSlZwenJXTEJPZmNrTEpfSjczbnoxS0pKVXg0amJNVDJrazVsUFJDU0pLZFdQUGRQSnlUU04tbzl4VjBoNA?oc=5",
+   "source": "環境省",
+   "summary": "（仮称）新発田太陽光発電事業に係る計画段階環境配慮書に対する環境大臣意見の提出について 環境省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-08T16:35+09:00",
+   "via": "環境省",
+   "topic": "政策・制度",
+   "company": ""
   },
   {
    "id": "10aec2f8e31657be",
@@ -396,10 +485,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-08T12:00+09:00",
    "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "SAMURAI証券株式会社"
   },
   {
    "id": "1cc509455a54eab7",
@@ -2860,6 +2950,20 @@
    "topic": "住宅・自家消費"
   },
   {
+   "id": "739e14fe415e76b1",
+   "title": "ベトナムの屋根置き太陽光発電事業会社への出資に合意しました｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yZ3FHeFU2c3VxOTMxNWNCYWotbk85UUU1Zk8wSzVjMFhoUnhKTE1ueHFWUnJiZndOYy11eXJ4NHBBX29xUDdleGFfdndIWE9wNnUyYVFHcHZxMml3TXc5a3ZPOTY5NkhCUnoyRkRXNUJ4QQ?oc=5",
+   "source": "Infoseek",
+   "summary": "ベトナムの屋根置き太陽光発電事業会社への出資に合意しました｜Infoseekニュース Infoseek",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-04T14:45+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
+  {
    "id": "9a581f71291a5a37",
    "title": "【12月24日開催】系統用蓄電池「Raptor」単体販売セミナーの参加申込受付を開始",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hVzZ3Z01MTk9XZk9NVjlTc2Nfc0M0T0doaWhzU3pwT3l1dkQ4cnZHaS1yeHQ2RzQ2R0pCdExZSGcwejV5ZlNVMkZrVmVTOE5EUkNvdUZ4R0FROVdlZ3padlhlMV94TVZ6U2c?oc=5",
@@ -3874,6 +3978,20 @@
    "published": "2026-12-03T17:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費"
+  },
+  {
+   "id": "7e51e064569363b1",
+   "title": "住宅用太陽光発電設備導入(リース・PPA)補助金制度",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rMnMzc2x6clB0cjMxS210dXRjMzB6SWkyRHdRM1U4VmVhRXE0dGZkNUJwT1l4Tlo3NzQ3TjFHWGdMMHgxNnpOXzFDWTlFUDlLOF9fMFI1Zw?oc=5",
+   "source": "札幌市",
+   "summary": "住宅用太陽光発電設備導入(リース・PPA)補助金制度 札幌市",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-03T17:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
   },
   {
    "id": "d7853f2b7b5dd84b",
@@ -42947,119 +43065,6 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "その他",
    "company": "RSアセットアドバイザーズ株式会社"
-  },
-  {
-   "id": "4f470692e8bcc99d",
-   "title": "RSアセットアドバイザーズ、系統用蓄電池事業ファンドのアセットマネジメント開始",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5IYW9POUlGR0JtSjkxb3RoZGlTRzFWNzBNQWpQa05Tdm5rVVJEVC1JWmI5YlVxdzFFODlFQ0NhbFFFV1N5ZEE?oc=5",
-   "source": "Dellows News",
-   "summary": "RSアセットアドバイザーズ、系統用蓄電池事業ファンドのアセットマネジメント開始 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-19T10:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "314bb67505461269",
-   "title": "【日本蓄電池株式会社】系統用蓄電池事業ファンドの組成及び運営開始のお知らせ｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95enhUZzNsanlKaVZlc1NvdUNTRjY0a1BoOHEyQmtrdjZjbW5GeUxTOFNEYk93RTVWbTYxN3VnN3h0MkxBNHgwYUxrcS1YeDl3SmZLQlNxVWN4aU1Vd2lVOHJIR3BwOEZCWU9UaGdCaDNaUQ?oc=5",
-   "source": "Infoseek",
-   "summary": "【日本蓄電池株式会社】系統用蓄電池事業ファンドの組成及び運営開始のお知らせ｜Infoseekニュース Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-19T10:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "a0ea2a624ab7fb7e",
-   "title": "CAMELが栃木那須の系統用蓄電池を活用した投資ファンド概要を発表",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6NlB3V05yN2xXQ3lKU0xtUGFnNFpKaW1mejBkZXJvMkowOXdYMHZ2dDFfNkxRZlRNX2psQ21rU3dzWldyeWNjMUZnVW1jM2laZWdhSl9pMmxibjJQUWh4QnoyLVk?oc=5",
-   "source": "Dellows News",
-   "summary": "CAMELが栃木那須の系統用蓄電池を活用した投資ファンド概要を発表 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-19T09:55+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "5bc3471059eba1a1",
-   "title": "エンバイオＨはしっかり、住宅用太陽光発電設備事業など譲受",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LaHdxNzBPaHRsY08wc3d4ME5RVk4xM2I1cktNVTFqYW4ydzZUWWFRSWJKeHI4ZmxJd0hfRkxwcERvT0ZCajAxMFZXNHBheDlLTlE?oc=5",
-   "source": "株探",
-   "summary": "エンバイオＨはしっかり、住宅用太陽光発電設備事業など譲受 株探",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T09:48+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "46eb7cb83910b4aa",
-   "title": "太陽光発電の災害復旧サービス、現場確認・各種工事・運転再開手続きまで提供",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRjhTMHViY09XS2xFUW1tTk1Zc0dkNFVvOV9IRDVWMGd6N2dmUEt6VVVzZmo4Q3dRdTZlZ19WOXEzSzZqWm9nMUhYb2laNmZsWXJDS3JEMUF3RVFucjZIeTZuQkt3ZFRUNGp0NmVkTEdOZnVIXzJuVGZJcGQ?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "太陽光発電の災害復旧サービス、現場確認・各種工事・運転再開手続きまで提供 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T09:46+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "d115a3338207e4c0",
-   "title": "太陽光発電所の災害復旧、土木工事から発電再開まで対応 エンバイオが本格化",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRjhTMHViY09XS2xFUW1tTk1Zc0dkNFVvOV9IRDVWMGd6N2dmUEt6VVVzZmo4Q3dRdTZlZ19WOXEzSzZqWm9nMUhYb2laNmZsWXJDS3JEMUF3RVFucjZIeTZuQkt3ZFRUNGp0NmVkTEdOZnVIXzJuVGZJcGQ?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "太陽光発電所の災害復旧、土木工事から発電再開まで対応 エンバイオが本格化 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T09:45+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "d6c272f417d79c96",
-   "title": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL90号 栃木那須系統連携蓄電池シリーズ 74号ReFund 完売』｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cFJxSFk0ZzdwemtvS0xYakk1UWJla0xmNjBVbmNxZ3o1SnNrTUlIYmoyMG13NmhNV0NDNlYwUk5xc2tjdlBwQmJRcU1MTzFnaXczOUdRelNEN1U0VWJZMFVuWENjREI3OGVJXzliLUQ0Zw?oc=5",
-   "source": "Infoseek",
-   "summary": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL90号 栃木那須系統連携蓄電池シリーズ 74号ReFund 完売』｜Infoseekニュース Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-19T09:45+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "54cf75e75a4216c2",
-   "title": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL90号 栃木那須系統連携蓄電池シリーズ 74号ReFund 完売』",
-   "link": "https://prtimes.jp/main/html/rd/p/000000166.000136212.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社グローバルクラウドエステート] [画像1: https://prcdn.freetls.fastly.net/release_image/136212/166/136212-166-9329271f40f6a0a2889a2977f83df504-800x570.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-19T09:40+09:00",
-   "company": "株式会社グローバルクラウドエステート",
-   "via": "PR TIMES 新着（直接）",
-   "storage_topic": "その他"
   }
  ]
 }
