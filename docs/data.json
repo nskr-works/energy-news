@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:18+09:00",
+ "updated_at": "2026-12-10T07:43+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,76 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "a109f50df06b1957",
+   "title": "需要家の選択が電源構成を変えた、パキスタン太陽光革命",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84cVNaSEstd3R1MWR5azhVSHh3SG42NUFPQXB1NXRiZm9Cd0VZQm5QNFEtRkUzdG1xejJhbnUyOVhqSGVHUVhMRGZhRm1MLXJJWEJfYWxYazItWFNpSGJyRWR2STVGdGx3VGM1SW40QmJyR1VB?oc=5",
+   "source": "日経BP",
+   "summary": "需要家の選択が電源構成を変えた、パキスタン太陽光革命 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T07:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "bbbfa657bcc2ebed",
+   "title": "太陽電池廃棄物のリサイクル法 まずはリサイクルの「検討」を義務付けへ",
+   "link": "https://www.itmedia.co.jp/smartjapan/articles/2612/10/news042.html",
+   "source": "スマートジャパン",
+   "summary": "2026年に成立した、いわゆる「太陽電池廃棄物のリサイクル法」。同法の施行に向けた制度詳細を担う検討会の第2・3回会合では、太陽電池廃棄物再資源化等事業の認定要件や、事業用太陽電池廃棄者の判断基準などに関する事務局案が示された。",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T07:00+09:00",
+   "via": "スマートジャパン",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "8266b04eebda3480",
+   "title": "キューデングループ、太陽光のＦＩＰ転換支援／出力制御増加に対応",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94RWcwLTZ5OXZlX3JvRjNUVTdnNGZWRW83Q1ZERFhHVDBlaXFiajctOW1oclVfaUNJRWFZRHh6NWQzYzk1a2JNV3pyeENkNzFlOHJ2SDdBaw?oc=5",
+   "source": "電気新聞ウェブサイト",
+   "summary": "キューデングループ、太陽光のＦＩＰ転換支援／出力制御増加に対応 – 電気新聞ウェブサイト",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T06:04+09:00",
+   "via": "電気新聞",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "3565430daa57b438",
+   "title": "「ヨウ素」ペロブスカイト太陽電池需要など見込む…K&O、国産資源で成長戦略描く",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBKUU1RaDV5ZXc1S052dDdzOTdjMnhxdlZuMHVlNmJYR2pHcmRSeVRUd214TVN4OUtBeXhhS3BHVVhiUQ?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "summary": "「ヨウ素」ペロブスカイト太陽電池需要など見込む…K&O、国産資源で成長戦略描く ニュースイッチ by 日刊工業新聞社",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T06:03+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "0230ad038b80c1a4",
+   "title": "長州産業、福島に太陽光パネルの生産拠点 年産1GW体制を整備",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ab1ViRW1fd2NZUFBrQVV2RU5EZ0dIa25sUHBHdWdGMDRDMUhVbDZaTXcxODg3azNWMXdza1pXTzlNOWZOMl83SlI4LVlWYkJDalE?oc=5",
+   "source": "電波新聞デジタル",
+   "summary": "長州産業、福島に太陽光パネルの生産拠点 年産1GW体制を整備 電波新聞デジタル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T05:17+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
   {
    "id": "7c857e930524f845",
    "title": "屋上太陽光発電を支持する決議案を、できるだけ早く国民に周知させるべきだ。",
@@ -60,6 +130,20 @@
    "published": "2026-12-10T00:52+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "4725115a39863fe2",
+   "title": "グラディアント、半導体・データセンター・太陽光発電関連の新規受注と既存契約の拡大で総額2億7000万ドルを獲得し、 2027年のEBITDA1億5000万ドル達成に道筋",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xUEU4UFNHNjVoU0JXeFJhZTlpVy1WSUdVbFZ0WV9VeFdrNW1wcnFjZnNrTEJuZjFzSlRTak1SdFZVNElMVEN0dXdESkQ0dWx0ZkZTS1FxcnpwX19FbGF0UFl0UQ?oc=5",
+   "source": "時事ドットコム",
+   "summary": "グラディアント、半導体・データセンター・太陽光発電関連の新規受注と既存契約の拡大で総額2億7000万ドルを獲得し、 2027年のEBITDA1億5000万ドル達成に道筋 時事ドットコム",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T22:14+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
   },
   {
    "id": "d4290a78222c414c",
@@ -658,6 +742,20 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CNmxXSjRGTnFiNzBOenZUakJQOTJYUkk2S2ZoZ3J0TnJpOXNNU0NGWW54Yi1neHluZjc1MExFWEV6cmpXT1Zz?oc=5",
    "source": "Dellows News",
    "summary": "Bluefield Energyとグッドフェローズ、太陽光発電所のFIP転換を支援 Dellows News",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T13:00+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "12cb333b7bc2480e",
+   "title": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82c05TVUR6b04tV3JNdHo0dlI4azdnYm5ab3lBVkdLdmt6MU5CTGZ4NHo5cXlXakp3dkJDZ2d4WEl0bkYzOG5PMktCel9EeFJwRDNrZHFhTGdralpEZ0dtenhhejhEb2tHUUlKdGlvY2FJZw?oc=5",
+   "source": "Infoseek",
+   "summary": "Bluefield Energyと「タイナビ発電所」運営のグッドフェローズ、出力制御に悩む太陽光発電所の継続運用に向け、FIP転換支援で業務提携｜Infoseekニュース Infoseek",
    "categories": [
     "solar"
    ],
@@ -1687,6 +1785,20 @@
    "topic": "住宅・自家消費"
   },
   {
+   "id": "209098cafe3ac245",
+   "title": "「目がクラクラする」住民悩ますメガソーラー反射光 「信号の色見えなくなる」通学路に“危険” 調査結果に市と事業者で“大きな差” 福島市",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX2xJRUtqbkpGMWxER2NNYkVhNG41c3lCSlBNZmx0OWMyaHR5VUhtVjhjMjNENS1adHpGUmtZNlFTZlBGZG1DdjZ0dnFBZjRmbF8tMktpRFpJZnoyZXpuWkNnd3dwV0RQVldtWUdoaUwyRXJSQ1Rybmd4dnFjZWNSU05PdjZWQUFuby1GdWE3eTlFVEI0a3lDdHlsb2thQ19aVFpHZ3pXRTZBSDVDRGNITkNPT2I5VGdrNEhGYWs4TFNJQXcyd0RJdw?oc=5",
+   "source": "FNNプライムオンライン",
+   "summary": "「目がクラクラする」住民悩ますメガソーラー反射光 「信号の色見えなくなる」通学路に“危険” 調査結果に市と事業者で“大きな差” 福島市 FNNプライムオンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T02:41+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "トラブル・地域"
+  },
+  {
    "id": "9688828f8270a898",
    "title": "プレスリリース：［国内初*］リユース太陽光発電のクレジット方法論を策定・運用開始（PR TIMES）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41cmxYSjBQcktVNzUydlRZY2VUQWJkN0t5NFVEUElySTl0RllleVJxSXpyUTdPMlhXMXlUVloySDA0R2tOQUpqZkdSbXkycUNYaU9NMXV2YmlLSWVXMERBbmQzWWRqUWJO?oc=5",
@@ -1769,6 +1881,20 @@
    "published": "2026-12-07T21:23+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "発電所・開発"
+  },
+  {
+   "id": "16a812b15bcd63e9",
+   "title": "AGC・関西電力・三井不動産の5社、使用済み太陽光パネルを板ガラスへ戻す国内初実証へ（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM25HYW9VZ2VxakVtMGpCZFRzWk1vYVA1X0xncGl2WjBUemdyTjVZVnpPNWZDTmFEc3hlN1RXN0F4Q2pYb3FMWVFobUFETm5vR3lNaTZsTjFVRkttU0FjcTJJSzNVSVZpVVpZT1NSazF4dDgtRjFDR0VWNmd3a1E?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "AGC・関西電力・三井不動産の5社、使用済み太陽光パネルを板ガラスへ戻す国内初実証へ（ビジネス＋IT） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-07T21:15+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "d7f01fb3799423c2",
@@ -42938,138 +43064,6 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "その他",
    "company": "テスホールディングス株式会社"
-  },
-  {
-   "id": "df4a54a627487a79",
-   "title": "NTN株式会社 岡山製作所において、近隣サプライヤーと連携した地域連携型オンサイトPPAの導入工事に着手",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4MTBCNTRzZ3lGR1NvUnVYblhEQUY3a2ZZNENoVjlsUzk2ekMzckNYVEtGYi1lTFkwbXRJSG9OMnFrNGR3VGd0TUFRaEEyX2JYM2lyRFY2bUJBbGJGOWVUSWJxejR5TVJENkE?oc=5",
-   "source": "PR TIMES",
-   "summary": "NTN株式会社 岡山製作所において、近隣サプライヤーと連携した地域連携型オンサイトPPAの導入工事に着手 PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-20T10:00+09:00",
-   "via": "PR TIMES（太陽光）",
-   "topic": "住宅・自家消費",
-   "company": "Daigasグループ"
-  },
-  {
-   "id": "f7c7af3f808fd05e",
-   "title": "GBP、PV EXPO［関西］～第14回［関西］太陽光発電展～に出展",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoUEpuNU1PWWJmTV91U25RY2dPQWhnQm9jdXpPRzl0anNWMHRaOXJpU0twclRzand0bDVwemJVdUZrN044XzctRUFVZXVITGRCRGxSdw?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "GBP、PV EXPO［関西］～第14回［関西］太陽光発電展～に出展 ニコニコニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T10:00+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "topic": "その他"
-  },
-  {
-   "id": "55f3a77e8911ed73",
-   "title": "TESSグループ、株式会社糺の森様から「系統用蓄電所」の設置工事を受注 | テスホールディングス株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMenFnMEdDRXRHdWdCSmJjZXU5T0FDMnhJQm56aUdnV0VwYkozX1FLRDl6T1h1Rm5zTldPR0sya1I0LTUybzc2LWlZeUd3N0xjNHhMRzJwMU81bUNodHIydktZUVZOSUtOSWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "TESSグループ、株式会社糺の森様から「系統用蓄電所」の設置工事を受注 | テスホールディングス株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-20T10:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "storage_topic": "その他",
-   "company": "テスホールディングス株式会社"
-  },
-  {
-   "id": "aa4a254baa31ee58",
-   "title": "GBP、PV EXPO［関西］～第14回［関西］太陽光発電展～に出展 ― JC-STAR取得製品をはじめ、太陽光・蓄電・データセンター向けソリューションを紹介 ―",
-   "link": "https://prtimes.jp/main/html/rd/p/000000186.000110590.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[GBP株式会社] 再生可能エネルギーの総合ソリューション開発企業であるGBP株式会社（本社：東京都港区、以下「GBP」）は、2026年11月18日（水）から11月20日（金）の3日間、インテックス大阪で開催される「PV EXPO［関西］～第1...",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-20T09:45+09:00",
-   "company": "GBP株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "topic": "市場・企業",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "e61036ba8b181d47",
-   "title": "京葉ガス、群馬県伊勢崎市で初の国内系統用蓄電所を開設し本格稼働を開始",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MUmZySzFhMU51LTZfT2Jfa2VVRUQ2R1hoeUxxZXBjRU9FY2JxOFVrbE1JTTRpUnB6eEVkMDN0bXZhTERwWVE?oc=5",
-   "source": "Dellows News",
-   "summary": "京葉ガス、群馬県伊勢崎市で初の国内系統用蓄電所を開設し本格稼働を開始 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T09:35+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "92106ff7c675d99f",
-   "title": "株式会社グローアップ、系統用蓄電池向けAIアグリゲーション「かせぐり」を開始 複数市場・運用手法を組み合わせ収益向上を目指す",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtdTJYMVlkN3hHS0VLZHNSa0kxN1hEZnlJcWl3NC16bVl1UEFDNUVoTEFfV0YzbkJjV2o2NEtyOFpOSjJuTjBKZEdmc2RiOUJTdjBLejNLWWJmTFlCR2FWWUEwNE5ERG1STmc?oc=5",
-   "source": "PR TIMES",
-   "summary": "株式会社グローアップ、系統用蓄電池向けAIアグリゲーション「かせぐり」を開始 複数市場・運用手法を組み合わせ収益向上を目指す PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-20T09:10+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "company": "株式会社グローアップ",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "39354193c3463019",
-   "title": "株式会社グローアップ、系統用蓄電池向けAIアグリゲーション「かせぐり」を開始 複数市場・運用手法を組み合わせ収益向上を目指す｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zNVdmTVRTeTkzS2EydjJDYXlKaHpWU2NidElmdDhWMUp6b1VUTmRaUzdYa1hLT0pERkRVUXdtdUhYLWNCQnZGZmpjbkhFS19rRktodG9sTjFfaDF2c3RlNDhzcnNtcFMzU0NFdjBVTEJVQQ?oc=5",
-   "source": "Infoseek",
-   "summary": "株式会社グローアップ、系統用蓄電池向けAIアグリゲーション「かせぐり」を開始 複数市場・運用手法を組み合わせ収益向上を目指す｜Infoseekニュース Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T09:10+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "882605807597d685",
-   "title": "パナソニックＨＤ－続伸 ペロブスカイト太陽電池から資源回収＝日経",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMk5LYnV0UGtNc19zaS10QjhDMUVpNmRJUk85QXVYblppeDNOXzZWbS1VMnV1aTdnU2I5a3Y3VEFaaUJyVkh6VGptWXhTZVYzQ1QyaGdPMmpSVmZD?oc=5",
-   "source": "Moomoo",
-   "summary": "パナソニックＨＤ－続伸 ペロブスカイト太陽電池から資源回収＝日経 Moomoo",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T09:05+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "842e56a8a2d465dd",
-   "title": "TAOKE ENERGYが4カ所で系統用蓄電所を運転開始 GK-TKスキーム活用",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fWFBiMmYzZDg4U19jNHctd2M1MUdUSTY5LXdUd3Z4NG04dGlXRzVGbDdfc3JQRUJsdGROY3ZwQWplWHhVcmc?oc=5",
-   "source": "Dellows News",
-   "summary": "TAOKE ENERGYが4カ所で系統用蓄電所を運転開始 GK-TKスキーム活用 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T08:17+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
   }
  ]
 }
