@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:06+09:00",
+ "updated_at": "2026-12-09T20:11+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,54 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "789f983788d7022a",
+   "title": "Saftへ日本国内の蓄電池プロジェクト2件を発注",
+   "link": "https://prtimes.jp/main/html/rd/p/000000018.000154894.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[RSアセットアドバイザーズ株式会社] RSアセットアドバイザーズ株式会社（代表取締役社長：岡澤 恭弥、以下「RSアセットアドバイザーズ」）は、このたび、フランスに本社を置く世界的なバッテリー技術メーカーであるSaftとの間で、系統用蓄電池システ...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-09T18:40+09:00",
+   "company": "RSアセットアドバイザーズ株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
+  {
+   "id": "dcd2662a706c3051",
+   "title": "アイ・グリッド・ソリューションズ屋根上太陽光由来の再エネのトレーサビリティサービスを開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000127.000043561.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[アイ・グリッド・ソリューションズ] 株式会社アイ・グリッド・ソリューションズ（本社：東京都港区、代表取締役社長：秋田 智一、以下「アイ・グリッド」）は、国内初※の屋根上太陽光由来の再生可能エネルギー（以下、再エネ）に特化した、地産地消...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-09T17:41+09:00",
+   "company": "アイ・グリッド・ソリューションズ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "住宅・自家消費"
+  },
+  {
+   "id": "09812103a67371f5",
+   "title": "株式会社エー・ディー・ワークスにおける組織再編及び人事体制の変更に関するお知らせ",
+   "link": "https://prtimes.jp/main/html/rd/p/000000104.000160356.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[ADワークスグループ] 本日、当社グループの主要子会社である株式会社エー・ディー・ワークス（以下、「ADW」）は、国内収益不動産事業における物件価値向上力の強化と、系統用蓄電所事業の推進力強化を企図して、2027年１月１日付の...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-09T16:41+09:00",
+   "company": "ADワークスグループ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
   {
    "id": "f036277c30a75d40",
    "title": "系統用蓄電池（蓄電所）の待機の値段を、海外の研究の11の経験則と比べた調査を公開 日本の需給調整市場の公表データで、そのまま当てはまった物はありませんでした",
@@ -43031,49 +43079,6 @@
    "published": "2026-10-19T15:10+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "O&M・保守"
-  },
-  {
-   "id": "6a10b8e041f22af4",
-   "title": "サカタインクス、米Sofab社とペロブスカイト太陽電池向けインキを共同開発",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81WlRyNW02VC1ORnB4eW5iVE5ZMHlJYjlFcHVaNVItZUFiU05oTVE3MUtaUFVDMzhxc2pGZFZURVNncHlURU5ZZWwxcXE4U1kwTDVj?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "サカタインクス、米Sofab社とペロブスカイト太陽電池向けインキを共同開発 ニュースメディアVOIX",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T15:01+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "f9981c9c217979cd",
-   "title": "Sofab社(アメリカ)と、ペロブスカイト太陽電池向けインクジェット用ETLインキを共同開発",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80a18yMm9BcFk3cFJ6QjhHYTRNMlBKS0tTMFJCYlNGNkJuYUxVeERBUTJLSEpFTy1qMGh2aS01bHFFSE9OajFFTGFMSzcwbU0tbVExZTV6R1NVeWpHNkI2VUlxeEwyVlZDejhuRE9jWDRLVV9MaHk3WHlVZw?oc=5",
-   "source": "産経ニュース",
-   "summary": "Sofab社(アメリカ)と、ペロブスカイト太陽電池向けインクジェット用ETLインキを共同開発 産経ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-19T15:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術",
-   "company": "サカタインクス株式会社"
-  },
-  {
-   "id": "ab8bd5fb4fe28e82",
-   "title": "サカタインクスと米Sofab、ペロブスカイト太陽電池向けETLインキを共同開発",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wTXdtWU4wZllRaERveVd5MHNEb0pLZWYyNGVMUDJ1aTV4YWhBdlhvdFB3UmR5QnFRbXNLVk1aQ1RJV3czZGVsdlJheFprVnRrODd5V2pBdHdpWE5VYXlmX3B4SXo?oc=5",
-   "source": "Dellows News",
-   "summary": "サカタインクスと米Sofab、ペロブスカイト太陽電池向けETLインキを共同開発 Dellows News",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T15:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
   }
  ]
 }
