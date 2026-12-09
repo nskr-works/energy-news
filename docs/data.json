@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T04:42+09:00",
+ "updated_at": "2026-12-09T09:03+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,22 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "e25efa302fc129b2",
+   "title": "株式会社Bridge、全国19拠点に防災バッグ・飲料水・ポータブル電源・ソーラーパネルを設置。災害時も訪問看護を止めない備えを強化",
+   "link": "https://prtimes.jp/main/html/rd/p/000000011.000180695.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社Bridge] 株式会社Bridge(本社:高知県高知市、代表取締役:鳥谷 将由、以下「Bridge」)が運営するえん訪問看護グループは、全国13都道府県19拠点の各事業所に、防災バッグ、飲料水、ポータブル電源、ソーラーパネルを新た設...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-09T05:10+09:00",
+   "company": "株式会社Bridge",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "市場・企業"
+  },
   {
    "id": "888def7f8871b73e",
    "title": "蓄電所の建設が続く中、蓄電池向けの「待機」の枠が2026年11月に埋まっていた時間は、東京81%・中部96%で、関西",
@@ -43050,20 +43066,6 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "その他",
    "company": "株式会社ミツウロコグループホールディングス"
-  },
-  {
-   "id": "2d71b88c01685d37",
-   "title": "エンバイオＨが続伸、太陽光発電関連事業譲り受けを好感(ウエルスアドバイザー)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1ROY3FlckdUMWRlbWNIS1RxcENsTG9LQzNHcW5iZV90WmZEdzZsNXBGWWJodHJDUm1YdWdzS1hPRGZwX0pOekd6OHY5QlRWSGcxeVp1T2hQOU1HNnVfRFRVZk5Xb2Q2VF9GdDdhUHA1dURDaDNpOU9kYmJELW5lRDFLMS1jWGs?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "summary": "エンバイオＨが続伸、太陽光発電関連事業譲り受けを好感(ウエルスアドバイザー) Yahoo!ファイナンス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-19T10:14+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
   }
  ]
 }
