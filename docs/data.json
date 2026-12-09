@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T22:35+09:00",
+ "updated_at": "2026-12-10T03:18+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,48 @@
  ],
  "items": [
   {
+   "id": "7c857e930524f845",
+   "title": "屋上太陽光発電を支持する決議案を、できるだけ早く国民に周知させるべきだ。",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeU9iclN1RUpjTjN6Qmx3bm5pbDZGY2I5Z1BsTlZUQ1RVUnM1NTJCR2tEbVhPdXQyc1J6UkJ6WVA2SzY4VzVaS3UxQjg0VjNMZ3NyQ1MwcWNVSWhDeEIyci10eXJicGZhSG1ITXFaX0t5ZzlKU2RQU1kwMnJWWTIwWjBob0FkMjN2RU95c05qVTRPVnJpMVE?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "屋上太陽光発電を支持する決議案を、できるだけ早く国民に周知させるべきだ。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T02:12+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "d36cd450c9a146d5",
+   "title": "日本のペロブスカイト太陽電池需要と主な用途",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBweUJnMHpZY2NhMzFoVGNORC1JUVZPZ0VmZWJ4dnV3TDZ6aXpydG5yNW84UFhKRmpnY0E5ZHZiOG1faWlWa0V2czNn?oc=5",
+   "source": "pando.life",
+   "summary": "日本のペロブスカイト太陽電池需要と主な用途 pando.life",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T00:52+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "298f00d3051f3110",
+   "title": "ペロブスカイト国内メーカーとシェア",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PV3ZVVTFCc3NVa0dZNEwtMnFEczZZQjZQMjdueTE2R1ZXck9nRldmUWR3UWIybHl0dS05RmRkejctVjBrTWRBWWZ3?oc=5",
+   "source": "pando.life",
+   "summary": "ペロブスカイト国内メーカーとシェア pando.life",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T00:52+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "d4290a78222c414c",
    "title": "北海道に利点、内窓型ペロブスカイト太陽電池 道銀研修センターでYKKAP検証",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNHpJa2NMc2k1Z3lkc0VVM3ViMHVIYUFCZTQ0TGdPQWxzQWE3Rmp0ZEx4eFhKUkNnQVhlX0gweTBoZDFGeHhTLWw5N1l5WG1hbUExekkxRkl4QQ?oc=5",
@@ -30,6 +72,34 @@
    ],
    "type": "news",
    "published": "2026-12-09T22:10+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "776a47a7310c1976",
+   "title": "1700万円相当の銅線ケーブル盗んだ疑いでベトナム国籍の男3人逮捕 坂井市の太陽光発電施設でフェンス破り侵入 一部はすでに売却 警察はトクリュウとみて捜査",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tVTc4UHB3OTA2OVoxcURTNE1ZdVM4T2gxUFVib0ZxWUIxZ2NReEJDQ0xtd0wyNUZCMVo1cEs1MXpFMS1ZTm9aVnRPTVNqU0hBLXY5LW5xdHNLRktYM0pwbUhBSlRiandr?oc=5",
+   "source": "福井テレビ",
+   "summary": "1700万円相当の銅線ケーブル盗んだ疑いでベトナム国籍の男3人逮捕 坂井市の太陽光発電施設でフェンス破り侵入 一部はすでに売却 警察はトクリュウとみて捜査 福井テレビ",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T20:23+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "aed29b9994d20e2c",
+   "title": "北海道に利点、ペロブスカイト太陽電池 道銀研修センターでYKKAP検証",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNHpJa2NMc2k1Z3lkc0VVM3ViMHVIYUFCZTQ0TGdPQWxzQWE3Rmp0ZEx4eFhKUkNnQVhlX0gweTBoZDFGeHhTLWw5N1l5WG1hbUExekkxRkl4QQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "北海道に利点、ペロブスカイト太陽電池 道銀研修センターでYKKAP検証 北海道新聞デジタル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T19:14+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
   },
@@ -77,6 +147,20 @@
    "topic": "トラブル・地域"
   },
   {
+   "id": "cc0030cebfdc2963",
+   "title": "塩田や農地を活用した太陽光発電進む＝山東省",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Sblh3SndJYkdtMGZYUDBKdzZUaVZCNjdQd3pTN3B3eWZXelBBNnZhZ2JhWVFLWF8zeklidy1nSHFORDN1X1hXcE56eUJhaGw5Q2t0UnUySHZpQUpxbHNiVmhhc0dSdmJPSXphNUpB?oc=5",
+   "source": "au Webポータル",
+   "summary": "塩田や農地を活用した太陽光発電進む＝山東省 au Webポータル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T18:36+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "営農型"
+  },
+  {
    "id": "e7d2f5b38d0344fb",
    "title": "研修所にガラス型ペロブスカイト太陽電池 ほくほくFG、札幌で実証",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11XzJqVGNabi1abTVKY2xBWWw0T1QyYkN2T2VkTFFGelFZeDZndXlac0haTTlFQXREZ1NBRGxZR3Z3OUtjbDdpdVQtb1JHQzcxeE1GcGptQlE5bGhxUVlURXIwTDlZTnFqSjlUbA?oc=5",
@@ -118,6 +202,34 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "その他",
    "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "0ee306a4e815f837",
+   "title": "系統用蓄電池の安全基準を解説するウェビナーを開催予定",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53UzJoT3lRR3NUd2s2NDlKMXc0eG9wbDRhRk53ZW96VE1TZFIxXzNWSkdlSlNKN2Q0ZHMycEpKRkgtLXlJZnJR?oc=5",
+   "source": "Dellows News",
+   "summary": "系統用蓄電池の安全基準を解説するウェビナーを開催予定 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-09T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "7e1d178d3dd842d1",
+   "title": "RSアセットアドバイザーズ、Saftと蓄電池供給契約",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JX1pYQmZXRXZ2a3dQeUJ1bnBoUWFOLW91dmo4UDdVd2dlcFo1Y0Z6Ry1XZDkzZjlURzJDZElGU0JZR0VFLWhv?oc=5",
+   "source": "Dellows News",
+   "summary": "RSアセットアドバイザーズ、Saftと蓄電池供給契約 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-09T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "df6ce74d6983845c",
@@ -249,6 +361,20 @@
    "topic": "次世代技術"
   },
   {
+   "id": "e258ce6e55bd3673",
+   "title": "中国の三星新材、太陽光発電ガラス生産ライン停止：売上高のほぼ半分が途絶、価格逆ザヤで生産即赤字",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zUmNTSE85QjJaMlRIOWFST2hwUnNJSHBEaUw0cjA5NG8tRUFEN05nWnh1dDcwRU9VdDhKanprUlI2SDlEZnRlZjRrYnI4d2l2SkxyUVEzcms3Mm5TX3p5aHZCendncE0xX2swQmV2b2NoR1Mt?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "中国の三星新材、太陽光発電ガラス生産ライン停止：売上高のほぼ半分が途絶、価格逆ザヤで生産即赤字 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T16:57+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
+  },
+  {
    "id": "dcdd79686a99d836",
    "title": "YKK APとほくほくフィナンシャルグループ、「建材一体型太陽光発電 内窓」の実装検証を開始",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43Q0xzNGxjX0wzOXZ4Nm9rVjIzSU1GWVd0Z1J6bHd6SlFKaVdpeUdtRjFYcENaUjVCRzZmYTN6OWhMTmlzb3RJd2dCRlZKelRSdTZCbDRWMDdSbXhXMU15bUVjVE8xYnkxQkhDZA?oc=5",
@@ -363,6 +489,20 @@
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術",
    "company": "YKK AP株式会社"
+  },
+  {
+   "id": "b9fddd3debfc2d02",
+   "title": "【使用済太陽光パネル】AGC・関西電力など5社、水平リサイクル社会実装に向け協定を締結",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxObUlCNXRNMVVXdG9aVW54RTVhemNvZXo0Z24yNDRiSDdZVkd6bkpBVHJxeGlxY3RxcDR0NnVPOERWWl9KV3NneTZFZzhsTUVjNUlBcElEWVJtSmxNenV0NEVheUE4TlVVel8wN1Fwemowd3M1a18xT3ZjWWRHQlpFM2pyV2EzcHFabTRHMWF5RERJUGJnNHR2N2txSndTajUxSWFOTDFRcUFkZ0ZERUo0SzFGaFVST0R3OV9hRGhvQkNCa2drQUFXYUI5NmdhOG96OEtPOUsya1Z4NXhrM2FiZ3MwT01jd0J0dV9UU3NKclJLRzVIVVJsWmdKejd1X2RkbFo0RXVWQkQ3c1VJM0djTFF3M1FtQ1hBVzdoZExvNWFfZXViNFRaRC1sZ1cxU3BfZl9Tdmd2Nl9uMmdwa2ZxdHV3UEd3TFhaSVZmNDBTTQ?oc=5",
+   "source": "www.ctiweb.co.jp",
+   "summary": "【使用済太陽光パネル】AGC・関西電力など5社、水平リサイクル社会実装に向け協定を締結 www.ctiweb.co.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T14:44+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "政策・制度"
   },
   {
    "id": "b9734c2fb7b07afb",
@@ -42928,151 +43068,6 @@
    ],
    "type": "news",
    "published": "2026-10-20T08:17+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "be61b68d5b6732e0",
-   "title": "GBP、PV EXPO［関西］～第14回［関西］太陽光発電展～に出展 ― JC-STAR取得製品をはじめ、太陽光・蓄電・データセンター向けソリューションを紹介",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yMVZWSEdvOEdpNkhPV1dlamNTdUthN1VWb0xjM3dfNHg4Y1JQcjNIT3RuY25VaFI1aFdlY2RtTWdLTHVMSWV0UzlaOWd0LWUwdmx2NXFLbzVfMExpNjdiSmxWUldMaHRfbVM0MzNaSXUweF9JUGFmUmZB?oc=5",
-   "source": "イザ！",
-   "summary": "GBP、PV EXPO［関西］～第14回［関西］太陽光発電展～に出展 ― JC-STAR取得製品をはじめ、太陽光・蓄電・データセンター向けソリューションを紹介 イザ！",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T08:00+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "topic": "その他",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "a2f64dea0cafbea8",
-   "title": "GBP、PV EXPO［関西］～第14回［関西］太陽光発電展～に出展 ― JC-STAR取得製品をはじめ、太陽光・蓄電・データセンター向けソリューションを紹介 ― | GBP株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zY1NWRW15Q1V2amN1bGNtaUVoRGxyTU5Ca0lxbXlJS2hZNmFiNVYwSTFzaEVXd1B4VEEtUU1sZ3ZBYkM4V1VnOGFSQmtkX1J4ejVjRkhKU1FCSHJvZnJFYk1VcjJ1Z0F0UXc?oc=5",
-   "source": "PR TIMES",
-   "summary": "GBP、PV EXPO［関西］～第14回［関西］太陽光発電展～に出展 ― JC-STAR取得製品をはじめ、太陽光・蓄電・データセンター向けソリューションを紹介 ― | GBP株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-20T08:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "topic": "市場・企業",
-   "storage_topic": "その他",
-   "company": "GBP株式会社"
-  },
-  {
-   "id": "6e43b01d74b1842f",
-   "title": "ペロブスカイト材料の試作ライン整備へ 中国・日耀光電、車載・宇宙市場狙う",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iSld6UWMySVVmaDgyUnZrdXV2SV9RSWhoSDJjdDdyQ2dRSW1JeHZlY0VGQWxBR0trTm9F?oc=5",
-   "source": "36Kr Japan",
-   "summary": "ペロブスカイト材料の試作ライン整備へ 中国・日耀光電、車載・宇宙市場狙う 36Kr Japan",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:33+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "e9e8dd0750ffa4d0",
-   "title": "【蓄電関連】ワンズエナジー：分散する低圧蓄電所を仮想統合、一次調整力の制御試験に成功",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWmVrNWJlUDNUS0ZWNEQ4QzlNcmxUNEs4UDRwNFBmUFVFVkNMTG9RLU9pQVZfekw1cjRvelJvRlhLUnY5LWVPOHFieHBJTHViZ0ZibEt6TnJwalI5ME1kcmN5REt2dVhVYWp4eUh0UEgtdw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】ワンズエナジー：分散する低圧蓄電所を仮想統合、一次調整力の制御試験に成功 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:19+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "低圧"
-  },
-  {
-   "id": "935faf43f39a50dc",
-   "title": "【プロが解説】エネルギー安全保障を支える「軽くて曲がる」次世代太陽電池への期待",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZRGgtQVA2SkJCNFVCR2NjYWV0YkFBTzNOYjc4UHNJWERza2wxWlRGQWhKTjhTUmVrVTJ6YWFTME9RellwdWlGU19wU0N3aERlMUJNUEVHMjB5Nks3NHlScUhkeUxXR245MGRRT2pJaGcxVHo2OG9OWkZ6blY3LW_SAX9BVV95cUxOWURoLUFQNkpCQjRVQkdjY2FldGJBQU8zTmI3OFBzSVhEc2tsMVpURkFoSk44U1Jla1UyemFhUzBPUXpZcHVpRlNfcFNDd2hEZTFCTVBFRzIweTZLNzR5UnFIZHlMV0duOTBkUU9qSWhnMVR6NjhvTlpGem5WNy1v?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "【プロが解説】エネルギー安全保障を支える「軽くて曲がる」次世代太陽電池への期待 ｄメニューニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "d40110479f43f664",
-   "title": "日本の住宅用太陽光発電市場の最新動向",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZWHZCMDNOOGlvNWlFaHJKVDBtVExGRk1JZWJRaGlGYWVaNnUyemd4MXJLNlg4dzZCeWZxbk1pRG5vamRCamRZb01B?oc=5",
-   "source": "pando.life",
-   "summary": "日本の住宅用太陽光発電市場の最新動向 pando.life",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T06:16+09:00",
-   "via": "Googleニュース「FIT・FIP 太陽光」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "45201f42130294df",
-   "title": "ヤマタネ 本牧埠頭営業所で太陽光発電サービス",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRWkY5ZXVYZ1Y3RzRoM1F6QjZFOVZHamg4dExsNmNxdjZQYzJrdWl1SEotRHhlVHQwNERTRmdGbU1hRDFoWXBSOU9YSWhXTjBqckhkUUJVN0E1VUFzN05z?oc=5",
-   "source": "カーゴニュースオンライン",
-   "summary": "ヤマタネ 本牧埠頭営業所で太陽光発電サービス カーゴニュースオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T06:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "eea2b801df4a0cb5",
-   "title": "系統用蓄電池の運用保守コストを解説 ジャパンブランディングが10月中旬開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcV94NV93R3NsVzhoMDdQSDFleXdIcERpbmx5ZHNzcG05LW54MXZsLUkyMWRaeE1pS0dZY082X0ViVlhhWjFEcFFqTDR5VUZtQTNvRlFnb2g2SDBVXzI3cmFrOGI3Q2tB?oc=5",
-   "source": "Dellows News",
-   "summary": "系統用蓄電池の運用保守コストを解説 ジャパンブランディングが10月中旬開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T05:24+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "17fe75527da7b305",
-   "title": "ミラリタが北九州市の系統用蓄電所開発ファンドの募集を開始 想定年利30%",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GNWJJekJyU1ZCS1hVZ29pN1NOX29nSGF0cVNQX182Rk5UUnhiZ3hZdklYWkExN2pCdWtPYXZiZkJnREtfTWtNTXdzakNHbTg1cTFrQ1RvOGIzYkVLYlE?oc=5",
-   "source": "Dellows News",
-   "summary": "ミラリタが北九州市の系統用蓄電所開発ファンドの募集を開始 想定年利30% Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T05:05+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "706f9da286251223",
-   "title": "蓄電池の発火､エスペックが試験･認証事業 安全指針対応",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FZW10OXEwUzRLUWtGaHZhSG5aY2dFWVJvM2YzbURjQS1CVVducVlIdzEzTG1Mc3BRcFVYTWxWX04xeWU1dU94V0tyZzR3VlF6cEJyYUp6cUVnYXI1SHJBUGZ6cW9zSGNDek4zOXI3NE84SG5ETll3?oc=5",
-   "source": "日本経済新聞",
-   "summary": "蓄電池の発火､エスペックが試験･認証事業 安全指針対応 日本経済新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T05:00+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
   }
