@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T18:56+09:00",
+ "updated_at": "2026-12-11T00:57+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,77 @@
  ],
  "items": [
   {
+   "id": "cfd1fbe34830c196",
+   "title": "二層構造の太陽電池パネル、電動SUVの航続距離を年間約4,500マイル延長可能＝研究",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HS2VzVDdQbU9ON1ljWXNDUHpFaGpZczIyNlZ6Sm9UOExaV1kzdEVVNWd0T3N1ay11NE9YODFITUU3UHJtZXdVaEdfMzU5NVNKRDFKRVZHMjlxanNDdkRpQXpfYUZkRUt5LXlfLUFCZGo3bzlV?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "二層構造の太陽電池パネル、電動SUVの航続距離を年間約4,500マイル延長可能＝研究 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-11T00:05+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "4829794d46fb572a",
+   "title": "蓄電所（系統用蓄電池）の受電盤と変圧器の新しい連載を公開 「権利渡し」の案件を買った人が自分で手配する設備、「その道を",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCWGZYYURNTzNhNmlSRnR6TDE1NmtrbnJmdFZYZXN2Q19fMHJYQUlCMHRNMzJWNmNfQVc1MHRTYUYwQVJHbVJuSW1kRW5oWjA4OVNsWk8tWm9rb0VlTUFhVE14RWRTRGNFeExVdjBYS0xMQmd4LXB1N1kzSQ?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "蓄電所（系統用蓄電池）の受電盤と変圧器の新しい連載を公開 「権利渡し」の案件を買った人が自分で手配する設備、「その道を ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-11T00:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "36722700d400f65a",
+   "title": "蓄電所（系統用蓄電池）が待機を売る市場の値段の見通しを、北海道から九州まで9つの管区ごとに理由つきで毎朝公開 管区を横に並べて比べられます｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNMlpWSzlEbGdBSVY2OUhXZWZPVnZwbVlLTHV0WUpseDE2MHU0aEkzM2FUTFRGalZ5MmNVdEFTVjdmbDZPU01nSzFacFNoeHoxdUgwd19ZcXltdDl1QWE4UlRTaFJMdmNqZkJUUzVCU0RjUQ?oc=5",
+   "source": "Infoseek",
+   "summary": "蓄電所（系統用蓄電池）が待機を売る市場の値段の見通しを、北海道から九州まで9つの管区ごとに理由つきで毎朝公開 管区を横に並べて比べられます｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T23:40+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "a7f6f783f15de499",
+   "title": "太陽光パネルのリサイクル制度について （本検討会の取りまとめ（案））",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2ZVdHVDRnOEkyX2luME5yTml5dHVaRzVmcG9UaDlBdHhfcHBmYkZDR3dJSlk3cm9jWWI3cUR2ajNESEt0T0toS21YSVp0dFpzVmRUTTZkeUF5SlJMSHJIakxPdFRfMTZrTFE5a0VsaHU?oc=5",
+   "source": "環境省",
+   "summary": "太陽光パネルのリサイクル制度について （本検討会の取りまとめ（案）） 環境省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-10T21:47+09:00",
+   "via": "環境省",
+   "topic": "政策・制度",
+   "company": ""
+  },
+  {
+   "id": "519762483e42ca95",
+   "title": "デジタルグリッド、蓄電池事業が245MWに到達も業績予想は据え置き",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeFFDblF1VmhHRXFwcjV1VURqWm15TC1Ld3A1Rlp0cW91X1hPZ0tOLUctWWc0c2VPU29NTVpqdlBlM1ZKTjN4aVZncE10T0hGRGptcVhSTEIyU29ub0JoWmtQNThqRVVNU2o4T0Fwa05laFY0b3JkVkNfX2NlcGlOcW5CSHpqNUxiY0hrRnNyS0tBU2xqMGlYNw?oc=5",
+   "source": "Tokyo Brief",
+   "summary": "デジタルグリッド、蓄電池事業が245MWに到達も業績予想は据え置き Tokyo Brief",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T20:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
    "id": "ca23aa36a7a73ab4",
    "title": "長期脱炭素電源オークションの蓄電池ルールはどう変わったのか――第3回入札の変更点を読み解くウェビナーを開催",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTEdseEpiREtzVUhBak9ORFkzZGotTGpGUlhCbVNEbV9jbjZRYnVmaW1XVktzeU4xZEZWUkVmaHFjNk9ZWlhUbk00UDZkREJIRzVBNThTTEpudk5SLWdhRXlPZmlvZkpid2c?oc=5",
@@ -32,6 +103,20 @@
    "published": "2026-12-10T18:00+09:00",
    "via": "PR TIMES（蓄電池）",
    "company": "ジャパンブランディング株式会社",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "04a94f99484dd058",
+   "title": "系統用蓄電池のウェビナー、2027年1月下旬に開催",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2UHhLbGpQcmVwc0t5cFNnTjkyX2ZyVHlqckFlVGhoYjRsSzhMNDRmTzJzRi12WFNhUGEwejZPUHpnVE9rQ1Nn?oc=5",
+   "source": "Dellows News",
+   "summary": "系統用蓄電池のウェビナー、2027年1月下旬に開催 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
   },
   {
@@ -366,6 +451,36 @@
    "storage_topic": "その他"
   },
   {
+   "id": "90cef2baf1b89d05",
+   "title": "需給調整市場の蓄電池枠、東京81％・中部96％が埋まる",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14cmtnX1c4TGxtRmE5QnVUUDdhVExnWlFaY2NaV1phRnZnZzF3eklsMnRjRXJyVUxORzJOSmxpWXA4aGV4a3hRUmhxZmFZcDZDMHdteXNrUU5zcjV6WGRfdk9EclpuSjVEdFRBT2ZmOGVfQkN4?oc=5",
+   "source": "日経BP",
+   "summary": "需給調整市場の蓄電池枠、東京81％・中部96％が埋まる - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T11:27+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "topic": "発電所・開発",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "ed67a3f1f0729c00",
+   "title": "沢井製薬、開発センターにオフサイトPPA導入へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZThuWDNKQkZ3RGhJVTVNRlBHX3AwWC1CMmtkUVlkMzhrS1lYbk9tNXpDNlZkUGo3N3pHY0JNUFpOb1BtaE1IWUd4ZUhuRzR3ZU1JdWFkTmMwU3pXV1pWRDVZQm1kTDZhVVZPa0plejNXRnlY?oc=5",
+   "source": "日経BP",
+   "summary": "沢井製薬、開発センターにオフサイトPPA導入へ - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T11:24+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
+  {
    "id": "c4693f69644bde77",
    "title": "「ヨウ素」はペロブスカイト太陽電池需要など見込む…K&O、国産資源で描く成長戦略 (ニュースイッチ)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTdCSnU5YkhOOV9uVDVvSXhBX25hWTloOFhkUUNBLXd0M3lzeFpNNkhzQUFvYWg2czAzaEJzeVZ2Z1BUeFBuTzJzaHpnOGJPRkpkaG1paHhhZ3dURGVMaGtjbk1HbjFFTmxXNDhCZXBIUFVnb3lEbkpFLTZhQUxTMEVRdkg0NGc3MkVhbU53?oc=5",
@@ -378,6 +493,22 @@
    "published": "2026-12-10T11:22+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "12cc69051bc5ff39",
+   "title": "福島県内に低圧蓄電所100カ所を開発、Tensor Energyなど4社",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQT0w2R3V0SmhQNHU3QXZfWDhBM3l5QzlfZ2pUTThKdV9sVjF0bmJOY1RzeW5QZEV0MExSRkk0SnN3b2YzSW1DOHZpMWowUzM0alM4RkRfR2pfNDRoNXZjOE01Qk1EMXhpaGNZUEg2czY4Z2c5?oc=5",
+   "source": "日経BP",
+   "summary": "福島県内に低圧蓄電所100カ所を開発、Tensor Energyなど4社 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T11:20+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "topic": "発電所・開発",
+   "storage_topic": "低圧"
   },
   {
    "id": "0133deb594de1ca7",
@@ -404,6 +535,20 @@
    ],
    "type": "news",
    "published": "2026-12-10T11:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "5b3a38071fd0bc5d",
+   "title": "「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtbEVmdkM0eXlPUWwtZnhDdlc3T1dnY0c2MHBJV0xSRlpyX2pxd2ZiSmt3TlVuS3U0bDZ5eXlBQXNmY2w2ektVcERlWDhOcl9WcGhyX2RTX2hiNWpna1gtbDVtS0d6Z2NuT05FVFViX3kzUQ?oc=5",
+   "source": "Infoseek",
+   "summary": "「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T10:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
   },
@@ -2128,6 +2273,20 @@
    "topic": "その他"
   },
   {
+   "id": "c4fa3c84106f6196",
+   "title": "太陽光発電による廃棄物は、2050年までに1200万トンを超える可能性がある。",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzZnYTM3Sm5kYTZRNjVJOVZlMXRqUVROMVp3N1Rza1NXRnFCSldfN19ENHdVZF9DVktXX0sxUnZvcm85T3B1b0tWYzZVWVV5dzNrbGg3RzEyb293dTY5NUN3cGUxNW9hTnQyZVhoMVgwQ2RxQjQ2RVhKU2VpN05BMFZUcDMyYXZ2dzR0dXFaMGk?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "太陽光発電による廃棄物は、2050年までに1200万トンを超える可能性がある。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-08T12:16+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "5d0c6bc20ddf9518",
    "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】長野系統用蓄電所担保ローンファンドID1222』を募集開始",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56M2tDUVJMZDJwdldyWTdNdXkwZm1zNGJyX21NNU1FYkdCNk1kQUttSGI4WUxZNktRMDZGa2I4dTNycXNDeFdCUUtxemk3Vkl3bEtaRWtIa2VCajNDWmV4MHZ5dGxNX0FZblE?oc=5",
@@ -2510,6 +2669,20 @@
    "published": "2026-12-07T23:39+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "4cfb18a90a52c0a8",
+   "title": "低圧蓄電システム SmartBESS-Lシリーズ先行予約受付を開始｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IclR5NjlndkxuNWF4YlNLdDd3cmRGVUpZc1paT21WYXhjckhzeWRKTHQya3VOYkowLWEtYVA4T2VqamYyQTBDSDhRZURBa051N2VrRUIwbnliQVJNc1FZbllCMWZUTTV1TXctRC1iTVRHdw?oc=5",
+   "source": "Infoseek",
+   "summary": "低圧蓄電システム SmartBESS-Lシリーズ先行予約受付を開始｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-07T23:10+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "低圧"
   },
   {
    "id": "760dbe2408678880",
@@ -42891,175 +43064,6 @@
    ],
    "type": "news",
    "published": "2026-10-20T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "e918f43340a113b6",
-   "title": "パナソニックHD ペロブスカイト太陽電池 2029年度に量産開始",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iVm1QWGJZWjA0OXJxVWRMc2YtdVdFWnNNdTRXdkp5bkdKQTZHcXB3VFpQS25FakxONV9fWFgyd0o5cDhwTGVUNTVtLXJKY0tlR2xOZDR5Z2lXaU90NS04?oc=5",
-   "source": "NHKニュース",
-   "summary": "パナソニックHD ペロブスカイト太陽電池 2029年度に量産開始 NHKニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:58+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "bfddc9a45403125c",
-   "title": "経産省。昨年、FIT/FIPや長期脱炭素電源オークション等から除外した大規模バイオマス発電を１年も経たずに、再び制度の対象に。「場当たり」かつ「方向違い」のエネルギー政策（RIEF） | 一般社団法人環境金融研究機構",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5NY29nX2wtMUxyN05rdXc0eXNUdWc1YUhMMWRhMTZsTnNLUGNxMDJBa3phbjVEQW5MNWpYcmszVWNWaUxD?oc=5",
-   "source": "環境金融研究機構",
-   "summary": "経産省。昨年、FIT/FIPや長期脱炭素電源オークション等から除外した大規模バイオマス発電を１年も経たずに、再び制度の対象に。「場当たり」かつ「方向違い」のエネルギー政策（RIEF） | 一般社団法人環境金融研究機構 環境金融研究機構",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:53+09:00",
-   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "923321792be9d806",
-   "title": "経産省。昨年、FIT/FIPや長期脱炭素電源オークション等から除外した大規模バイオマス発電を１年も経たずに、再び制度の対象に。「場当たり」かつ「方向違い」のエネルギー政策（RIEF）",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5NY29nX2wtMUxyN05rdXc0eXNUdWc1YUhMMWRhMTZsTnNLUGNxMDJBa3phbjVEQW5MNWpYcmszVWNWaUxD?oc=5",
-   "source": "環境金融研究機構",
-   "summary": "経産省。昨年、FIT/FIPや長期脱炭素電源オークション等から除外した大規模バイオマス発電を１年も経たずに、再び制度の対象に。「場当たり」かつ「方向違い」のエネルギー政策（RIEF） 環境金融研究機構",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:53+09:00",
-   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "a0d6440f591a9e4a",
-   "title": "プレスリリース：［蓄電池単体販売セミナー開催決定］2026年11月に全3回を予定―系統用蓄電池「Raptor」の導入・設備構成を解説（PR TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWVjIwUEZPNDBtbmh0MTV1YVlKUUNYVjRkOC14WlZPNkh3SHczMFQzRjdJZ2gtUWp1VzdyOGZuOFhtdkhPNnRSSVJUUm83Wl9tYWVRbEF3b2QxWkVkZVBRV2JHYk5kTjdq?oc=5",
-   "source": "毎日新聞",
-   "summary": "プレスリリース：［蓄電池単体販売セミナー開催決定］2026年11月に全3回を予定―系統用蓄電池「Raptor」の導入・設備構成を解説（PR TIMES） 毎日新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:52+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "328acc8765c6335a",
-   "title": "工場外の物流施設で太陽光、NTN岡山へ直接供給",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EU2N6WWhHNUdWU2cySEIzZlRPTDRJOVh5ZzhfaW9LRmFTOXA5SjlJZkplQXRERnJBTEZNR0lmbkQ0XzZ5NnhiSkZB0gFPQVVfeXFMTW15eDRFekhCUS01STlmVG9MLTVDR2hqQi1tU2haengyWG5sbW9wMlA2RlF5dHlQcl9kX0duM0tXU2o4YkROUUZYRkVqTFctQQ?oc=5",
-   "source": "LOGISTICS TODAY",
-   "summary": "工場外の物流施設で太陽光、NTN岡山へ直接供給 LOGISTICS TODAY",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:48+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "94abcd38000b5bbf",
-   "title": "パナ、ペロブスカイト量産へ",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wc04ya005LXJVRjRmZTFpUk1FUFptTHUyeTgxNU1SSThXQTRJRXZfN1BqVlljUHVCTnYza1lodTFBTmp2U2QzaE5ZSXVOV2FmeVlzNVYwd1FLRzg?oc=5",
-   "source": "下野新聞社",
-   "summary": "パナ、ペロブスカイト量産へ 下野新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:46+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "6e2f7067d63f5037",
-   "title": "【蓄電池単体販売セミナー開催決定】2026年11月に全3回を予定―系統用蓄電池「Raptor」の導入・設備構成を解説",
-   "link": "https://prtimes.jp/main/html/rd/p/000000257.000096742.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[サステナブルホールディングス株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/96742/257/96742-257-36ce02a9cb9677514b1c04ce75e0f419-1672x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-20T17:40+09:00",
-   "company": "サステナブルホールディングス株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "1044596c7a312b33",
-   "title": "サステナブルホールディングス、2026年11月に蓄電池単体販売セミナーを開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZa1JXOXQ0Y21KaDNjMzFrbm9PNHFXbm4ydDhEZENPQ0ZtajMzUWZVbmpPYWJuYTZsU1l5ZGMwYjlHU0tvNmJFMjJCZUhUYXZBUTE5ZU4xZng4Vm51TmZOd2E5anQ?oc=5",
-   "source": "Dellows News",
-   "summary": "サステナブルホールディングス、2026年11月に蓄電池単体販売セミナーを開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:40+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "9f20de3c27fa3943",
-   "title": "パナ、ペロブスカイト量産へ 次世代電池を２９年から滋賀で | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTFNZaHc5eGRHdTQ3cmlZcTg5aXpaZk5HZmRxaFc4ZWVtckFVYUliSWNSZ3d3Q0t4UUpSUFVSVmQySm1Ud3hPek1QVk9kZEd4VWdGS0t3TE9USkg0TEE?oc=5",
-   "source": "福井新聞社",
-   "summary": "パナ、ペロブスカイト量産へ 次世代電池を２９年から滋賀で | 全国のニュース 福井新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:38+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "c89e66818a2e2083",
-   "title": "パナ、ペロブスカイト量産へ 次世代電池を29年から滋賀で (共同通信)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0ViZVZUZXdzR2cwc3Jaa3RsQm9fQ1BJTWRjQWRpMXVGVjJFWk4wX1lJSC1qQWhCTUFhbXk0dFc4a2Y2cjd6TlRpS0NwRDh1ZTl6by1TUDVVUkNrblpBTW9mMjJ6MHhWdDNYRFFob3h3RVNnanhUNFpHMzFKWlAwdHNEYUNkQWVteUVBU0Nn?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "パナ、ペロブスカイト量産へ 次世代電池を29年から滋賀で (共同通信) Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:38+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "81763e648a367370",
-   "title": "【写真】パナ、ペロブスカイト量産へ 次世代電池を２９年から滋賀で",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00M3ZORmFGSTJBdVZMLTRkWFkyUlo0OFB5LVVTMExsYTVyak9IUUh0UTVGNXd2am1saU45Z0N6MHd2YWp5RHlwMzNsbUNqQk85NWp1c01PRDZGbFJibUI0TFBfZ3F0YUxL?oc=5",
-   "source": "南日本新聞",
-   "summary": "【写真】パナ、ペロブスカイト量産へ 次世代電池を２９年から滋賀で 南日本新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:38+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "b18d128364a0133a",
-   "title": "【蓄電池単体販売セミナー開催決定】2026年11月に全3回を予定-系統用蓄電池「Raptor」の導入・設備構成を解説",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TdlhCOU9UcWhRVk90R3hqLTJSOHVwOHg1NlZseG5rdUJQTmpHdXIzT040T3RfYW56MEpyb21HZXk1MU1vNV84MlZqLXNXbW5GbUsxWndjd2QwTkhHY3NFRVdn?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【蓄電池単体販売セミナー開催決定】2026年11月に全3回を予定-系統用蓄電池「Raptor」の導入・設備構成を解説 ライブドアニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:21+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
   }
