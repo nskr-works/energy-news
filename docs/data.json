@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T00:57+09:00",
+ "updated_at": "2026-12-11T05:04+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,48 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "3dc4cb2c5a382b94",
+   "title": "電気通信大学、鉛フリーペロブスカイト太陽電池の損失機序解明 - 日経テックフォーサイト",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzN3TjY0dTRtQkhaODIxYTg1OEVUeXU0NDR1OGotRUF0RWx1MV9mdXNnOU04X3preWd3VWxqQzV4VDVyckx4QmVmdi12bEdlVnRncWlad0FGRm9KR2pkUkNuaXhPSzJFdEJOVE83djh4TlhVNENVak9qaXJSNDFQakdXaWVIVE0?oc=5",
+   "source": "日本経済新聞",
+   "summary": "電気通信大学、鉛フリーペロブスカイト太陽電池の損失機序解明 - 日経テックフォーサイト 日本経済新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-11T05:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "1a38d5188e407011",
+   "title": "南風原ダムにメガソーラー 2257枚のパネル浮かべ発電 メインプレイスに供給へ ティーダエナジー",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xa0NXV3Vqc21BYWxvRWVpYnhLc3VYSm1NWnFGanpJUFVwVE5OeFIyd19SQUlmZ2JFNmxBUUljRU1fQ2N1eGhjSTIyODNsZUtIbzNsM0lYQ0daLWdzQ2c?oc=5",
+   "source": "沖縄タイムス社",
+   "summary": "南風原ダムにメガソーラー 2257枚のパネル浮かべ発電 メインプレイスに供給へ ティーダエナジー 沖縄タイムス社",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-11T04:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "5aba0eac3a1db6ab",
+   "title": "中国研究チーム、次世代太陽電池開発…電気自動車で1日20キロ追加走行",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORWZoY0k4U2M5R0pVaHJGVVNXNWluWmU4ME1WYTBJUVBpdEF5WVI3SGZYOHB6bzBFTFhGenBkazJtbUNraDNFME5UYmJYX2VibkhoR3o0NXVwSTBxaU1BNHZoblgtem5iTXZzSXpvT2dPNTVYMFBNQlJCX0FVSkxKaQ?oc=5",
+   "source": "조선일보",
+   "summary": "中国研究チーム、次世代太陽電池開発…電気自動車で1日20キロ追加走行 조선일보",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-11T00:34+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
   {
    "id": "cfd1fbe34830c196",
    "title": "二層構造の太陽電池パネル、電動SUVの航続距離を年間約4,500マイル延長可能＝研究",
@@ -91,6 +133,20 @@
    "storage_topic": "高圧（特高含む）"
   },
   {
+   "id": "c6675afe6c173d55",
+   "title": "中国工信部が太陽光発電の過剰生産能力削減の方針を示す：技術進歩が最も有効な手段、強制国家標準も同時に厳格化",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zNWxaRGNVeWZFSld5VmN6YzFuRzhIS3dvVnFlLW9vdkFNR0dUYzc2NFk3RmhBRFdZd2FmNVRxdEhFX3paemNhRzk4MTc0dDhucUt3aGRVLTJydUxLVk9HVWxZTTJSYzVrUndfMnUtdWdOcU1p?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "中国工信部が太陽光発電の過剰生産能力削減の方針を示す：技術進歩が最も有効な手段、強制国家標準も同時に厳格化 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T19:35+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "ca23aa36a7a73ab4",
    "title": "長期脱炭素電源オークションの蓄電池ルールはどう変わったのか――第3回入札の変更点を読み解くウェビナーを開催",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PTEdseEpiREtzVUhBak9ORFkzZGotTGpGUlhCbVNEbV9jbjZRYnVmaW1XVktzeU4xZEZWUkVmaHFjNk9ZWlhUbk00UDZkREJIRzVBNThTTEpudk5SLWdhRXlPZmlvZkpid2c?oc=5",
@@ -145,6 +201,20 @@
    "type": "release",
    "published": "2026-12-10T16:46+09:00",
    "via": "Googleニュース「蓄電所」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "eda4bd8c7cd2dad1",
+   "title": "バンプージャパンの特別高圧蓄電所に系統用蓄電システムを納入｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITlFpLXVOQnl1NjR5Y29MWVZXVXdzM2w0eEhPTXZpZlJtU2RMVHhZX0lBQ2RoVWx5Z0FVengxTGlaN3F2MHNWNm1LX1BHLUM0TTNaVGtaTFJzNEE3ZzJURUExZUdaVURKRlFwMjRZbDltdw?oc=5",
+   "source": "Infoseek",
+   "summary": "バンプージャパンの特別高圧蓄電所に系統用蓄電システムを納入｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T16:45+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "高圧（特高含む）"
   },
   {
@@ -321,6 +391,20 @@
    "company": "サイエンスエックス株式会社"
   },
   {
+   "id": "0441efc96e281848",
+   "title": "系統用蓄電池の設備を解説する連載コラム7本を公開",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIUm9PdjVFdlduS3Z0UTFxMmtDSDJnbndlekhwVXlWZURIekd5aE5hUjRrQ25lT3ZSMXczT3BJN3paOVN5dlF3?oc=5",
+   "source": "Dellows News",
+   "summary": "系統用蓄電池の設備を解説する連載コラム7本を公開 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T14:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "fd38d14da12a3d52",
    "title": "蓄電所向け調整力枠、充足率0～96% 中部と関西など地域で大きな偏り",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmN1IzT21ZYU5iaHg0MmtwdTBnYks2SW9ZZXo1dUZKWW00eGFZSzBXTlZhbE9YYk9hZEN5clF6OHdQY3pVTVRSenRJMVk5dXRNeDg3OGtnSnpUamFtMzdna0tkYlpmU2hob2hzSlVyN1BDdlM5T3JwbFZ5dTM?oc=5",
@@ -346,7 +430,8 @@
    "type": "release",
    "published": "2026-12-10T13:45+09:00",
    "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "サイエンスエックス株式会社"
   },
   {
    "id": "d8bddb0e323df3aa",
@@ -1288,6 +1373,20 @@
    "published": "2026-12-09T16:09+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "0b489201424ca551",
+   "title": "ダスコ、防音トンネル上部の防音板に太陽光発電機能を導入",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDUzRsb2VpdnZ0Ul9WdE5TMzNjbFpKWTlGdU5kTVBKOE83eWhFZXFVbzJvT2V3eUtKbUVTMjVaRUZ4VnU5UHZlanZ2dHdmbnJiblZYaUJnYmxhdzdk?oc=5",
+   "source": "매일경제",
+   "summary": "ダスコ、防音トンネル上部の防音板に太陽光発電機能を導入 매일경제",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T16:08+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "1c9caf33f63a1752",
@@ -42965,107 +43064,6 @@
    "published": "2026-10-20T18:52+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
-  },
-  {
-   "id": "3585eb228f489709",
-   "title": "系統用蓄電池、連系済み容量はなぜ3年で10倍に増えたのか――導入量の推移を読み解くウェビナーを開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000072.000181124.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-20T18:40+09:00",
-   "company": "ジャパンブランディング株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "5ec74a3570156a43",
-   "title": "ジャパンブランディング、系統用蓄電池の動向を解説する無料ウェビナーを11月に開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hVEFNSnhXcWwtMGlkekQtREZ3LXBOaHdqQTlTTzU0aTV2akZIaTdfTDBzV2kwRkhqRHVJU2FfTlU2ZkRCdkNsbEVXN3lON0NBdmhLYWpmZHRTYVpoN3FCckpWUi0?oc=5",
-   "source": "Dellows News",
-   "summary": "ジャパンブランディング、系統用蓄電池の動向を解説する無料ウェビナーを11月に開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:40+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "e783f7a0a5afd85f",
-   "title": "次世代の太陽電池「ペロブスカイト太陽電池」2029年からパナソニックが量産開始 埋蔵量で日本が世界1位の「ヨウ素」が主な原料（TBS NEWS DIG Powered by JNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NdHRfdE1oNEk5VEhpdTlwcEpFRE9GbTgwbm9tSVdUNFk2cVBOSXhpZWdUZWJObWpVQVdZZl9lSUc1a3luODhERnVEZ2c5VENxQ0d4MC1Id1dKb1dMX05Cc2dDanN4OEl4NWs2aWhPNW4wck9JQXdSdTBueXdub2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "次世代の太陽電池「ペロブスカイト太陽電池」2029年からパナソニックが量産開始 埋蔵量で日本が世界1位の「ヨウ素」が主な原料（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:40+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "d29a09c1e91e1cd6",
-   "title": "太陽光発電の運用と保守市場規模は2026年6495百万米ドル、成長率6.9%で拡大予測",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wREF1b0lPNUpLb09PYV8zV0l6bHpaUXRMVExfb1h1Y2pyQjFKWXpmdVBVRzFYekMzN0VXNE9iMld5Q2xXU01mRmo3Q3VMeGs?oc=5",
-   "source": "Newscast.jp",
-   "summary": "太陽光発電の運用と保守市場規模は2026年6495百万米ドル、成長率6.9%で拡大予測 Newscast.jp",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-20T18:33+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "O&M・保守",
-   "company": "QY Research株式会社"
-  },
-  {
-   "id": "a51382d8ad19096d",
-   "title": "家庭用太陽光発電EPCの世界市場（2026年～2032年）、市場規模（系統連系型太陽光発電EPC、独立型太陽光発電EPC）・分析レポートを発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kVlppbkpPQ093SEowUjFZa0dwazA0UFVURFM3TlI3bUxoMmgtMjNNS3lBZjR6R1lPNmx4VHgwWk91dlQ2RUFUXzcyeks1Q00?oc=5",
-   "source": "アットプレス",
-   "summary": "家庭用太陽光発電EPCの世界市場（2026年～2032年）、市場規模（系統連系型太陽光発電EPC、独立型太陽光発電EPC）・分析レポートを発表 アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-20T18:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "8213a78516bcc6d2",
-   "title": "定置用蓄電池増産へ20億円調達 東大発スタートアップ、商工中金や地銀から",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uTHg4TTJrRHdxS2J4TFlDWWtLcEI5b21Tc0NoWjlSWFpjUXFGa1gwd1kxT3JLM1VBZ3dhek1qRDI4MkQ0V3E1NXg0NVo3dlpaZFdXX2pxNDRHOVFkNlNpSU5KMDFTNnNPMjZ2R21sRnM2TEItbnhzS19zdlE?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "定置用蓄電池増産へ20億円調達 東大発スタートアップ、商工中金や地銀から 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:22+09:00",
-   "via": "環境ビジネス",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "555c6ea7b5ab6403",
-   "title": "系統用蓄電池、連系済み容量はなぜ3年で10倍に増えたのか--導入量の推移を読み解くウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50a2ExV184MnV5RUctXzcyaGtxalEzeHN2dHl3S3FLSTB5bm8zek1qMWFtQUMtQ2RXcTFSRkZYRXlNc2xsbThkenlRWDlJblJXUFVha2V2aFFjeFIzVVVmTTNB?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "系統用蓄電池、連系済み容量はなぜ3年で10倍に増えたのか--導入量の推移を読み解くウェビナーを開催 ライブドアニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
   }
  ]
 }
