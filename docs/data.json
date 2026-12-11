@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T02:06+09:00",
+ "updated_at": "2026-12-12T06:18+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,35 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "89490c4b0a69d022",
+   "title": "大型の蓄電所の稼働や着工の発表が続く中、蓄電所（系統用蓄電池）の売り案件は2～10MW未満が141件で最も多く、30MW以上は30件でした",
+   "link": "https://prtimes.jp/main/html/rd/p/000000028.000195288.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、系統用蓄電池（蓄電所）を買いたい会社と売りたい会社をつなぐ「蓄電所マーケット」に載っている売り案件252件を、出力の大きさで数えまし...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-12T04:10+09:00",
+   "company": "サイエンスエックス株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "03089c313d799f1e",
+   "title": "【一次調整力】系統用蓄電池「Raptor」導入案件が需給調整市場の審査に合格｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51bjU1aGZybDBRVGEzbkVFQmRZeXI4dGhTcmtkSzMzUHhFM3FZMUkyZkVpWUFNc1JIMmotdDVDQjRMZlFmMWNsRFJGLVlyNWpxTlhiVzVXTlJEdEhlQXNqUEdYQTdFajVaVU9waXNLNkY5UQ?oc=5",
+   "source": "Infoseek",
+   "summary": "【一次調整力】系統用蓄電池「Raptor」導入案件が需給調整市場の審査に合格｜Infoseekニュース Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-12T04:10+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "その他"
+  },
   {
    "id": "38cc356481a853b0",
    "title": "中部電、大垣共立銀に太陽光発電で電力供給（時事通信）",
@@ -46,6 +75,22 @@
    "published": "2026-12-11T19:29+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "740264ecb0643f37",
+   "title": "DEWA、世界最大級の蓄電池併設型太陽光発電事業で電力コストの世界最低記録を更新、ムハンマド・ビン・ラシッド・アル・マクトゥーム太陽光発電所第7期の優先交渉権者を選定",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yY3RxbjBuQ0l1bWlsVnZ4MUhvamJ2Q00wV2dWbHFkTWdjTU5Fb1pVR21EdW9qcmRObklPcjJlM2pjNFlHT0xMMjlHM1dRUVBZSG5leHprRl9kU0Qyb3VaY1RjSQ?oc=5",
+   "source": "時事ドットコム",
+   "summary": "DEWA、世界最大級の蓄電池併設型太陽光発電事業で電力コストの世界最低記録を更新、ムハンマド・ビン・ラシッド・アル・マクトゥーム太陽光発電所第7期の優先交渉権者を選定 時事ドットコム",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-11T19:29+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発",
+   "storage_topic": "その他"
   },
   {
    "id": "0569a85cdfc82d35",
@@ -1426,6 +1471,20 @@
    "published": "2026-12-10T09:48+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "低圧"
+  },
+  {
+   "id": "76758eb70cd405ba",
+   "title": "2030年代後半以降に年間最大50万トンの使用済太陽光パネル 発電所のガラスを建物の板ガラスへ戻す5社協定",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tRGhRSG55dHV0WThXc3oyN3lVajdZUWF6UmkxVWdTSXlkZ2k1M3QwQmRUWHpvRG1XbmxEN0NqdC1oQndrV2ZSdlJVdmhvcG9fRUE?oc=5",
+   "source": "coki",
+   "summary": "2030年代後半以降に年間最大50万トンの使用済太陽光パネル 発電所のガラスを建物の板ガラスへ戻す5社協定 coki",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T09:34+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "発電所・開発"
   },
   {
    "id": "9473501799cf2fb2",
@@ -43010,64 +43069,6 @@
    "published": "2026-10-21T17:31+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
-  },
-  {
-   "id": "27869b009adf9f73",
-   "title": "太陽光パネル洗浄ロボットの世界市場（2026年～2032年）、市場規模（固定式、移動式）・分析レポートを発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BT1JpeUhjZWFBOEg2dVVDcWtCNlptaV8zM0ZGUThzMTBqZkxlX2IxRlF0ZzV5Q3JMSUJqOTVZUzcyMG5yNXpZU3o3cHJDNGs?oc=5",
-   "source": "アットプレス",
-   "summary": "太陽光パネル洗浄ロボットの世界市場（2026年～2032年）、市場規模（固定式、移動式）・分析レポートを発表 アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-21T17:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "efc2bf08b6c31d8e",
-   "title": "パナソニック=ペロブスカイト太陽電池の量産1年前倒し、29年4月開始｜クリーンエネ｜マーケットニュース｜マーケットニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pQXE5d3lCcGdSUjVjc0lJZ3JIVjVfc0VmTFNoQ1gyXy1MR0Q3b1pULVpvLS1BWlJ1cmh3RzBNbXRCZmdXX0JDTzYxcTBmS2t3U2I5V2xyWUxBbXBuTHg2MENTU0Vlczg?oc=5",
-   "source": "リム情報開発",
-   "summary": "パナソニック=ペロブスカイト太陽電池の量産1年前倒し、29年4月開始｜クリーンエネ｜マーケットニュース｜マーケットニュース リム情報開発",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-21T16:56+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "310321deb45348a1",
-   "title": "パナソニック、ガラス型ペロブスカイトの量産前倒し",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wS1Fod1BHVXVIR0dUUW5ZTmY4M1RTOGZUckNqM2dZNF9LVmdhRl96dkJxc2dnNkoxdnZFQTNvNnZHZlcwQzFveFZlS0lOdU1RdGZXSmtR?oc=5",
-   "source": "Housing Tribune Online",
-   "summary": "パナソニック、ガラス型ペロブスカイトの量産前倒し Housing Tribune Online",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-21T16:06+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "7e657bdef6ab5c08",
-   "title": "太陽光発電用インバータ市場―2026年～2032年の世界市場予測",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wTXJPV2k0eHFnRTU5WnhSSm5oYkRpZmRWWDZrRy1yVGhpV2NKQm8xZmNBNzBka1hUZnM5Y25ldDVxajBYNmJqZXM2MEZlUnM?oc=5",
-   "source": "アットプレス",
-   "summary": "太陽光発電用インバータ市場―2026年～2032年の世界市場予測 アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-21T16:01+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業",
-   "company": "株式会社グローバルインフォメーション"
   }
  ]
 }
