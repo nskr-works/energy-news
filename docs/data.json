@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:03+09:00",
+ "updated_at": "2026-12-13T05:00+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,20 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "f69641c02c0830ea",
+   "title": "焦点：発電達成率6％止まり 政府規制強化、太陽光導入不安の声 自治体アンケート",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TLWVERWhfX1lTYTVJVVdkejFJOGJRY2hiRHFId1ZFTlU0a0VzelhvdGQzMlhFX2dxejFpSWw1anFkeUdjS19ON1Z6cDBPcm5SOGRSa29Nb0tVQjFJNE4tRmhkODNyRmJ0?oc=5",
+   "source": "毎日新聞",
+   "summary": "焦点：発電達成率6％止まり 政府規制強化、太陽光導入不安の声 自治体アンケート 毎日新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-13T02:01+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
+  },
   {
    "id": "03f342daf4f63552",
    "title": "系統用蓄電池に迫るグリッドコードの新しい技術要件――前倒しで進むフェーズ2’を読み解くウェビナーを開催",
@@ -147,6 +161,20 @@
    "published": "2026-12-12T09:30+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "28ef6b1f6aa1e816",
+   "title": "「網干浜メガソーラー」を解体撤去 パネル約５４００枚の再利用・再資源化 兵庫県が民間事業者を公募",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xOExmWVhkZmRxRllPa3RnbTJwWm9iMm1LS2gxMkQ1MmpESlJQT0hDQlNWMGVVYW9hNWp6cmUtR1kzSVdyUFZkU1J5dnMwdC1ydjF1LW81bVJ3OE42YVlkMnRvN2NYV2pVTlFTZ0c4SlQ3X2lJbF9mYXJDNA?oc=5",
+   "source": "環境新聞オンライン",
+   "summary": "「網干浜メガソーラー」を解体撤去 パネル約５４００枚の再利用・再資源化 兵庫県が民間事業者を公募 環境新聞オンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-12T07:44+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
   },
   {
    "id": "23e0a307518e71e0",
@@ -393,6 +421,20 @@
    "published": "2026-12-11T17:00+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "0fc4d42237db1144",
+   "title": "【茨城県議会議員選挙2026 牛久市】メガソーラー乱開発から牛久の森と水を守る｜水梨のぶあき【激戦】",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hVmNJTy0wZHZ1QXNROGtEeGJZTjR4bXVwVzNNb2ZxMF9BOUZfUmJ2R3NUTUhlSXFqMmNSa1o4Nk9UTnB2LWpsQmV0RmRqbDVhYXZURVV6RXRETmRQLWJn?oc=5",
+   "source": "選挙ドットコム",
+   "summary": "【茨城県議会議員選挙2026 牛久市】メガソーラー乱開発から牛久の森と水を守る｜水梨のぶあき【激戦】 選挙ドットコム",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-11T17:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
   },
   {
    "id": "abebc8afd84fe782",
@@ -43024,48 +43066,6 @@
    "published": "2026-10-22T07:00+09:00",
    "via": "Googleニュース「FIT・FIP 太陽光」",
    "topic": "その他"
-  },
-  {
-   "id": "fb117b1cae61ba37",
-   "title": "中国製の太陽光発電はエネルギー安全保障のリスクなのか？（2/6）｜日経エネルギーNext",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iRGRCcFRmTk9OakVRY2l1UWFwZ0hqcXBDd2dUOUpKSm5VaUJKdTMwbVlLREFET1dsRHk0d01rOW56Ujd6bzFnOVA3cEQ0WHFMSWZFWVNLNGNfQ0VWY2x3ODNvTC1NUjFjZm5DUjEzdUhieS1TSjFjaGc3UXVUM3c?oc=5",
-   "source": "日経BP",
-   "summary": "中国製の太陽光発電はエネルギー安全保障のリスクなのか？（2/6）｜日経エネルギーNext 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T07:00+09:00",
-   "via": "Googleニュース「FIT・FIP 太陽光」",
-   "topic": "その他"
-  },
-  {
-   "id": "e294cfbb685e3f44",
-   "title": "「ガラス型ペロブスカイト太陽電池」29年本格量産…パナソニックHD、1年前倒しの理由",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzX1NmcEhkZzMtQWVzTE5wQW1Bd0JNYlFseFB0SHVBdTlwNjhFYW9OZkhYQ1NISFFXaUNCNHYzc1pYQQ?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "「ガラス型ペロブスカイト太陽電池」29年本格量産…パナソニックHD、1年前倒しの理由 ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T06:01+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "5c401c4bf7f2aca8",
-   "title": "太陽光発電施設から銅線約４５００キロ盗む カンボジア国籍の男２人を逮捕 ７県で同様の被害を確認（仙台放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BanpZNXBnZU9QZ0ZEUEVOdW5mUHpQNEFrOGpaRGlHUUduWnVVZ2Zzc3ZwNk9TYUFqREV1YzRJZG45ZWd2ZjRXMm90MGN2WVBwQTVMTlVtWDBWZVFlQ0otYmR5Z3JISHhQOFdUNmtWZnJpa3p0alMtRGZGd01ZSHM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "太陽光発電施設から銅線約４５００キロ盗む カンボジア国籍の男２人を逮捕 ７県で同様の被害を確認（仙台放送） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T05:59+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "トラブル・地域"
   }
  ]
 }
