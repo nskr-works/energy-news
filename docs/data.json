@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T05:00+09:00",
+ "updated_at": "2026-12-13T08:19+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,34 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "08641f4ad9f4982f",
+   "title": "核融合に1448億円の予算要求、ペロブスカイト太陽電池にも注力… 新技術に多額の税金を投じる高市首相「成長戦略」の落とし穴(マネーポストWEB)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWm1tZXFOUmpJdlNGNzhiNElEc2lYb0FhYzVGN2E5a3gtQVMwbjU4eHdLZ3UybDQ2OWJlNl90NlBYVnlNTEZDS0s1Nnl0RDlDZmJjeVRodzhCME9XWTdJbHZ5a25ESGZOME1qRENZZVotM0hERFowSHJYUFNuTnRrQVdXSnl4a0U?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "核融合に1448億円の予算要求、ペロブスカイト太陽電池にも注力… 新技術に多額の税金を投じる高市首相「成長戦略」の落とし穴(マネーポストWEB) Yahoo!ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-13T07:15+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "e83ddf1e15f47722",
+   "title": "太陽光発電の『マイ・ランタン』を作ろう！(京都府)の情報",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TTlEYUpoZEEtTjBwRk9uT1lKM250YjZUSUdGcXJvZHdfRUxCOTVTU2R3bVI0WWNNZk9SSDIyS3U2WTdKLURkTm1BX2dhbGszSEVBbWNpWUdMZzQ?oc=5",
+   "source": "ウォーカープラス",
+   "summary": "太陽光発電の『マイ・ランタン』を作ろう！(京都府)の情報 ウォーカープラス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-13T02:59+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
   {
    "id": "f69641c02c0830ea",
    "title": "焦点：発電達成率6％止まり 政府規制強化、太陽光導入不安の声 自治体アンケート",
@@ -175,6 +203,20 @@
    "published": "2026-12-12T07:44+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "発電所・開発"
+  },
+  {
+   "id": "b813a8b1bef8a782",
+   "title": "日本製太陽光パネルを採用 長州産業製の高品質品 ＣＰｏｗｅｒ",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90d3J1TWF4eS04cHRJdklsc3o4cjFNR1Q0NGd5NjVsZlRxc3Z1NUQ3R1kxbUh1OHB4YmkweWNjeDBDR1RlWkhNUTRtYlBtQzRNTUItZ0VFdU1ONFFvSGVSODZxS25FZlV0NkxJZ29mMDJ1NV9aeTNhbnk2bw?oc=5",
+   "source": "環境新聞オンライン",
+   "summary": "日本製太陽光パネルを採用 長州産業製の高品質品 ＣＰｏｗｅｒ 環境新聞オンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-12T07:44+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "23e0a307518e71e0",
@@ -1250,6 +1292,34 @@
    "published": "2026-12-10T17:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "3e874ab301f96614",
+   "title": "デジタルグリッド、初の低圧系統用蓄電所が受電開始 100カ所を束ね需給調整市場へ｜プレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByaXVDblUxakY0ejAyM3pJZnNxUGFZcTdfeEZFLUNyemczcFMtUnVNNWl3eHg3c2ljTThpc0ozbUg0R3N0M19R?oc=5",
+   "source": "新電力ネット",
+   "summary": "デジタルグリッド、初の低圧系統用蓄電所が受電開始 100カ所を束ね需給調整市場へ｜プレスリリース 新電力ネット",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-10T17:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "低圧"
+  },
+  {
+   "id": "dcdf7adfb6443705",
+   "title": "阪急阪神不動産、新本社ビル外装にペロブスカイト導入 新築オフィスで国内初｜プレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByRVViRVByZUl6cDFqb1A5VUZ3UXNnajVTUDBrcG1KZTZfS0xmM3Vld0xVWVltLTFGT0FtbHJRLThvUG9GMHQ4?oc=5",
+   "source": "新電力ネット",
+   "summary": "阪急阪神不動産、新本社ビル外装にペロブスカイト導入 新築オフィスで国内初｜プレスリリース 新電力ネット",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T17:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
   },
   {
    "id": "cc950df0abda38a0",
@@ -3100,6 +3170,20 @@
    "published": "2026-12-09T08:25+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "6f661347e52e3104",
+   "title": "太陽光発電事業における環境アセスメントの課題と展望 日本環境アセスメント協会監事 辻阪 吟子",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LNXZVdmphWngtSTMzZWtyNkdXWFlYaHEtQ0RMMGxxRVdKUkFGbTVaTEpIU01RQWhIOF94SllQUkNWeC1nTlpCN0NzQ2FjTXdmVEVoLUVwcy00YjRDYm1iS1hpTExTQ2wxTFZLQ2luZEc1TER6QTQtNjVwVmd3V2s?oc=5",
+   "source": "環境新聞オンライン",
+   "summary": "太陽光発電事業における環境アセスメントの課題と展望 日本環境アセスメント協会監事 辻阪 吟子 環境新聞オンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-09T07:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "e25efa302fc129b2",
@@ -42980,91 +43064,6 @@
    "type": "news",
    "published": "2026-10-22T10:00+09:00",
    "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "6895d4997bf3c818",
-   "title": "【系統用蓄電池の今期完工計画を公表】2026年8月～2027年7月、複数案件を順次竣工へ",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04OUR4d0EtandpNGV6Z2dSMkFkNkViVGZUYk9CY0liVEhKUGx4SGVLNFlsN3Mta00tcXYzd1pUUjdGZi1RVEFQSkplTlg1azA3cGxUZ3U0MVhqZk4tcFc1M1RvRkpOQU5EYjI0bG41Y3dYOTFJWWZnMjM3bw?oc=5",
-   "source": "産経ニュース",
-   "summary": "【系統用蓄電池の今期完工計画を公表】2026年8月～2027年7月、複数案件を順次竣工へ 産経ニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-22T09:50+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "サステナブルホールディングス株式会社"
-  },
-  {
-   "id": "54ea6eb9fe203e15",
-   "title": "【系統用蓄電池の今期完工計画を公表】2026年8月～2027年7月、複数案件を順次竣工へ｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwNmIyN0hNUWNTeEtyOUc2WC1pM2xFMjU1dndwT1hRa3N1cXp5RTlhODNodzA3ZXRKVEctM3ZlZk5jSW5qYlpqTklUWGM2MDdUeEdLZGtLbzJJYTctZFFjemEtQVd5OUlKemxaamxjUDFzUQ?oc=5",
-   "source": "Infoseek",
-   "summary": "【系統用蓄電池の今期完工計画を公表】2026年8月～2027年7月、複数案件を順次竣工へ｜Infoseekニュース Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-22T09:50+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "f757648cd0848cfe",
-   "title": "サステナブルHD、系統用蓄電池の複数案件を2027年7月までに順次完工へ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pQ05Bbjh5cHg0QUktSFozTHg1LWQ3b3MwUHJPY25ib3ZNZDhjc2l0ZXJvTjhuLWk4bTlNZlNSWWFGa0l4WThIM2tSb1RzRGplLXljcHRMTkJwdUtsNXFON3VmWlE?oc=5",
-   "source": "Dellows News",
-   "summary": "サステナブルHD、系統用蓄電池の複数案件を2027年7月までに順次完工へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-22T09:50+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "5346c56692abac56",
-   "title": "窓が発電の場に、パナソニックHDがガラス型ペロブスカイト太陽電池を本格量産：材料技術（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KNExzeWxpaExQQTVxTUVjei1STDItVFdYaHBFc0FVbklaZGM0ckVKdEFfak55YVR2cDNUQmEzMVRrbzJmUXNYTHpQOGNJQmxUSUVrZTFIbGgxbGM5SkE3dlJQMXFBdkJ1S2s4aXZFNA?oc=5",
-   "source": "MONOist",
-   "summary": "窓が発電の場に、パナソニックHDがガラス型ペロブスカイト太陽電池を本格量産：材料技術（1/2 ページ） MONOist",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T07:15+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "48b3fc8a79c515a9",
-   "title": "中国製の太陽光発電はエネルギー安全保障のリスクなのか？",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BVmxhWDVpczJTUFZfaTBlemZIeVYzSDJza2EzVFZ5MkdqdEUyRm5FUUdEcTBkQWZXbklVYkVNczBkMW04bEhQVkU2OTNGbGJEdmNnZE5xNjZwS0M4ZHRScVMzUGVobGpyUTg2SmdXZVZqUzhCaXdDMU13?oc=5",
-   "source": "日経BP",
-   "summary": "中国製の太陽光発電はエネルギー安全保障のリスクなのか？ 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T07:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "51a2eb45f5e04dc9",
-   "title": "中国製の太陽光発電はエネルギー安全保障のリスクなのか？（5/6）｜日経エネルギーNext",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvY00wdnN4Mm83R3VhclB2MnZFczdlbkxoV2k1QVhHVEF3ZW5LM3QtWkRqMFJnQWpIdFF4dmxiMlMwQnhlazFqa0d5bmNlNkVLYVZqTU9obmw2Z1llTUtuVXI0RVdNM19zNFMwTEQzR0ZXNVdrQTJFWEV6RzJaeUk?oc=5",
-   "source": "日経BP",
-   "summary": "中国製の太陽光発電はエネルギー安全保障のリスクなのか？（5/6）｜日経エネルギーNext 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T07:00+09:00",
-   "via": "Googleニュース「FIT・FIP 太陽光」",
    "topic": "その他"
   }
  ]
