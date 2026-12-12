@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:29+09:00",
+ "updated_at": "2026-12-13T01:03+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -204,6 +204,34 @@
    "published": "2026-12-11T23:21+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "cd290315a7636a76",
+   "title": "高松国税局 脱税の疑いで小松島市の太陽光発電関連会社を告発【徳島】",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kaTNzNEUwN20tSjVDa2lqRG1tdXhqWUtPTmswbE9ERzU4YzdfR2o4Y3NEVV9HbWlVenZHN3FFNDFxNGMyTlU2OXhVOA?oc=5",
+   "source": "TVer",
+   "summary": "高松国税局 脱税の疑いで小松島市の太陽光発電関連会社を告発【徳島】 TVer",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-11T22:31+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "f00f9e2cf9cde216",
+   "title": "中国のペロブスカイト太陽電池産業、ストレステスト段階に＝研究者 - ニュースと統計",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEx1UVdyN3hfa3hYTUlmV3dEcGxPTUI0Sm1yRFV1VUM1WHJBY3M3NmoyeWFHT2xVcjA5UUdYU3Y2UHhidGE2UFJhR3dQcmNrNVpfU2N2Nlp1dzNDbUtjN1NESm5XQnFjaTFmOXhfWC1JVUVFYW9vM3p5bUk1MHFFdXpESkNMcXNPMTdsem1CMnNRY3BxelVyMi1vZTJoRFJGTHJkdmdBS0RnS0FoTHViTWdfYTBfUQ?oc=5",
+   "source": "IndexBox",
+   "summary": "中国のペロブスカイト太陽電池産業、ストレステスト段階に＝研究者 - ニュースと統計 IndexBox",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-11T20:14+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
   },
   {
    "id": "38cc356481a853b0",
@@ -1455,6 +1483,20 @@
    "company": "SoLaNi ENERGIE株式会社"
   },
   {
+   "id": "cb39dd2cef41358e",
+   "title": "ヒラノテクシード（6245）、2Qの営業利益は前年比＋101.0％の大幅増 ペロブスカイト太陽電池製造装置の事業化を推進",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RWWFWSEZJRXhWaHpjVmV2Y0daYnRteDc2WUpmSldTSGluVi1fZXltWFhPWjNDd3JrdU4zbkFRTy1MLTRaNEhQQldhdWp4UEl5YVE?oc=5",
+   "source": "ログミーFinance",
+   "summary": "ヒラノテクシード（6245）、2Qの営業利益は前年比＋101.0％の大幅増 ペロブスカイト太陽電池製造装置の事業化を推進 ログミーFinance",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T13:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "cfa0905f280f2c61",
    "title": "NUVVE JAPAN、系統用蓄電所「胎内市平木田蓄電所」でJEPX運用を開始",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNjA5TWRWMVVpLWhaUW96ckhab0E5b0doX2ZtZG4yd3h2ZzRUdGVSWEllZmhNdFhkVUlLUzVnRU5wZllaZ1hidF9ycFBPUkZPWkVab1l1b3lNbWpEdHBpbktWTmF0NW1UMkE?oc=5",
@@ -1699,6 +1741,20 @@
    "published": "2026-12-10T09:00+09:00",
    "via": "Googleニュース「営農型太陽光」",
    "topic": "営農型"
+  },
+  {
+   "id": "d7e7e3ee6d7fce94",
+   "title": "中銀証券買収とTSUBASA共同化、太陽光発電会社取得で収益を複線化する岡山最大手地銀グループ",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXFmMmhHcmRhN0x2Sk9Va3hsWTFWeTBsNU1LcjlLMFVMY2tVaW1RVG5MdkJieTEwczN1Z19PRk5uMUd0OThNY3p4RThpcWVqaG4wQW9pdk9HVzVhVnJhSG1tU0xVMWVZbkI2VVRKaURBd1UyOEJDQk05bWlJOFdsNTI4N3BwOHp1?oc=5",
+   "source": "RAXUS INC.",
+   "summary": "中銀証券買収とTSUBASA共同化、太陽光発電会社取得で収益を複線化する岡山最大手地銀グループ RAXUS INC.",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T09:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
   },
   {
    "id": "56c98e944454361d",
@@ -4349,6 +4405,20 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpT1RZTURJTlp5emRvbmhiZUh0Nm5xY2pEV01xVHJtVERHbEI3MHNNNlRDZVFIRllXT3NXWGNGRGV3d0p1ZDdZ?oc=5",
    "source": "Dellows News",
    "summary": "5社、使用済太陽光パネルの水平リサイクル実証へ Dellows News",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-07T15:26+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "1c239d11619ac2db",
+   "title": "使用済太陽光パネルの水平リサイクル社会実装に向け、5社が協定を締結｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBraUp2a2UzTGJyeFlob1VsWVVNTjdQbm1Eb1Y2TnBqVHZpcHJNRWpIV0F5RFo5c2poaGpQRHlhZWUzUWxfTU56bzMwOFl5RnN0dGNmUzlTRmwtR2MyMjhPRU1WQWgtTzZIV1M0ODdzVGxGUQ?oc=5",
+   "source": "Infoseek",
+   "summary": "使用済太陽光パネルの水平リサイクル社会実装に向け、5社が協定を締結｜Infoseekニュース Infoseek",
    "categories": [
     "solar"
    ],
@@ -42996,78 +43066,6 @@
    "published": "2026-10-22T05:59+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "トラブル・地域"
-  },
-  {
-   "id": "4209a42ce6119318",
-   "title": "太陽光発電の課題など説明 郡山でセミナー",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xX01ZbWRFelhfY3lfOURQcWFkZGpSWlRKWWIxUlBxU0x4c29EVFZtMDdDTHhDb082Ym1VV1JsZzRITEFMV1AtZkZObmZIeGs?oc=5",
-   "source": "福島民報デジタル",
-   "summary": "太陽光発電の課題など説明 郡山でセミナー 福島民報デジタル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T05:38+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "107c480a3f28bf4f",
-   "title": "太陽光発電、本当に限界? 「次世代」推しの政府が踏むブレーキ",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNcGFiZnBDTnNCVDFvNEd1VEdfalhZdURMOUpXUFQ3eXpmSkwzSjB2SWd5Zm1iekZ1bUJtOW50YkJDZVNxcUxMYVRiUm9rd01XMVpaN04zc0g2N0FFclVWVnVBRUdhY1NC?oc=5",
-   "source": "毎日新聞",
-   "summary": "太陽光発電、本当に限界? 「次世代」推しの政府が踏むブレーキ 毎日新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T05:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "71c19ad58bbe6764",
-   "title": "中間柱なしで有効間口8mを確保できる3台駐車のソーラーカーポート",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00120/01071/",
-   "source": "日経クロステック",
-   "summary": "ネクストエナジー・アンド・リソースは、住宅用ソーラーカーポート「Harmost（ハーモスト）」に、中央の柱をなくした「3台用中間柱なしタイプ」を加えて、2026年8月に販売を開始した。",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T05:00+09:00",
-   "via": "日経クロステック",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "4dacda6f4d0abbd7",
-   "title": "1MW未満の小規模太陽光、10年間で発電量が5倍に",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2WEgxVURNRTZoQVlrTkpJRm50YzExNWYyTVhleXp1c25zazZHS0RLYlNfT1lLcklTeHJBQU1MT2UxTWo1WnR3Z014Mk1HcVhONzJmOHBMbE4zSzh4YWdwRmxKU3hGcy1kVERfRWZHS3NaVkJ3UGc1amp6LS04UQ?oc=5",
-   "source": "日経BP",
-   "summary": "1MW未満の小規模太陽光、10年間で発電量が5倍に - 特集 - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T05:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "O&M・保守"
-  },
-  {
-   "id": "2874bacb3cfe1f1f",
-   "title": "金森興業の千葉工場／太陽光発電で「蓄電」も／省エネ、有事の際も電力有効活用",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNTHdseGI3ZkVIRjF4YkgyVkZrSVo1R1pKRDcxcXZVOHE4eVlpbS1ZeE5PWng2bVp6cnZ5cGNKRjlIS1RUTVlmcTU2aGxKRHBTNVkyYUxJY2xFTWU1UEE?oc=5",
-   "source": "日刊鉄鋼新聞 Japan Metal Daily",
-   "summary": "金森興業の千葉工場／太陽光発電で「蓄電」も／省エネ、有事の際も電力有効活用 日刊鉄鋼新聞 Japan Metal Daily",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-22T05:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費",
-   "storage_topic": "その他"
   }
  ]
 }
