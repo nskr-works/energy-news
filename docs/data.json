@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T23:59+09:00",
+ "updated_at": "2026-12-14T04:26+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -162,6 +162,20 @@
    "published": "2026-12-13T09:53+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "6b6c0b2e36bdff0d",
+   "title": "系統用蓄電池の売り案件、販売中は260件 合計出力2,131MW",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RT0w0eERVSGJ4LVNyTEcwb0V3bW93c0dEVkEwRkVQUlJlSDFwRzdaUjd0NVBmdVROM0daYU5MZmtPOUlwb293?oc=5",
+   "source": "Dellows News",
+   "summary": "系統用蓄電池の売り案件、販売中は260件 合計出力2,131MW Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-13T07:45+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "高圧（特高含む）"
   },
   {
    "id": "08641f4ad9f4982f",
@@ -1580,6 +1594,20 @@
    "published": "2026-12-10T16:29+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "cb233cd673811859",
+   "title": "家庭向けに屋上太陽光発電システムを設置するためのガイド。",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSElqTm5PZFdvRlBFc253c2g3Vy1OMlpTaDlMRjJKdnVRdTdVRHZUVzZxYXBxN1I0cXhEUndVOTJMWlptYncwWm13RnVkRjF1RUlrbmpqWDE1MkI1MWRidDRlWFZJZnVuX2JJdzcyRGVELUpSVlRoOURaSW51dW43M1dqOA?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "家庭向けに屋上太陽光発電システムを設置するためのガイド。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T16:11+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "229ee88175e4c413",
@@ -43036,35 +43064,6 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費",
    "storage_topic": "その他"
-  },
-  {
-   "id": "d988a88a29ff07a2",
-   "title": "パナソニック、ペロブスカイト量産29年に前倒し ガラス型でサイズも拡大",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yN3p4MkNaTnNnbUNzQ0Y5N0ZsdzNyOEFGZk5NeTJlbV9mbXdVTy13dWFiOVl6anlDU1VIbF8zS2ljQk9WOF83SlpMcTQ4NkVBZXkwclZsWVgya1hZNU03NzRmV1FudF9mTU5DcmpRbDBTTlNUaFdOeUZBQ2M?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "パナソニック、ペロブスカイト量産29年に前倒し ガラス型でサイズも拡大 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-22T13:08+09:00",
-   "via": "環境ビジネス",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "b2519085039f3ee4",
-   "title": "新潟日報社へのオフサイト型コーポレートPPAサービスの提供を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000116.000128398.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[東北電力株式会社] 東北電力株式会社（本店：宮城県仙台市、代表取締役社長 社長執行役員：石山 一弘、以下「当社」）は、株式会社新潟日報社（本社：新潟県新潟市、代表取締役社長：佐藤 明、以下「新潟日報社」）に対して、11月...",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-22T12:41+09:00",
-   "company": "東北電力株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "topic": "住宅・自家消費"
   }
  ]
 }
