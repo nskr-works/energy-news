@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T04:26+09:00",
+ "updated_at": "2026-12-14T08:02+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,34 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "dbb7cfde1f666557",
+   "title": "JPEA「2026年度ソーラーウィーク大賞」 共生と地域循環で進化する太陽光13件を表彰",
+   "link": "https://www.itmedia.co.jp/smartjapan/articles/2612/14/news018.html",
+   "source": "スマートジャパン",
+   "summary": "太陽光発電協会（JPEA）が「2026年度ソーラーウィーク大賞」の表彰式を開催。大賞2件、優秀賞5件、特別賞6件の計13件が表彰された。",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:00+09:00",
+   "via": "スマートジャパン",
+   "topic": "その他"
+  },
+  {
+   "id": "1065cc6c85e21a6a",
+   "title": "屋根置き太陽光発電、年間通じ設置申請可能に",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5oSXZzTmltRk5UZGJObnB5WUpCc3FxOFNKejZvWlZSOTNweXc4RmVoQlhneFJQTkR4LW9ialNEb19aeG1NUWc?oc=5",
+   "source": "NNAアジア",
+   "summary": "屋根置き太陽光発電、年間通じ設置申請可能に NNAアジア",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-14T00:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
   {
    "id": "a8d00b2da0abe19b",
    "title": "欧州電池規則に系統用蓄電池はどう向き合うか――電池の一生涯を規定するバッテリー規則を読み解くウェビナーを開催",
@@ -43032,38 +43060,6 @@
    "published": "2026-10-22T13:30+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "発電所・開発"
-  },
-  {
-   "id": "b0edc7ac46d6ee16",
-   "title": "既存ビルのバルコニーに薄型太陽光、4住戸で個別に自家消費・蓄電を実証",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBby1HbjY0ZHRnWDBUbTktNTltalU1a3FEaU0xclVLU2tJbmp5LTE0WWRqU0dkTkkxb3N0N3NXRnRsWF9KNm9vV05rRFdhNUhkWEY2X296ejRPRDZEdFAxNGR2RWtJMllMMVlQa3NCYnB1OUg3V2xxODY4b1M?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "既存ビルのバルコニーに薄型太陽光、4住戸で個別に自家消費・蓄電を実証 環境ビジネスオンライン",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-22T13:18+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "4c829c38ed2447b4",
-   "title": "集合住宅ベランダで戸別に薄型太陽光発電 広島で自家消費・蓄電の実証開始",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBby1HbjY0ZHRnWDBUbTktNTltalU1a3FEaU0xclVLU2tJbmp5LTE0WWRqU0dkTkkxb3N0N3NXRnRsWF9KNm9vV05rRFdhNUhkWEY2X296ejRPRDZEdFAxNGR2RWtJMllMMVlQa3NCYnB1OUg3V2xxODY4b1M?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "集合住宅ベランダで戸別に薄型太陽光発電 広島で自家消費・蓄電の実証開始 環境ビジネスオンライン",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-22T13:18+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費",
-   "storage_topic": "その他"
   }
  ]
 }
