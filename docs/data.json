@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T01:20+09:00",
+ "updated_at": "2026-12-15T06:28+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,90 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "e12bcb7441ce9df4",
+   "title": "日揮、フィルム型太陽電池を施工／ＩＨＩ事業所で実証",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tOXZHQmhhbWlrMXUweHp6Mm9tLUJISXd0Qlp5QlBjYVlDcmEtU1N2aENYRmx1S0t2LU5sNXVYd0pKbWVrVG4ySGItNTBITmZaMjNJQ0FMQQ?oc=5",
+   "source": "電気新聞ウェブサイト",
+   "summary": "日揮、フィルム型太陽電池を施工／ＩＨＩ事業所で実証 – 電気新聞ウェブサイト",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T06:03+09:00",
+   "via": "電気新聞",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "66c74f8f3fbbcac4",
+   "title": "グリーンエナジー、29年4月期に蓄電所事業150億円超 脱炭素貢献",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IUnRvV0hVOE1aTzhncmktbHpzLWRRMVVMbHVpUVA3NnR3VGNqSnhNOHc1bENVQXpSdFRSNlJXek1vTHF1MXZuUHVIYXlJSVh5LWJQYl9YTHFKWUZsN19wWUljaTRNUTlpRURXRQ?oc=5",
+   "source": "日本経済新聞",
+   "summary": "グリーンエナジー、29年4月期に蓄電所事業150億円超 脱炭素貢献 日本経済新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-15T05:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "c4267d111cd1e963",
+   "title": "【真狩】美原地区に大規模太陽光発電施設／公共施設の半数分を検討",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTcm1FOTNENnZHcWpaNW1vVzJkeVpidDBzaUZyQUR6WnBLa0lxeU5iLTBPcU9wd3l2aTZYMXY3TllOaFY0N0FTVWFidTI?oc=5",
+   "source": "e-kensin.net",
+   "summary": "【真狩】美原地区に大規模太陽光発電施設／公共施設の半数分を検討 e-kensin.net",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T05:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "21b61d89f8c172d6",
+   "title": "米ラスベガスの巨大ホテル、メガソーラーの電力で運営",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWZwcU9KeTcxRWxTVnBLQmlZMUZjTUVxWjlXRng1TUtXX3ktdjNRRVB0OU5tQTMzWjZWSnlYWVZZQllldl9SbnpXWmFtV2RqYWRuU1ZyZnFRWGhxLTkzckxlM0ZOSmdVZUF4OExaTFdaTGQzd2Q4T1NFbHlkVTFjRjVkbVdSR2NOWVl4WEhZN1gyekYyZ0Vv?oc=5",
+   "source": "日経BP",
+   "summary": "米ラスベガスの巨大ホテル、メガソーラーの電力で運営 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T02:29+09:00",
+   "via": "メガソーラービジネス（日経BP）",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "911ba0e5eb0d6cc3",
+   "title": "成都市新筑路橋機械、太陽光発電2案件で第1候補に",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03d1labGxBZk9ZUFhBUFdqdFVWTEpEdF9Xa1NFZy0yQ29XNXI1cHk5c2pDWFdzNVJTVmxQQzRYeWdDVmg2OVpWNmJPa3ZKME95aVRibHl6WXBRcFFORmJBQkJVb1l3U3Q0NXFMSThzR2U?oc=5",
+   "source": "TradingView",
+   "summary": "成都市新筑路橋機械、太陽光発電2案件で第1候補に TradingView",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T01:20+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "02a7da9bb4557f3e",
+   "title": "太陽光発電シミュレーションソフト「Solar Pro 5.1」がリリース",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90VzdMbVVPbEVfVE5USXN3aGx3QV8yZmNGdHU5Tk5jTEhXZ05oMW1KSVFSWjZGb0c0cGhqbWZNTU1KMmhmWVZGcGRrN21rTC1Zd0FIenZ1VHkxYzNFaE9NMlZlekVCUjJSdFpCSFR3?oc=5",
+   "source": "au Webポータル",
+   "summary": "太陽光発電シミュレーションソフト「Solar Pro 5.1」がリリース au Webポータル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T00:51+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
   {
    "id": "8cde1d0a4dcb153d",
    "title": "中国の低効率太陽光パネルの規制｜土肥宏吉",
@@ -2207,6 +2291,20 @@
    "published": "2026-12-10T20:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "77526ad759a3ba6a",
+   "title": "ダナン市：屋上太陽光発電の開発支援に2400億ベトナムドンが割り当てられました。",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEFMd05KU19vQ1VCeS05RS1MSHZlRk5DbkwwYm5KRmppbThtZ3ctZzZrYXFyOGdBZDhoUEVNZEM4Uk9Qd3FDeDVMN19TbUhUR3BmVFVSTktMVmFHazdpRjlkQU9KSmw0aU5sWnkxUVp3dVZYR2U3T0JubHBOem8yUi1FdTBCMUxHdnVhb1lVR3dBck83?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "ダナン市：屋上太陽光発電の開発支援に2400億ベトナムドンが割り当てられました。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-10T19:46+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "海外"
   },
   {
    "id": "c6675afe6c173d55",
@@ -42968,106 +43066,6 @@
    "via": "PR TIMES（蓄電池）",
    "company": "スマートソーラー株式会社",
    "topic": "住宅・自家消費"
-  },
-  {
-   "id": "dd9dbaefbbaf2a20",
-   "title": "営農型太陽光の制度見直し 農水省が市町村向け説明会を29日から開催",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Md3pQNkRrdV9naUdnTWNsZ0Q2Vy1YcUE2d1VUbWx0QUxzV2poRVE4QnoxSTRTTkxTZVBfY0RubEY2MWxEdnpjM2pRb0RwWDdN?oc=5",
-   "source": "アグリジャーナル",
-   "summary": "営農型太陽光の制度見直し 農水省が市町村向け説明会を29日から開催 アグリジャーナル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T08:25+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "営農型"
-  },
-  {
-   "id": "826f73ba24a57b54",
-   "title": "営農型太陽光の制度見直し 農水省が市町村向け説明会を28日から開催",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Md3pQNkRrdV9naUdnTWNsZ0Q2Vy1YcUE2d1VUbWx0QUxzV2poRVE4QnoxSTRTTkxTZVBfY0RubEY2MWxEdnpjM2pRb0RwWDdN?oc=5",
-   "source": "アグリジャーナル",
-   "summary": "営農型太陽光の制度見直し 農水省が市町村向け説明会を28日から開催 アグリジャーナル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T08:03+09:00",
-   "via": "Googleニュース「営農型太陽光」",
-   "topic": "営農型"
-  },
-  {
-   "id": "cd7979455d551df0",
-   "title": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL92号千葉長柄系統連系蓄電池プロジェクト 75号ReFund 完売』",
-   "link": "https://prtimes.jp/main/html/rd/p/000000167.000136212.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社グローバルクラウドエステート] [画像1: https://prcdn.freetls.fastly.net/release_image/136212/167/136212-167-d9e2ea184540748d46d8f32c99a0fbeb-800x570.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-23T08:00+09:00",
-   "company": "株式会社グローバルクラウドエステート",
-   "via": "PR TIMES 新着（直接）",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "8296aff98f7f9146",
-   "title": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL92号千葉⻑柄系統連系蓄電池プロジェクト 75号ReFund 完売』",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NTVBidUlNakk2alpGVjdOUGFqVG9xOUlaX0ZNbUthaVBYN18wS0tBemVjRk10bkh2ZVBMLU9ycTBRZ2dReHpaenpsU3NBRkVpYjlmWUJQY0ZGN1dERjd4U0ZKWGtoZUdVblE?oc=5",
-   "source": "PR TIMES",
-   "summary": "【完売御礼】人々の未来の利益と今の生活を豊かにするCAMEL『CAMEL92号千葉⻑柄系統連系蓄電池プロジェクト 75号ReFund 完売』 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-23T08:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "storage_topic": "その他",
-   "company": "株式会社グローバルクラウドエステート"
-  },
-  {
-   "id": "4789a0a7a5dec95d",
-   "title": "CAMELが系統用蓄電池ファンド92号の再募集を開始 一次調整力市場を主軸に",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE10WnBid3o5MWlJekU3ekpnUjU4bVdrUUR4QmNGbG9DYnNwUnpjMmlsdWc4eVdXbUYySkc5ZGhHdTJ5QVM5b0E?oc=5",
-   "source": "Dellows News",
-   "summary": "CAMELが系統用蓄電池ファンド92号の再募集を開始 一次調整力市場を主軸に Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-23T08:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "177104623c45a444",
-   "title": "窓が発電の場に、パナソニックHDがガラス型ペロブスカイト太陽電池を本格量産（MONOist）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHVtQmxvRUxabEFYemwzeHRacWZNUTMtTGZ4ZU9NeU1PTnFIVFFwOG1oOWVMUUtHaGRsMW9NMVFNdVo5OUViVHJnQmdQZldRc1kxYi1ZTExtYXpJRGw4VzlzNmN4NUIwY3N2Q2lMZmhwU1FGTEVzSDFFbDNqVzltN0dCd0s3N1ZY?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "窓が発電の場に、パナソニックHDがガラス型ペロブスカイト太陽電池を本格量産（MONOist） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T07:37+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "2d54da9d35a817e7",
-   "title": "水上太陽光発電所を開発へ 津市の農業用ため池で 中部電力",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ja2lkWlkxd1hfYkYyblFqaXpJakc2bWsyRU5SSHNNbnJYdjJ5Q3JrRmpQWHFtUlFqRjRnUjNqTjlmVkhDNGlFM21Ja1k5QTJ1MVRDTmR1S1RLRkZkMzFMa1pwc0pWTjhOWEhtSHhVdzlHWjNHMGVfZmFQYw?oc=5",
-   "source": "環境新聞オンライン",
-   "summary": "水上太陽光発電所を開発へ 津市の農業用ため池で 中部電力 環境新聞オンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T07:21+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
   }
  ]
 }
