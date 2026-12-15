@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:41+09:00",
+ "updated_at": "2026-12-16T05:52+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,34 @@
  ],
  "items": [
   {
+   "id": "36e25208fe0a8f37",
+   "title": "GSアライアンスがジャングルジム型3次元太陽光発電の実証実験を開始",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04ZjdqdWVRcGZXM1FVQ0VZVURQbGZWV3Q4RHQwcUtRSUJNTXJUNGxBOU1iRzBfRWdmaEVIbFpvaXFxWXU0Ni13UU9kM2oxejI5R2RlVUJUR0JaaW5JLVhDNkJVUUNHRHp6RldRREFn?oc=5",
+   "source": "au Webポータル",
+   "summary": "GSアライアンスがジャングルジム型3次元太陽光発電の実証実験を開始 au Webポータル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T02:51+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "5aaff57698c66f8b",
+   "title": "蓄電所（系統用蓄電池）や発電所の「待機」を送配電会社が買った費用は、2026年4～8月に約914億円で、前の年の同じ時",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05b2lFYnVyLS1rekFLN3R1WUowaXZhQjgzU0JITkJRaDl6T1ROUExidVhwbllXMEZJVTlFbW5pTUwwWDVPSGxWY0RmU0hqZ0JnNkRyWlJVWWdpS1dPakFvdWEzNGcxdFdTY0RxX1FjdDdEVkRyeEt5SQ?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "蓄電所（系統用蓄電池）や発電所の「待機」を送配電会社が買った費用は、2026年4～8月に約914億円で、前の年の同じ時 ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-16T00:45+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "50678367d66fb0c2",
    "title": "ひかり味噌、飯島グリーン工場に太陽光発電導入へ CO2排出量削減を推進",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwT1o2SkRhWTU2eGN4UDZPVEhBa0RIR3BSS2tYaW9PTGVyc1p4S3lJbjYzaFJGV01qYnUwRG5GUHFPWUNNMjhBNThLb2htckE2Y1JfUVVTR2tYVlVHSVJ5UWhjSzJKNU0?oc=5",
@@ -32,6 +60,22 @@
    "published": "2026-12-16T00:05+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費"
+  },
+  {
+   "id": "a5af3f8af8045654",
+   "title": "安芸高田市に地域共生型の太陽光と蓄電所、ウエストが稼働",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGhQN01ibnVZYVhVREc4SmhUbUFrSHlMSUFKMGRlaVVJdjFodkh5SC00OWlFd1doZUsxYjZjcV9weWQ5QmNqcVVKb1lMRTI1Wm9tUjFWR0RNUmdON2J5YXFqbzY3T3JzN1NDOXdsNElQa2VOM3h2TERLYjFOdVRuRmRmVEM3aUpPLTc5bDhzVDRMYnM?oc=5",
+   "source": "日経BP",
+   "summary": "安芸高田市に地域共生型の太陽光と蓄電所、ウエストが稼働 日経BP",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-15T23:00+09:00",
+   "via": "メガソーラービジネス（日経BP）",
+   "topic": "発電所・開発",
+   "storage_topic": "その他"
   },
   {
    "id": "aff18726f30db1e0",
@@ -62,6 +106,20 @@
    "topic": "その他"
   },
   {
+   "id": "1ed2dbfd799fbdbc",
+   "title": "太陽光発電遠隔監視サービス「エコめがね」に不正アクセス、調査過程でデジタルギフトコードの大量交換も判明 3枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42VTJJOGI5MXVMbXdMcmNDRXotaFdWc3VsZTdzY01WTFJfVGVMOGxVbDJyOW1tYklyTWdLQVVBeEViUmI5MEJrbHJ1RzhKWUxYcXZCZHhld1lVTFJiTkgtOTBmdXNZZVpteF9sYmgyUDlxRm9qSlE?oc=5",
+   "source": "ScanNetSecurity",
+   "summary": "太陽光発電遠隔監視サービス「エコめがね」に不正アクセス、調査過程でデジタルギフトコードの大量交換も判明 3枚目の写真・画像 ScanNetSecurity",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T22:44+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "O&M・保守"
+  },
+  {
    "id": "363d85f0ee0ec59c",
    "title": "【フィルム型ペロブスカイト太陽電池】東京電力ホールディングス・テプコカスタマーサービス・センコーグループホールディングス、センコーグループの大阪SIFビルに積水ソーラーフィルム社製PSC導入。都市部のビル外壁に内蔵した世界初の事例",
    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPaG9HM3M4WjBxLVpqUGx3WVlQN3BCLWoxclVRcGgyYWJLSnBmRUw5NWpFOWs4Z2FBZUhTcm5nRDNWZmZNVWJxY2pEcEl0b25ocXpYNTdjeExsa0JoUFJrZVF6UG5IZFdZWENwc3ZGYm9aVFR0bjY4YTRZUkRaODNpWWdxSzRoYkI2RW9DcWxaM0NFdVB6WGhZUFd4MUV1LTBMOFA5eGpBNkJLX2h1UTZzLS1mQ1dxdW9PQ0R2bGNocU1YbGZUS2tVTGd2NXRoeVdfck9NRnBrc3llLVRYOWcwMGlldUlybVdvSlpPN3V2d2tKNl9pVXlBcl9PWU52V21UNF9tWHV0cVkxbFBDYUZfeHRqX1hKUW5pLTB3WEd1VzQzamYxZm1qcTlzZ1FkQ19LTmJ0V3N5UEVIVmoxZjFLR0VpUVNxV1BKLVlEdEFlM1loNG4wSGc?oc=5",
@@ -74,6 +132,34 @@
    "published": "2026-12-15T20:27+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "026970b361b34da3",
+   "title": "タイ内閣、家庭用太陽光補助金を増額 1世帯当たり上限を7.5万バーツに引き上げ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Pd2NwaVJZQlhoMlhsZVVXLTh4Z1NIUXptV0JNWi13aTVOM0dYSHdJUi1JV2gtcDBGeU1LMWluQ1RDUUx1Qnd5YnVzdlduMGcxQWZIbUNPUEx1MkVjUi1wWXNvYVl4am5rbXdJUzlXbjd3cjZI?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "タイ内閣、家庭用太陽光補助金を増額 1世帯当たり上限を7.5万バーツに引き上げ BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T19:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "41929deeaa179f6d",
+   "title": "メガソーラー建設計画に断固反対…市民グループ発足 山形・新庄市（さくらんぼテレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55UVFPSU9UV3dHVzdMTVRkSlRjaXMwVUdwVWpJUzZKWU5TdHlCU1N4ZFBENUhYbFdkN2J4Ykl2b3U5UWFiMk84b2RGbHFVWUd5TlNhRm9obG1yd3VtMExoRUFJYkZkdHBwNnFYMzhiSmRCSW9HX2s2d1p2UWsybEU?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "メガソーラー建設計画に断固反対…市民グループ発足 山形・新庄市（さくらんぼテレビ） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-15T19:02+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "トラブル・地域"
   },
   {
    "id": "12ba986ee9c8830b",
@@ -115,7 +201,8 @@
    "type": "release",
    "published": "2026-12-15T18:30+09:00",
    "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
+   "topic": "発電所・開発",
+   "company": "株式会社マーケットリサーチセンター"
   },
   {
    "id": "096a26927e9731b9",
@@ -158,7 +245,8 @@
    "type": "release",
    "published": "2026-12-15T15:30+09:00",
    "via": "@Press（太陽光・蓄電池）",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "株式会社マーケットリサーチセンター"
   },
   {
    "id": "370098da46ad6300",
@@ -246,7 +334,8 @@
    "type": "release",
    "published": "2026-12-15T13:30+09:00",
    "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
+   "topic": "市場・企業",
+   "company": "LP Information"
   },
   {
    "id": "8528987a8a5f0e7b",
@@ -4454,6 +4543,20 @@
    "published": "2026-12-09T16:08+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "3ab0f37382e72bda",
+   "title": "Ｓクリプトエ(5721) ＜経過開示＞系統用蓄電所（SCE長州周南蓄電所）の完工及び運用開始に関するお知らせ",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5XSVhYRTZkVVVtLXI2R1QtZ1hEcHFyaFdCdnY5aFRjb2RWOE5GanRGZWRuSFkwRDdjR3pqMEdUeHhmNWdyc1E?oc=5",
+   "source": "みんかぶ",
+   "summary": "Ｓクリプトエ(5721) ＜経過開示＞系統用蓄電所（SCE長州周南蓄電所）の完工及び運用開始に関するお知らせ みんかぶ",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-09T16:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "1c9caf33f63a1752",
@@ -42969,104 +43072,6 @@
    "published": "2026-10-23T20:35+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "発電所・開発"
-  },
-  {
-   "id": "86a25fc80a6e95b1",
-   "title": "Green Batteryが関西のPV EXPOに出展へ 系統用蓄電池事業を紹介",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5uSXFkQVo1eEJWRTB1bFRFejM5LWhXQS1heUMzcGl3eHQwSHNIN3lMTXlEZkdYYklucDZLVXRMX29sZml4eVE?oc=5",
-   "source": "Dellows News",
-   "summary": "Green Batteryが関西のPV EXPOに出展へ 系統用蓄電池事業を紹介 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-23T20:20+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "9217c22f3921a93b",
-   "title": "メガソーラー開発を規制 環境省、北海道の釧路湿原国立公園の区域を拡張へ",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HQVB1aExnSnRCVGNKSmRYR0FtZTFHOHBuLXExekFpVWoyTEVxRERjb2lkajBmeWs0b0hDSGNXTUNPbnlGSUZYTVVrbTQ5ZGwzSEJaZTB3djVyRnhaTmVtRVoxV3ZUT1ZUeWYwLURnanpyWHhxRkE?oc=5",
-   "source": "産経ニュース",
-   "summary": "メガソーラー開発を規制 環境省、北海道の釧路湿原国立公園の区域を拡張へ 産経ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T19:45+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "992522040d3532c4",
-   "title": "伊那市 前原の太陽光発電施設稼働に関する合意へ｜ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80YW1RWk1qS1JmVy1Ha3A4ZG1HM1AtbllUbTcxbXF3bzJvczhBaTlXLVZ5N2VqMzluUGVSSS1QblZCUkQxVFM2R3JTZUZHTDJhUzdsWVNuVQ?oc=5",
-   "source": "伊那谷ねっと",
-   "summary": "伊那市 前原の太陽光発電施設稼働に関する合意へ｜ニュース 伊那谷ねっと",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:56+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "91cb417b45c83a34",
-   "title": "ソーラーパネルの下でブドウを栽培 農業と発電を両立する取り組み 福島（2026年10月23日掲載）",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXZIZDBPRTA5ZWlfNHN6akYzT3JXWHhDb2trRktLU21lTGRubFNQMjU2ZUcxNlVNWmktZVhFYlo3ZnhyQ2hYc3ZRVG11NHJ1S29WQ0dhVUJjd2VBNXBtX09XQXZreFBqbVVsLUVXSkFNcTZtZy1IbFdaeEZHVEI5OFZnc0xic28?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "ソーラーパネルの下でブドウを栽培 農業と発電を両立する取り組み 福島（2026年10月23日掲載） 日テレNEWS NNN",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:45+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "879eeaa5e7d44a0a",
-   "title": "ソーラーパネルの下でブドウを栽培 農業と発電を両立する取り組み 福島（2026年10月23日掲載）｜中テレNEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXZIZDBPRTA5ZWlfNHN6akYzT3JXWHhDb2trRktLU21lTGRubFNQMjU2ZUcxNlVNWmktZVhFYlo3ZnhyQ2hYc3ZRVG11NHJ1S29WQ0dhVUJjd2VBNXBtX09XQXZreFBqbVVsLUVXSkFNcTZtZy1IbFdaeEZHVEI5OFZnc0xic28?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "ソーラーパネルの下でブドウを栽培 農業と発電を両立する取り組み 福島（2026年10月23日掲載）｜中テレNEWS NNN 日テレNEWS NNN",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:45+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "ac76aa0901007d10",
-   "title": "日本蓄電池とSBIスマートエナジー、系統用蓄電池事業ファンドを組成し運営開始",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZWlg1TGlfQm9zNTdKTkVDN2RfZ2RsUXZFenNmR1B2WXRHX2Zpakc0V2FNUTVqRFd3VlJnbFhIWFpyTnA1ZmhOVFNwdFdPajVHeW9sa3B6WUdEb2VMZ3RHeXA4UWZZMWE0?oc=5",
-   "source": "Dellows News",
-   "summary": "日本蓄電池とSBIスマートエナジー、系統用蓄電池事業ファンドを組成し運営開始 Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:39+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "b24005e492724d37",
-   "title": "【10/26 〆説明会開催】農林水産省が営農型太陽光の市町村向け制度説明会を全国5ブロックで開催",
-   "link": "https://solarjournal.jp/policy/68166/",
-   "source": "SOLAR JOURNAL",
-   "summary": "農林水産省は、2027年4月に施行される営農型太陽光発電の新制度に向けて、市町村担当者向けの説明会を全国5つのブロックで開催する。今回の制度見直しでは市町村の役割が大幅に強化され、農業の担い手による持続的な営農の視点も重要になる。 The post 【10/26 〆説明会開催】農林水産省が営農型太陽光の市町村向け制度説明会を全国5ブロックで開催 first appeared on SOLAR JO",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:22+09:00",
-   "via": "SOLAR JOURNAL",
-   "topic": "営農型"
   }
  ]
 }
