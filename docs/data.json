@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:37+09:00",
+ "updated_at": "2026-12-16T21:52+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,63 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "dff08906978889a6",
+   "title": "メガソーラーに独自課税、根室市議会に条例案提出 全国でも珍しく",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZGhVOGYzb0NKdGVzQS1HZFhDNThvYnl1cGM3dG1JRGRsVzdXS2pSdmNQakJTQnZzbjl0RTItMFZKUUlnU2xkeHROb2NmakZocldyZ3AzTFU2UQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "メガソーラーに独自課税、根室市議会に条例案提出 全国でも珍しく 北海道新聞デジタル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T20:23+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "47461c1be21fcae0",
+   "title": "メガソーラーに独自課税、根室市議会に条例案提出 議員提案、継続審議の見通し",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rTUpzY0hsZi1XSTVDRklZckRvVHZiU3JzWXJaVS1kSkRMUFpYbVlXRlBUa2taLWt6ZGN2enU2eGJ3NDQ4RWVteHJubw?oc=5",
+   "source": "47NEWS",
+   "summary": "メガソーラーに独自課税、根室市議会に条例案提出 議員提案、継続審議の見通し 47NEWS",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T20:23+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "de2cbf5bd54d8075",
+   "title": "利回り根拠開示で売買の不透明さを解消へ 蓄電池売買サイトで低圧案件も掲載",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJRjVjQ1ZUak1mak5reEFndkVNS1JVdjlIdmMta1dxNEZLRVVvbC1KeWZPOVJNLWRJbGMyWmF1R1BxWVg2d3VDTkRDTUxuaDhFUkp4SkpCVlJUS25qLXF3V0VKNUI2TFgtSU9VSkdONkpmakRiNHVzcDYyek0?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "利回り根拠開示で売買の不透明さを解消へ 蓄電池売買サイトで低圧案件も掲載 環境ビジネスオンライン",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-16T20:09+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "低圧"
+  },
+  {
+   "id": "7d5935eec8b02f8e",
+   "title": "【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町 系統用蓄電所開発ファンド』12/16(水)募集開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRjB0cW1zLXMzUzZsZnhUcUpHY1BQN2FyUXEzd2t5X1ZMMC0tVDRIc19oaHh5Rk11ckxuVHdrazdNbWZhN3JXcUdhUlZHdk5wTng2d1Q4aF95czY0R0p0SHF2dWVrOFJSMXc?oc=5",
+   "source": "PR TIMES",
+   "summary": "【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町 系統用蓄電所開発ファンド』12/16(水)募集開始 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-16T19:38+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ミラリタ株式会社"
+  },
   {
    "id": "7ec5c4395b765d72",
    "title": "ペロブスカイト普及や需要創出に295億円 環境省、27年度予算案",
@@ -107,6 +164,20 @@
    "company": "ＭＷＣＣ株式会社"
   },
   {
+   "id": "5b40d8fdc7c43187",
+   "title": "太陽光発電の価値を変える次世代パワーコンディショナ、世界PVインバータ市場は2033年に744.2億米ドルへ拡大",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IY2JYNlljNGJ6VXRqTnFrcHJENjdxRWtoa214REdiSThHUHdRQS1jeG80R285TGlmMlJjbldpanV5VFJvLTBWQ0tqaWtiUE0yZkprMk4zWkxrSDF3MDYwaHBoV1BHQVNxQ2c?oc=5",
+   "source": "Excite エキサイト",
+   "summary": "太陽光発電の価値を変える次世代パワーコンディショナ、世界PVインバータ市場は2033年に744.2億米ドルへ拡大 Excite エキサイト",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T15:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "4497d26de2e71980",
    "title": "白老で19日、メガソーラー説明会 町から自粛要請受けた事業者 周辺住民対象に",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ObnpnaWFNU283VnQxNTVCamdwd2w2WW1fMm94NWRsRkJhYXR1b2Q1cHFzSjU3RG41SXNEYUUzTmpLOW5KajFYVTJSU0V1NnB0dy1YOXpkODlLZw?oc=5",
@@ -177,6 +248,22 @@
    "published": "2026-12-16T13:55+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "O&M・保守"
+  },
+  {
+   "id": "d4881f393d48b96e",
+   "title": "3D都市データでビルの影も計算する太陽光発電量予測ソフト 蓄電連携もOK",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42VWdtUXhyLUhmTEpOUHQ4YnFtOFByQThPdXhsTzJyQm1XUFZhRUZtb2RfRl9ZNnIwSmFNR2dZZ0FPSV9zSnNGaHlqaTlDUXhmR2Nfem5ka3RDdXBMdGxnMVZUQnkzNFdIZkIza0tfQ0ZLeFE1TVdpbGo4Wlo?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "3D都市データでビルの影も計算する太陽光発電量予測ソフト 蓄電連携もOK 環境ビジネスオンライン",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-16T13:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "O&M・保守",
+   "storage_topic": "その他"
   },
   {
    "id": "ff926f25e89bfb02",
@@ -385,6 +472,20 @@
    "company": "株式会社E3Mobility"
   },
   {
+   "id": "7d2606569abb181f",
+   "title": "エネテク、三重県の太陽光保守点検研修で運用10年超設備の不具合を解説",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FUFlfR1pNNFZTWmdnQV9ySDNSYzlaSG5VUmItNURON1I4YzBOZExKUjdMbWM3cW00U0xaTXIwWEtURzBSR0RzRXFvSHpYMWliNExURTZCUXd1MU1SNUYybHphMDhxUQ?oc=5",
+   "source": "とれまがニュース",
+   "summary": "エネテク、三重県の太陽光保守点検研修で運用10年超設備の不具合を解説 とれまがニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T10:26+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "O&M・保守"
+  },
+  {
    "id": "5b3b40dfb462d953",
    "title": "『低圧系統用蓄電池』ビジネスの最前線 〜最新トレンドと収益モデルの全貌を掴む〜【DMM.com主催セミナー開催レポート（東京）】",
    "link": "https://solarjournal.jp/information/68957/",
@@ -485,6 +586,20 @@
    "via": "PR TIMES（蓄電池）",
    "topic": "O&M・保守",
    "company": "株式会社エネテク"
+  },
+  {
+   "id": "b196213634ff028d",
+   "title": "エネテク松尾氏、三重県主催の太陽光発電保守点検研修で講師",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ldEY3UW8wcHFNTDNtZm9IcWk3dXlTSjlvMUZweXVfOW1GSC10cmtOT1VlMG5wLURTcVl2REJSZk5fRmZ5Wk1R?oc=5",
+   "source": "Dellows News",
+   "summary": "エネテク松尾氏、三重県主催の太陽光発電保守点検研修で講師 Dellows News",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T09:00+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "O&M・保守"
   },
   {
    "id": "6e3eab13602f4602",
@@ -1640,6 +1755,20 @@
    "published": "2026-12-14T17:21+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "98a07ae347d95aac",
+   "title": "太陽光パネルリサイクル新法、下位法令の取りまとめ案 リユース指針も改訂へ",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZN3p2NndPbUwyVlZnVktIcHJwZnZZNGxsbTFLM1RMM1RKdzYtWWR5d1lQUU1haUZmYTd3Zjd1QU1abWJpOHFuajF2cEJVTDhsTG1zaFJ3T2k5NVY3NDJNN09CekxEQ1UtV25rdUs2VFl0YWJnZmdJNEVPX24?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "太陽光パネルリサイクル新法、下位法令の取りまとめ案 リユース指針も改訂へ 環境ビジネスオンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-14T17:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
   },
   {
    "id": "c3a662f0c58319ec",
@@ -42947,132 +43076,6 @@
    "published": "2026-10-26T13:01+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "09c97d5703c5f1d4",
-   "title": "Tensor Energy、日本ベネックスとアグリゲーションサービス契約を締結 九州の低圧太陽光発電所8区画でFIP運用を開始 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KV0dxOW84bWJOYloySlhEazFISGlhRElwUzVMWVY4NklwdWpncHBxdHlVLU9YZTZ6TW5CUFYza2xnRUtON3FhcUxxYTJpajlGNy1UMTZKUQ?oc=5",
-   "source": "西日本新聞me",
-   "summary": "Tensor Energy、日本ベネックスとアグリゲーションサービス契約を締結 九州の低圧太陽光発電所8区画でFIP運用を開始 - 写真・画像(1/1) 西日本新聞me",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:33+09:00",
-   "via": "Googleニュース「FIT・FIP 太陽光」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "fef8525fecac54f1",
-   "title": "大鵬薬品、つくば研究所に350kW太陽光パネル設置 年500MWh発電",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LZVQyVlFVRF9TMS1HLVdVZkV0Q3dNQUNfa0dCYTM5Q0lEZ1dsaXVONmRHcnBNbGVOMUlROEVzNHhVd2NOWmRiMlNLUUk1N0J0SDBOQ1poTGpuWW9naFdWdUo4LWtkaW9RekpwMHpNN21BbDAwUkV4d3ppWEg?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "大鵬薬品、つくば研究所に350kW太陽光パネル設置 年500MWh発電 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:19+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "3ce549ea50b6e8f5",
-   "title": "新潟日報社、本社・印刷工場にオフサイトPPA CO2排出年450t削減へ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrZThMT2N0bW5IQVF6TDM4TDh0QzlCNHM3ZG1JTW1DMThDWDVUVUttSjlxWTBkdWtiNXQ3enlLVWpZS3YtN0ZCSy1ZNmVaRXZ6Q2FwYWlKbmE3NjFGbUxQYTVjcktyaEFxNjNBdmE3OG5WQ3lVU2pFcUdCd3g?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "新潟日報社、本社・印刷工場にオフサイトPPA CO2排出年450t削減へ 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:19+09:00",
-   "via": "環境ビジネス",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "9085f8b531d6d1f5",
-   "title": "大鵬薬品、研究所に太陽光パネル 年500MWh・CO2排出年185t削減",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LZVQyVlFVRF9TMS1HLVdVZkV0Q3dNQUNfa0dCYTM5Q0lEZ1dsaXVONmRHcnBNbGVOMUlROEVzNHhVd2NOWmRiMlNLUUk1N0J0SDBOQ1poTGpuWW9naFdWdUo4LWtkaW9RekpwMHpNN21BbDAwUkV4d3ppWEg?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "大鵬薬品、研究所に太陽光パネル 年500MWh・CO2排出年185t削減 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:19+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "3cf4934bf91e9b83",
-   "title": "新潟の地方紙、本社・印刷工場にオフサイトPPA CO2排出年450t削減",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrZThMT2N0bW5IQVF6TDM4TDh0QzlCNHM3ZG1JTW1DMThDWDVUVUttSjlxWTBkdWtiNXQ3enlLVWpZS3YtN0ZCSy1ZNmVaRXZ6Q2FwYWlKbmE3NjFGbUxQYTVjcktyaEFxNjNBdmE3OG5WQ3lVU2pFcUdCd3g?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "新潟の地方紙、本社・印刷工場にオフサイトPPA CO2排出年450t削減 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:19+09:00",
-   "via": "環境ビジネス",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "664f49d8c9f007cf",
-   "title": "韓国のS-Energy、太陽光EPC受注が300億ウォン突破…日本向け系統型ESSで収益拡大へ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jUGFObTd4c2p0ZkxjM2wyMkFyVzE3Z2JKOE1ERW1UVDBzTDZZcGtmb1ZXT1h1YUZqcmZ0T2hpVDlLdmdoZzMwWTdILXlXYWwtNUxwVjhsR3JodUc1WWo0bzNrQVpsT0JYSW9mQTc0cERrenh6?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "韓国のS-Energy、太陽光EPC受注が300億ウォン突破…日本向け系統型ESSで収益拡大へ BigGo ファイナンス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:05+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "b4f4c0816b5a7c44",
-   "title": "太陽光発電の普及で電気代が高くなる？ 再エネ普及が生む新たな格差（AMP［アンプ］）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81LVpaOXRxZU9VRHBsdzVfX0p0bDRiS3FBbEcwcnI4ZGJQNWdZaUxiZ1J4el82djExNnlTdmlQSE1rVzJSTDRtaTAwZU9UOVduRlNjX2RRakR5VFFpTmg0T01EVHUteWtwNnFmVXFtV0lnZmYwTVNkMk9kcDlfLXM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "太陽光発電の普及で電気代が高くなる？ 再エネ普及が生む新たな格差（AMP［アンプ］） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:03+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "30ee1e228a251fb6",
-   "title": "太陽光発電の普及で電気代が高くなる？ 再エネ普及が生む新たな格差",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SbExmQWJ6eWdsS1NhVFVCLUJ2Q3dacWVlV0hGZFBXOWlJNmtCbWxhTzZIWmdfdWtSbmM0QkRnSFdkTkFHUE1xNGoyUjZFZ2VWY3ZsakxlVW9seTNz?oc=5",
-   "source": "AMP[アンプ]",
-   "summary": "太陽光発電の普及で電気代が高くなる？ 再エネ普及が生む新たな格差 AMP[アンプ]",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:02+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "5737b10efb7f8ee1",
-   "title": "シンガポールの太陽光発電量は、煙害の影響で減少した。",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnZpd3phNGlVYVc4dVg2ZElvdkJjZXJwelQxc0VBOGJwWFdCbG1SQUs3amtHcEQ1WXJydGUxRHNub1dfYU1wbmppbDF6RUQ0cWkwS0hyS21lakpzNXRHbUJZTklLaHYxal9QOVJvNkMwVEQ2MGhNcUs4SE9rSVZlcFNWQW1HUQ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "シンガポールの太陽光発電量は、煙害の影響で減少した。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T11:03+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "O&M・保守"
   }
  ]
 }
