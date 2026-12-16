@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T00:35+09:00",
+ "updated_at": "2026-12-17T03:17+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,21 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "a67d22b9efd61118",
+   "title": "太陽近傍で生まれ、太陽系の果てへと飛翔する宇宙塵― 超小型衛星ASTERISCが「βメテオロイド」の起源に迫る ―",
+   "link": "https://prtimes.jp/main/html/rd/p/000000126.000042635.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[千葉工業大学] ■ 宇宙塵探査実証衛星ASTERISCは、独自開発の膜型ダストセンサーを用いて、太陽光の圧力によって太陽系の外側へと飛翔する宇宙塵「βメテオロイド」と考えられる固体微粒子の観測に成功しました。 ■ 観測された...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-17T02:10+09:00",
+   "company": "千葉工業大学",
+   "via": "PR TIMES 新着（直接）",
+   "topic": "その他"
+  },
   {
    "id": "579a9201999c00d7",
    "title": "ＡＣＥＮ、印太陽光発電で邦銀２行と融資契約",
@@ -2106,6 +2121,20 @@
    "company": "リーガルテック株式会社"
   },
   {
+   "id": "0a1e060f6980441f",
+   "title": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ESGFKZzVSZDhDempBN0hqRDcxZnphTl9HSXpxcGpYd1hTd0N0YmhuSFRjelU0NXZJX0VRWVplbXByeWxDYTFJ?oc=5",
+   "source": "Dellows News",
+   "summary": "蓄電池向けの枠、2026年11月は東京81%、中部96%の時間で満杯 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-14T14:00+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "21e70e90945d0681",
    "title": "27年度接続用件のJC-STAR★1対応、ソーラーエッジの太陽光用PCS",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fSUJCYWNvY3ZuZUZkUGJSS3RHcEZWS3BERFpWUkxMN25ONlhBYXNKbGNVcVFMY09BYUducERoMU0zMkdyQkltWFhvMTFiM0VBbzJtalJJS3JEZmFCZTFsUFplR1MwSDVaWFJxbnczc2V3S3c3QlpMQ01JcTY?oc=5",
@@ -2262,6 +2291,20 @@
    "published": "2026-12-14T11:07+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費"
+  },
+  {
+   "id": "125d9a800ebd3f57",
+   "title": "蓄電所（系統用蓄電池）が待機を売る市場を、国はどう見張るか 待機を買う費用は2026年4〜8月に約914億円、2027年度は全ての事業者を後から監視する案",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoRGpHaUtZYnBiSEtTY25IQXBTSFZZTDAxZzd6UW4yZVh0QV9FbVdmaG12LUxGc2xnSlVqRmN0UThqdWJtRkNka0tEaDV4SFo2WkpYVXBEb3pNbnM?oc=5",
+   "source": "valuepress",
+   "summary": "蓄電所（系統用蓄電池）が待機を売る市場を、国はどう見張るか 待機を買う費用は2026年4〜8月に約914億円、2027年度は全ての事業者を後から監視する案 valuepress",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-14T11:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "ba5f9b2c41a9fcf5",
@@ -2500,6 +2543,20 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rVGc5WHZhN1FmeElwMHJmM2VIRGFDLW13amNtaXJTNFB2cFF1RWFJMTlQeHhOT2NPTEQ4MTVjekdrOE1lcjJscFRVQ1JvejFTcjlIX0Z3VFlnSlR4cFd0T1NXMlptY2NOc201cmFmdmU4NnBnaVVJ?oc=5",
    "source": "ITmedia",
    "summary": "JPEA「2026年度ソーラーウィーク大賞」 共生と地域循環で進化する太陽光13件を表彰（2/3 ページ） - スマートジャパン ITmedia",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:00+09:00",
+   "via": "Googleニュース「営農型太陽光」",
+   "topic": "その他"
+  },
+  {
+   "id": "de1b6c8188b87f27",
+   "title": "JPEA「2026年度ソーラーウィーク大賞」 共生と地域循環で進化する太陽光13件を表彰（1/3 ページ） - スマートジャパン",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6U0YxZ01sY3dTM3hOT19KSDR6Z1I4TUxHNkcwX1FTZERWZS01ZThOT1FKanNVUVBEbWx3bVh4ajNJdjVzT3I2bGNvZjVpSkdfVlJ3aWxFUDlUa3JuTkN6dDNJRENtUzd1RWNwZ1YtSGl5eUJE?oc=5",
+   "source": "ITmedia",
+   "summary": "JPEA「2026年度ソーラーウィーク大賞」 共生と地域循環で進化する太陽光13件を表彰（1/3 ページ） - スマートジャパン ITmedia",
    "categories": [
     "solar"
    ],
@@ -43016,67 +43073,6 @@
    "published": "2026-10-26T14:01+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "51e8938722c787ce",
-   "title": "工場を太陽光と蓄電池だけで稼働 年間3百万円の電気代削減、エジソンパワー",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hemtlWkt5X1FhdkNYUGZjOXp0TGJ5NTF6dDhUeVdZSVBkbERKNHVmWnhZcU4zSzN6Z2luZUpwMm9WamdCaVBVM0N0RWZXVlQycFg0aFh3WDI1TDMxUmVGR2tpVHd1bHlDQTl1a21fTDlJYnVodENEX0QwYzQ?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "工場を太陽光と蓄電池だけで稼働 年間3百万円の電気代削減、エジソンパワー 環境ビジネスオンライン",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-26T14:01+09:00",
-   "via": "環境ビジネス",
-   "topic": "住宅・自家消費",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "b5c49ea0600441a4",
-   "title": "太陽光や蓄電施設の乱立抑止へ 長野県が事前届出の対象拡大：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WQ1FFRlAzVFRSY2NaV3huNHg4WDZfOW4xNHg4eWtJTFlpMnVQM2ZGRjZLdFBkLXd6LURnNGhlZjU3UkllX3l6X0hMUTNoV2RHQlRMX29PSThuMG9Kc1hZ?oc=5",
-   "source": "中日BIZナビ",
-   "summary": "太陽光や蓄電施設の乱立抑止へ 長野県が事前届出の対象拡大：ニュース 中日BIZナビ",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:43+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "1f4064befce3b74a",
-   "title": "東京センチュリーが小売電気事業者に登録、蓄電池の自社運用を開始",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WTHVSLUloMkRYMWhJa0w5T3N6dXZ0bTRhM2RfU2J2TjJTM0xEVWh4blRvSHd5WVBldVE3NUFQMWFaVm9UWHpWSWxNTTEwQks3d2FN?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "東京センチュリーが小売電気事業者に登録、蓄電池の自社運用を開始 ニュースメディアVOIX",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:31+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "a40742a84922488b",
-   "title": "世界の系統用蓄電池統合市場、2035年に552億2,000万米ドルへ拡大予測｜再生可能エネルギーの普及とAI電力制御が年平均16.5％の成長を牽引 (2026年10月26日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzSm1ReHM5OEUweDVDdFNHRlAzMXlQM2s5amV3QlpoWTBkZ2lDZDR5b1hDMlhvUl9NQzhJem9XQXNNZDFMc01SZWJ6azF0a2FJV0F0cklGQkpHeUpMQ2tSSzFn?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "世界の系統用蓄電池統合市場、2035年に552億2,000万米ドルへ拡大予測｜再生可能エネルギーの普及とAI電力制御が年平均16.5％の成長を牽引 (2026年10月26日掲載) ライブドアニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-26T13:30+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "\\u30c9\\u30ea\\u30fc\\u30e0\\u30cb\\u30e5\\u30fc\\u30b9"
   }
  ]
 }
