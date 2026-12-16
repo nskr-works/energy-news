@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T21:52+09:00",
+ "updated_at": "2026-12-17T00:35+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,48 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "579a9201999c00d7",
+   "title": "ＡＣＥＮ、印太陽光発電で邦銀２行と融資契約",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4RjJGVElJMTJTb3g0MGtubnFpTHp6cW94NTN4a2xkYkVMcDd5M0FPLS0tSE5CUW55NlB6Z0s4VHVnTUN5anc?oc=5",
+   "source": "NNAアジア",
+   "summary": "ＡＣＥＮ、印太陽光発電で邦銀２行と融資契約 NNAアジア",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-17T00:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "50c373c32d9b14a4",
+   "title": "中国の遠景能源、2件目の風力発電REITを上海証取に上場 発行規模2.28億元、蓄電所やAI計算センターの組み入れも視野",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10OC1PbTA4eGRhcW1La2tvNjJSOU9fNDNQcDU4Yld2Tkw2YmRNWlBWcVFIQktPTFVvYXFUVjFMRGtaLUM1b3hYOU51ZUVDV0dSajB2bVZnQUJQT1Zlc29nTlBjWWRKZkNiX0tyVS04YWFIYlJz?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "中国の遠景能源、2件目の風力発電REITを上海証取に上場 発行規模2.28億元、蓄電所やAI計算センターの組み入れも視野 BigGo ファイナンス",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-16T23:35+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "f5d072388b084403",
+   "title": "企業向け屋上太陽光発電開発に関する新たな規制を周知徹底する。",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmdneWdkNTNRNFFSakdqNUk1QVk0R2gyVGhlcEhUczMxSzNMTi1ta1hJTWJoSnZCY2I2QU93ZXVGQnk3dXoyTEo3TWpqbTVVSW90VUV3TXFVXzFPdmszVDNOeDRVbjVDY0UzckswX3U0RFpILWt2ZXozMkE5MnVoQWViQnBTVlhiZzZOcVZDaVJPbUo4TXZfTlpGajZseFZ6OUE?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "企業向け屋上太陽光発電開発に関する新たな規制を周知徹底する。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T22:13+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
+  },
   {
    "id": "dff08906978889a6",
    "title": "メガソーラーに独自課税、根室市議会に条例案提出 全国でも珍しく",
@@ -62,6 +104,20 @@
    "storage_topic": "低圧"
   },
   {
+   "id": "66a7ac8b6b7cf6fc",
+   "title": "ＪＡＬＣＯ、14億1000万円の蓄電池事業の持分取得を決済 大田原の50MW蓄電所を巡り合意書締結",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVV9rblVkZmd5M1czdFEwS0ZaVGgtU2RGYXZEcjlsd1ZoOERoa3lQc2dXSjRUa2o1LUlsWWpHZ3pCWnI2QzRxd05Ga3RxakxrUnhTN0RXRXV4WU5odVFMMGh0WWpHVDVlcGVuWHB2OUVCRXloOFFIOVBtM1V2aGxkT3BWOA?oc=5",
+   "source": "Tokyo Brief",
+   "summary": "ＪＡＬＣＯ、14億1000万円の蓄電池事業の持分取得を決済 大田原の50MW蓄電所を巡り合意書締結 Tokyo Brief",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-16T19:53+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
    "id": "7d5935eec8b02f8e",
    "title": "【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町 系統用蓄電所開発ファンド』12/16(水)募集開始",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rRjB0cW1zLXMzUzZsZnhUcUpHY1BQN2FyUXEzd2t5X1ZMMC0tVDRIc19oaHh5Rk11ckxuVHdrazdNbWZhN3JXcUdhUlZHdk5wTng2d1Q4aF95czY0R0p0SHF2dWVrOFJSMXc?oc=5",
@@ -75,6 +131,20 @@
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他",
    "company": "ミラリタ株式会社"
+  },
+  {
+   "id": "282c8f92b2da069c",
+   "title": "ミラリタ、鹿児島県湧水町の系統用蓄電所開発ファンドを公開",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Ca3M4cXJYVjVna2RtUk1scmFueU9qSVNEQkF2X05aYUJHLUwyMXgwUmFWM2tRVEQ1YlZHdUUyYXJGOHZILTJr?oc=5",
+   "source": "Dellows News",
+   "summary": "ミラリタ、鹿児島県湧水町の系統用蓄電所開発ファンドを公開 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-16T19:38+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "7ec5c4395b765d72",
@@ -280,6 +350,21 @@
    "topic": "トラブル・地域"
   },
   {
+   "id": "18ea5a10a68afbaf",
+   "title": "ネクストエナジー、変換効率 20%超の高出力ハーフカットセル 太陽電池モジュールを 12 月 16 日(",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdkp3U2VJWnBpWGsxLTJaSGpnZzVVd28yRUpOTks0UV91Q0lIOU5GLW84eS1EYnlxaGx4bUNlRHJycDk4R3pXQzBHQ2ZYd2Q1NUZpRFVoM29jUFpDbzJieUUzYmYxeWY0MXNCVVRwWDVNZ2tGeXhTTWJUSGFSNjhyQ2xZUGlQUmMwVzRZTGFvdWdrdk9UbHQ5LVJwNUFZeDhESHU3c1RPSjNyWTZEWkFVWUN1WWltcEEzNVNuRGFCa21NSzBzTGhuLWs2ZTE2dw?oc=5",
+   "source": "アットプレス",
+   "summary": "ネクストエナジー、変換効率 20%超の高出力ハーフカットセル 太陽電池モジュールを 12 月 16 日( アットプレス",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-16T13:22+09:00",
+   "via": "@Press（太陽光・蓄電池）",
+   "topic": "次世代技術",
+   "company": "ネクストエナジー"
+  },
+  {
    "id": "c8e55b00990ea6a2",
    "title": "電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTYTBGWUNjajNvR0VoTjQzdFQ1RTByZGs1SmVvRERWR0g0UDJpQjlxMUwyVjVNeDJzS2xJOTlHV18yT24wOUZXUlE0ZnlHbTJUUzFWVDh1d1EwSng5NHkyOHJhRDNhZ21p?oc=5",
@@ -424,6 +509,22 @@
    "published": "2026-12-16T11:30+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "c1947ebbb3aa0bc6",
+   "title": "住宅用太陽光発電蓄電システムの世界市場（2026年～2032年）、市場規模（LFPバッテリー、三元系リチウムバッテリー、その他）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oTU91ZU9MOGdnQ0lzQ3plVjlmRFpxU3FBeVpjT2ZSOGZNemgzempBQ1J5R1E1d2gtVDg3aHJWWHV4LXJzY3FYSGNMeFpQRUE?oc=5",
+   "source": "Newscast.jp",
+   "summary": "住宅用太陽光発電蓄電システムの世界市場（2026年～2032年）、市場規模（LFPバッテリー、三元系リチウムバッテリー、その他）・分析レポートを発表 Newscast.jp",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-16T11:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費",
+   "storage_topic": "家庭用"
   },
   {
    "id": "27a9601153e621b5",
@@ -42976,106 +43077,6 @@
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他",
    "company": "\\u30c9\\u30ea\\u30fc\\u30e0\\u30cb\\u30e5\\u30fc\\u30b9"
-  },
-  {
-   "id": "ab99dadfa38647f4",
-   "title": "中国、田湾200万kWの干潟太陽光発電実証プロジェクトが加速",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11T01JREZHQ2FwcFlxZDdHSWFkNEFpYm9sbGRGNXE4eE9VSFNvU1F2Sk1IV3NZY2VKeWlWcVRkQ2Z6bktaX2pOQ3ZGOA?oc=5",
-   "source": "中国経済新聞",
-   "summary": "中国、田湾200万kWの干潟太陽光発電実証プロジェクトが加速 中国経済新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:15+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "0f1eb191ebe8c5e2",
-   "title": "ペロブスカイトで「光るミャクミャク」、大阪府が啓発",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wZDlydXkzZ1BuSVJUZ3RtMkQ3cU9kSmdrNndJS2tUUjFvM2gzT2VSc3NGWG9EVjFqV1VqVWVWOEphYXJwWGpHaV9tXzMyaXBOYWNkNUVNVXNLOVgzbDFjUG95dGVfWmkyQlJZWDBhRW1DQmxU?oc=5",
-   "source": "日経BP",
-   "summary": "ペロブスカイトで「光るミャクミャク」、大阪府が啓発 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:14+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "6b312d9984fb724b",
-   "title": "定置型蓄電池の世界市場、ナトリウムイオン電池が増加へ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEQ2xOUjRsRElZdHVxbGZzRUxRNVJSMUpNbTBRU2JoMFBmLTVvVV9DMml4NGliZ29IM19BejlBRmRxdlAzOW1fal9GRkVGNXlRTTJfd3BQa2d5bFI1SGZNRk5IMFZERmZRbzIycVBxZngyT3lV?oc=5",
-   "source": "日経BP",
-   "summary": "定置型蓄電池の世界市場、ナトリウムイオン電池が増加へ - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:10+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "topic": "発電所・開発",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "1876ff4c23539ab4",
-   "title": "NTNが「自営線PPA」、近接屋根を賃借し太陽光設置",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LekxiSjlCWVpCQU5HY1RlSk1Hbmphcmxuc3R4MjB1LXJnSXZCZVFoblpxQjdfU3c0OG1nSW4zeFRUYUdNTlp5MFNKM2w2OWlwVlpqWFJxZUNwRkJiYzJpOEZFT3BxWDVoV05LZFg4d0s0X3VU?oc=5",
-   "source": "日経BP",
-   "summary": "NTNが「自営線PPA」、近接屋根を賃借し太陽光設置 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:07+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "c53d9ef190fb64a9",
-   "title": "JPEAソーラーウィーク大賞、13件中7件が営農型関連に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oSFlLamVsNGRhbXdTRkx2RDZ1RnNkaHlSUWQ4TzRfN0VKRzFIZTM1MHlZdlQtX3dfZEJvY0tzdVlzZ0RRaXhiOHhCREl2aEluckdscGF4bU9EZnAtck1rZy0xVmR4azZkcGtWU1hVOGdYTEND?oc=5",
-   "source": "日経BP",
-   "summary": "JPEAソーラーウィーク大賞、13件中7件が営農型関連に - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:03+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "営農型"
-  },
-  {
-   "id": "fec0716afebc969b",
-   "title": "世界の太陽光昇圧変圧器市場規模、2026年1743百万米ドルから2032年2711百万米ドルへ拡大",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YcXhKZVdVd3V0eGhZRTNqREpyS0hjNlF6dHhaaE9sRkdiVmdwZk01MktDNjRBcHpvSlNYZ1RXeHRxYmhaRHNhdHZHWUI1anYxMFdDZWl5YWVkZGw3MGhjdTh3Q0NsQ095?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "世界の太陽光昇圧変圧器市場規模、2026年1743百万米ドルから2032年2711百万米ドルへ拡大 ニコニコニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:03+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "631895c365fb9cbd",
-   "title": "定置用蓄電池向け電池市場 2045年に15兆円規模に拡大へ、民間調査",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbGRZZTZvVVF5MFZ0eUtldnc2Zk10R0dJWEJHME5vcXl3eHE0MHVKWXk0QXdpX1BweWN1RXRVa0NTdWIwNW43MGhWZDJxbWVEVlMxWkZRNVdQc3dOZEpRNHd5REFsZk56MnAwcTdYakpwUjYyWmFKNzRFVVY?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "定置用蓄電池向け電池市場 2045年に15兆円規模に拡大へ、民間調査 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:01+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
   }
  ]
 }
