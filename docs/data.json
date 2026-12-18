@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:58+09:00",
+ "updated_at": "2026-12-18T16:10+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,277 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "c6435f54124dc948",
+   "title": "クラダシ、蓄電所6基保有の組合に出資し子会社化",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xNUJEMGhDbG9DdUJnU2NoYmF2ZWNDY05pQml5R0F6QTFZVTZqRXdFOV8wcDRwTXR6R0dseFJySTktVmYxbHRodm5xeWUzdmU3NHZF?oc=5",
+   "source": "ニュースメディアVOIX",
+   "summary": "クラダシ、蓄電所6基保有の組合に出資し子会社化 ニュースメディアVOIX",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T16:03+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "de1084601d138c3e",
+   "title": "太陽光発電は北極圏へと広がりつつあり、送電と蓄電における課題が浮き彫りになっている。",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkk4RE43NmdxTVdEZU9JZTc3M3hqMW1Qb25uRzBOYzA2d3NMQlhFU0tSUGppZXBUNTROczVyMFJ5NTNWVE5aT0REM0JDZHRWV0ExbGpSZU4tUG5rbG54UUpud1pWckFFcE0xTFB3MDVwTy1ZVV8wZk55SkVESUtjRnR0YUVycm91Ujl1cTdxYXRLd1E?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "太陽光発電は北極圏へと広がりつつあり、送電と蓄電における課題が浮き彫りになっている。 Vietnam.vn",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T16:03+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "567ebad209313ffc",
+   "title": "スターシーズ、Bluefield Energyと蓄電所のバリューアップで基本合意",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XVGhQTWdjZVJBM081UTU2ak9XcXVYV1Y4MlRiYnEyRmJDeUtMalBnMnVVVXR1NGpJdEp5WXpTQW1WY0FneXBR?oc=5",
+   "source": "Dellows News",
+   "summary": "スターシーズ、Bluefield Energyと蓄電所のバリューアップで基本合意 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:21+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "9b50acdfa33974ab",
+   "title": "JALCO、50MW特別高圧蓄電所に出資合意 既存12カ所持分も追加取得",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05MllOLUpJdS1pYjgwSHJ0MUtqQTNSRFZnU3p0OGF6cjJTd1lkYUhFeERRaFZlMXA1ME1RV0FzX3R1aTMwT3FNeXZ2YmVXLTBRNHQ2VHQ2Q2JTUU1YVENtTGZjTzJTOU9nSGNuNjZZcmpfMmVjek9Vc0M2MVE?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "JALCO、50MW特別高圧蓄電所に出資合意 既存12カ所持分も追加取得 環境ビジネスオンライン",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:19+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "b95c089dc711c84f",
+   "title": "パシフィック、法面保護材・ブロックで太陽光発電実証 計5kW設置",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02WEh4QkozdVk2QXJJVWRQWERGU2dkVVpfRk4zTXhIR0V0NnF4cjU3bjZUcnAwVllicWJwanRYQlFrdy0wdWFPZUZ4QXJWZm1kczQyZGsyTzFhY1BUY21hYV9vRmJWXzhvTDUyOW1rMjVkbjh3VzhLcGxFZmE?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "パシフィック、法面保護材・ブロックで太陽光発電実証 計5kW設置 環境ビジネスオンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:19+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "b1a9970870bdf915",
+   "title": "ニュージーランドでLightyears社と太陽光発電事業を推進",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zaW1YOFByUDVyWHJjbW05RnZHMjM1ZkN0U0lXY3hPWkIycUVjOU5xZkxUV3d3ejhwNnFQNktlVXV2TEVzc3FrbUVMOWZMWFV2MzhjM3hLQ3dMenZXRlg5MmdVYWI3a0NQRGc?oc=5",
+   "source": "大林組",
+   "summary": "ニュージーランドでLightyears社と太陽光発電事業を推進 大林組",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:01+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "46305da63c500769",
+   "title": "スターシーズ－反発 Ｂｌｕｅｆｉｅｌｄ Ｅｎｅｒｇｙと系統用蓄電池のバリューアップなどで協業へ(トレーダーズ・ウェブ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOem9EcUczVllVdC03NkpDNkdCcmVSTjZDOEwtSTlob2V3LVFpTVhlN2szOFRILWdld1RBdlU0eVNVMVRXRmdYaVBVU3pKeExlWW90WGMxX2cwaVR5WGtzUWFEdHJtZEVqT0tZcmo5enNtRGdsWEtOOGFsZXN5UC0xYWE2X0lFdDQ?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "スターシーズ－反発 Ｂｌｕｅｆｉｅｌｄ Ｅｎｅｒｇｙと系統用蓄電池のバリューアップなどで協業へ(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "3146730d75e55a99",
+   "title": "ペロブスカイト太陽電池普及促進協／分科会設置し施工環境の整備検討へ",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5jc2lTVkRyT01OaVhaY3hHYjUxOU0zMWxnQkZQeGJrTE9QMW5xbElLVWlEUlVzUTluTHY5ZVA3TDJvMExNZjF3?oc=5",
+   "source": "日刊建設工業新聞",
+   "summary": "ペロブスカイト太陽電池普及促進協／分科会設置し施工環境の整備検討へ 日刊建設工業新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T14:42+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "2417a03d01e0d617",
+   "title": "日テレNEWS NNN 12月17日(木) 18:15 【どうなる】奈良・平群町のメガソーラー計画 大阪高裁が開発許可取り消す判決を出すも業者が最高裁に上告 住民は最高裁に却下求め書面提出｜報道／ドキュメンタリー｜見逃し無料配信はTVer！人気の動画見放題",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TMVllSThRVThQeUNHV1FNMHpvOFloOHlKU3VHREhwZXlvSS10SzVPRmotZ05qdWdkT0EzUTNuRDRyQ3NXNzlfMmFfYw?oc=5",
+   "source": "TVer",
+   "summary": "日テレNEWS NNN 12月17日(木) 18:15 【どうなる】奈良・平群町のメガソーラー計画 大阪高裁が開発許可取り消す判決を出すも業者が最高裁に上告 住民は最高裁に却下求め書面提出｜報道／ドキュメンタリー｜見逃し無料配信はTVer！人気の動画見放題 TVer",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T14:07+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "f46329379e13c6b2",
+   "title": "ジェイホールディングス[2721]：荘川蓄電所の開発進捗に関するお知らせ（主要機器の搬入・設置） 2026年12月18日(適時開示) ：日経会社情報DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlT2pOV2RxWVpnX2drSWl3UXNZOGU2WWRUSWEyRXhkaUJBVGNMVHBMZ2ZYN1Ayb2dCTVpUNjUwRDNvY1pXNHozYmZqczJySGVOMnVOdmN2VXhiUVpJOGdRTkpmNFRodzZEVHc?oc=5",
+   "source": "日本経済新聞",
+   "summary": "ジェイホールディングス[2721]：荘川蓄電所の開発進捗に関するお知らせ（主要機器の搬入・設置） 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T14:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "7e6357d1d71a7fb5",
+   "title": "大阪有機化学工業[4187]：当社酒田工場におけるオンサイトPPAによる太陽光発電設備の稼働に関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DU2hadmhxejM4YUhmck1QWVpyX1Q5T09fRE1mdUI0YUlxd0pyMXFOeVNZVHE5UkxIVkVmUjBxdnBqWDh2c0sxT3EzQzlrSWwzU2FPNUFTWUZmWFhoeUVyX1RpeGhjeDhVM0E?oc=5",
+   "source": "日本経済新聞",
+   "summary": "大阪有機化学工業[4187]：当社酒田工場におけるオンサイトPPAによる太陽光発電設備の稼働に関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T13:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
+  {
+   "id": "a1635993a9d6ad55",
+   "title": "太陽光発電所の維持管理、PCS停止や通信異常にどう対応？ 198件分析",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2cDM2N1BpSU1uTUhPOUxQcjMwSmU2dkhkS0p1OXN0cGxEUkp0bldIcnJWb0ZJNWFUdTZzdjBKdjJkNkNKNlM1SGtaZ0xjTnU5WHN6UTU4bkVVTzBMaFZSS1RnS1BfeDc4SXMzQk5NLWVFOTJEOFJOZ0d3c1A?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "太陽光発電所の維持管理、PCS停止や通信異常にどう対応？ 198件分析 環境ビジネスオンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T12:19+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "O&M・保守"
+  },
+  {
+   "id": "7085e11318560fec",
+   "title": "【12/18発行】変遷する市場に挑め！BATTERY JOURNAL vol.02",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4RHNiSmVFaUdTeElSU3NrQmxxTlBJNUVWT0ZmM1Z0VE9MXzR0anV4QnlNSmo2T3hhSF9TWWlHNV9FX3dlaUxZVjktWQ?oc=5",
+   "source": "ソーラージャーナル",
+   "summary": "【12/18発行】変遷する市場に挑め！BATTERY JOURNAL vol.02 ソーラージャーナル",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T12:08+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "topic": "市場・企業",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "21fb3e6206a74414",
+   "title": "【FISCO銘柄コメント】パワーエックス---蓄電型発電所製作会社(フィスコ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFl0cDNKSER6VVpkbC1IVFJhWEd3SFE3Nm83a0RwQVg5Y0xUMFdkbnc2bV9VR3cyVFNIcjM3SE5ETFYxcVo1MGlNNEc0eVZSc0p1X0dRVEg4VUVXUGF2aTZNMnF0LWlhY0tKdzEwSEVnOWpCdjZOZzM4V1dzRzdIZnczdnBCaW8?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "【FISCO銘柄コメント】パワーエックス---蓄電型発電所製作会社(フィスコ) Yahoo!ファイナンス",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T12:03+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "b8d0c7a15cfa7ccf",
+   "title": "太陽電池発電所での氷雪事故",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YXpyM19lbFZXMndlaGh6S1k1YXR0U2RTS0JEd3htWjNqblRhZHZWOFRqU3c4VF9saTZic051ZTh5elNpOEgtNURyQUxjcmU5eUdxaUNiZlh5aDg?oc=5",
+   "source": "共同通信PRワイヤー",
+   "summary": "太陽電池発電所での氷雪事故 共同通信PRワイヤー",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T11:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "52cee6f11360c0be",
+   "title": "メガソーラー条例成立、違反者に罰金最大50万円 千葉県、来秋施行",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xakxIZFppNUNoMkZsVzhDaHUxVkpVX3MzQjRHWVhWX1dpQ1dsNzBzNnFVdVpfTVNFVzlYQ0tpTllqQ1RQeTBHTUtqRVcwZFJxTlozRXdJVElLdTJzR3JkMWt6SW4tajg?oc=5",
+   "source": "朝日新聞",
+   "summary": "メガソーラー条例成立、違反者に罰金最大50万円 千葉県、来秋施行 朝日新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T11:15+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "ab96183e768292ed",
+   "title": "ジャングルジム型の構造物に有機薄膜太陽電池を設置、GSアライアンスが実証実験",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iV1IzMloxTThrUV9mR1ZBSE83dXI4R0U1a0REUXZhWlFVNDNuZ2ZhSllwTkJONWxKa2Z5NUZIYXVkd0QwSjZybG40OEJWWTNFRVNTaVN3VHlUX3B0cWVTNEFVcnJpWmlGSUo1TEtlRDFIMnpV?oc=5",
+   "source": "日経BP",
+   "summary": "ジャングルジム型の構造物に有機薄膜太陽電池を設置、GSアライアンスが実証実験 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T10:46+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "ca4e118d32ca193b",
+   "title": "冬の節電が呼びかけられる中、蓄電所（系統用蓄電池）や発電所が売る「待機」の1種類は、電気の余裕が小さい時間に、送配電会社の買う量が約6割少なくなっていました",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1veEZGWE1VMTRpLTlYclRSbmxpeWVnQmNSMEdFRnY0YnVCYm41azVZRVcxY2NRZThFbDY2SHhYWVpiUWw1aE1udy1SQkJONzI4ZjBGQXdGN3VSbUd6b3A5VVFfOXg5eS13SkNycVhmZlpydw?oc=5",
+   "source": "Infoseek",
+   "summary": "冬の節電が呼びかけられる中、蓄電所（系統用蓄電池）や発電所が売る「待機」の1種類は、電気の余裕が小さい時間に、送配電会社の買う量が約6割少なくなっていました Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T10:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "54f24c2ddb15f8e3",
+   "title": "レーダー式速度表示板の世界市場（2026年～2032年）、市場規模（バッテリー電源、AC電源、太陽光発電）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZY0VGbkRKQ2h4MloteFh3NDh0eXhqRmhZRzJtZWRqeDhFaEFROUpCTGUwUzFsSm1JeWNkU0EyVzJnS25KN1U3SGRBWm1qTms?oc=5",
+   "source": "アットプレス",
+   "summary": "レーダー式速度表示板の世界市場（2026年～2032年）、市場規模（バッテリー電源、AC電源、太陽光発電）・分析レポートを発表 アットプレス",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-18T10:00+09:00",
+   "via": "@Press（太陽光・蓄電池）",
+   "topic": "市場・企業",
+   "company": "株式会社マーケットリサーチセンター"
+  },
   {
    "id": "0a8c6939f1b57e7f",
    "title": "奈良・平群町メガソーラー訴訟 住民側が『事業者側の上告棄却』訴え「終の棲家と思えるように…」最高裁に反論書面提出",
@@ -216,6 +487,20 @@
    "published": "2026-12-17T19:16+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "トラブル・地域"
+  },
+  {
+   "id": "139635387abab5cb",
+   "title": "千葉県全域でメガソーラー設置が許可制に 伐採巡る問題を受け乱開発規制を条例化 都道府県初",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuSUpRR0lQa3M2clYwZGU3M3NqdU1SQTNKR3dqaWljbnpKNEUzdGpfM1ozQVpDS2FZOS1NNnlYNnFTZnN0NDZfeWF1ZHlNb0Z3b2ZadnR5aHlvTTl5VjZabTRyRm9qX0NvNXhxNG91dzZMTmPSAXhBVV95cUxQdzdTUXZRV29MRmg4RlprXzltSGZ0NzdNMXRMZEV6MzhtcUJkeGNZM1pxbUYwMDc0UHdMRDlyekREamdKY0JkVEdpQUN5TEJBUU9NWWhsMWRBUl8wZXJ4bEdMUWlzLW5naFRnQ3IydGRnSS1ad2RVTlE?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "千葉県全域でメガソーラー設置が許可制に 伐採巡る問題を受け乱開発規制を条例化 都道府県初 ｄメニューニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-17T18:36+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "政策・制度"
   },
   {
    "id": "43cf75f329a44070",
@@ -1370,6 +1655,20 @@
    "via": "PR TIMES（蓄電池）",
    "company": "ジャパンブランディング株式会社",
    "storage_topic": "その他"
+  },
+  {
+   "id": "9741abdab822c7ca",
+   "title": "太陽光発電等導入補助金（新築戸建住宅向け）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jb1h1UVMtVDdmZUpRQWFvbE9JYVRTV1lkN3JRcFJqR1VWUDRuTFN5ZzZ5NGtyNnpnbUpyRTNBaWJLbU9KU0xkbUE1Nld2ekNrT1k1MTZyekh1N19fTEFmcEpCc0tXaHRud3RsVnVkU2gtQQ?oc=5",
+   "source": "仙台市公式ホームページ",
+   "summary": "太陽光発電等導入補助金（新築戸建住宅向け） 仙台市公式ホームページ",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T17:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
   },
   {
    "id": "62c34f2a7347acbd",
@@ -4547,6 +4846,20 @@
    "via": "Googleニュース「蓄電所」",
    "topic": "政策・制度",
    "storage_topic": "その他"
+  },
+  {
+   "id": "97c690f9ff622c0c",
+   "title": "系統用蓄電池の取扱量が300MWを突破：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ibUVSRWVpbTB6OE1HV1lzUGtBWTlaakVNSGxQUXR6dUd3ZzVFeWVvWkpRT0dCdnJ6d0pCa2pZOERQbHhRUkt6MUFqb1hDdmhHNEdfMHNUcHRlOS1MdWpXQmdSeTI1NXFmRlc0?oc=5",
+   "source": "時事ドットコム",
+   "summary": "系統用蓄電池の取扱量が300MWを突破：時事ドットコム 時事ドットコム",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-11T17:16+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "高圧（特高含む）"
   },
   {
    "id": "2deae6d852015dfd",
@@ -19352,6 +19665,21 @@
    "published": "2026-11-26T11:20+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "466bf3850205bedd",
+   "title": "令和９年度 太陽光パネルリサイクル情報管理システムの構築に係る 設計・開発及び運⽤・保守",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCZzhZd2M3R1oxUHh6RDExSGtzX2FGTlNHcHdNZ3F6ZThuOHRlU0loWlB1MWVOWTVVLXMxd19RVW03R2QyNjNlMTJESXRIRWhIYzZOZ0V3?oc=5",
+   "source": "環境省",
+   "summary": "令和９年度 太陽光パネルリサイクル情報管理システムの構築に係る 設計・開発及び運⽤・保守 環境省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-11-26T11:18+09:00",
+   "via": "環境省",
+   "topic": "政策・制度",
+   "company": ""
   },
   {
    "id": "e0c26dc2908cef2d",
@@ -42752,333 +43080,6 @@
    "published": "2026-10-27T19:30+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "海外"
-  },
-  {
-   "id": "6aa97cf18e308fd1",
-   "title": "静岡県の鈴木知事が控訴しない考えを明らかに 伊東市で計画されたメガソーラー建設を巡り、県が工事許可の取り消しを命じられた裁判",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YYm5wbG1kYlpGcVdtbVpyOGZGN0U1RDRadThLdVJqOHJnV1EtX21iWmNaSGJqcEhQRHl2VDhkUFNuRm1fSUtkdVJCUU9BemVXMDJieWFISjk2Tm9GYm1MejdwajFfUzV5eEloMnBR?oc=5",
-   "source": "LOOK 静岡朝日テレビ",
-   "summary": "静岡県の鈴木知事が控訴しない考えを明らかに 伊東市で計画されたメガソーラー建設を巡り、県が工事許可の取り消しを命じられた裁判 LOOK 静岡朝日テレビ",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T19:16+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "98b2d2b1a09f242e",
-   "title": "防犯柵も破壊…太陽光発電所では1年で2度銅線ケーブルの盗難被害 手口は\"凶悪化\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0MktXOTJJNkZsTHJuTm5fd3UxN2VpamlhdHA3NFhReHlUYmg4ZnFXUkV1LUdYX3dvMWdISEwyY0kxTjlpa24wdGNXZnpvd0FlU1NuVjBqY2lmcDA?oc=5",
-   "source": "愛知のニュース",
-   "summary": "防犯柵も破壊…太陽光発電所では1年で2度銅線ケーブルの盗難被害 手口は\"凶悪化\" 愛知のニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T19:14+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "0f5a993fe1bec92e",
-   "title": "静岡・伊東のメガソーラー計画訴訟 県が控訴見送り 住民側勝訴",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLUEJMcWtkSDdaYmdIbGNlLTBOMmlCN0x2ZTNrNzZZUmdFd29Rbl8yYnZUTWNiUWZ1Y1B6V0ZCVTM5MHJ0U2Vqb29VbGY0a3hKTzRVRW5NT004SE92emZPZnRCcU1PZUt2?oc=5",
-   "source": "毎日新聞",
-   "summary": "静岡・伊東のメガソーラー計画訴訟 県が控訴見送り 住民側勝訴 毎日新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T19:06+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "トラブル・地域"
-  },
-  {
-   "id": "1dc03d9b43b2d995",
-   "title": "伊東市八幡野のメガソーラー訴訟で静岡県が控訴断念 工事許可取り消し確定へ=静岡・伊東市（静岡放送（SBS））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FaGtRcUpoTm94TXFOWENZYXJoNkNLYmdHalZTeG9TTmh0ZEN4eWZNOTJwcXlLOHhoTWhFbDd5R21BZTZ4MzNlalN0cERnczNqNlhkQmljUlQwQXpvbWlxaS1BZTdXak1zNHNXYmhxMVZqQm5fNXJoREtCQUhHX1E?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "伊東市八幡野のメガソーラー訴訟で静岡県が控訴断念 工事許可取り消し確定へ=静岡・伊東市（静岡放送（SBS）） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T19:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "2601ec4442358742",
-   "title": "伊東市八幡野のメガソーラー訴訟で静岡県が控訴断念 工事許可取り消し確定へ＝静岡・伊東市",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1icjdBQXlxWGJMMm9VWlZvVEs4cjhCWHNydEtFZEs2bndoa1dIa2I3VThGc2lFT3pQZjVkZDBoeUtFdjA4c0Z4LTl4aVdfM3ZjX1dobm0zZjZjblV6UVlJLWtfOVhMV3M?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "伊東市八幡野のメガソーラー訴訟で静岡県が控訴断念 工事許可取り消し確定へ＝静岡・伊東市 TBS NEWS DIG",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T19:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "0fdbbcaebf5055f5",
-   "title": "中国の風力・太陽光発電 累計設備容量が20億キロワットを突破",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tY0hxOVlwQ0p1ZER0VUtiMU96ZEVwVXFnck1IVnR4YkpxenhxTUk4VGZuVlJ2TVFsOEZtSG5WQm8yVTlXOHFuaDZXeWJIWkpRZGZTZXFjWURhX0NvNU1MZ2s4ejdrVnM?oc=5",
-   "source": "Record China",
-   "summary": "中国の風力・太陽光発電 累計設備容量が20億キロワットを突破 Record China",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T18:50+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "de3634c0615862b5",
-   "title": "【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡)",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HNHl1RF93NzlueVRodTFaN1FiRTFvajJEa21TUlFjSC1WaUtGcm83M1ZodnB4RUE4ZWF1WWhnbDExSmRmU3hSTGFTTHd3OEh0M0dvVmdpTC1ETUxFSjlrXzdYY3kzRzVOS2UtSEtLaGJKQQ?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡) Excite エキサイト",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T18:20+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "0e30aef448363a11",
-   "title": "系統用蓄電池の未来を支えるのは「人材」――蓄電池業界の人材育成の最前線を読み解くウェビナーを開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000079.000181124.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-27T18:00+09:00",
-   "company": "ジャパンブランディング株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "737b035b2331430c",
-   "title": "【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡)（Daiichi-TV（静岡第一テレビ））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lSmdmQTlQdzlNU2xmemYxRjFnZ3JpbFBCSzBWc2NEZDl1eEFZMEEyTGFkWkpGX2R2REFaTkxYbG1HV19fR25tSDBSYWJWb2dMZjhPOWtnT1NWUG94SlU2QXZUQXRVZ1p5ZEkwR2NTX1FBd19qOG9SUF9lUUZGZ3M?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡)（Daiichi-TV（静岡第一テレビ）） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T18:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "bb22927983b3b3f4",
-   "title": "ジャパンブランディング、系統用蓄電池の人材育成をテーマにしたウェビナー開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YbG0tOGluX09GcWFrWDNBZy1meWItQlpsQmJPcTJpWlhBTkZ4Y3dRSEtrcW5uSFk5R3ZnOGczUjk4Y2hzOFE?oc=5",
-   "source": "Dellows News",
-   "summary": "ジャパンブランディング、系統用蓄電池の人材育成をテーマにしたウェビナー開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-27T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "65b81bc8eb10538b",
-   "title": "【画像】【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡) - ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iWi0ySUp3N1AxemFDUzd2R2RrUF9DWVdFaVJVV2I2OWJjSGRIRUxGQ1BHSDNzOHNfcTNQY2lDRW9CSXZkdU42cm0zdkVSZjNUYjl1dUQ2WmtxdzdqbTBMNi1fZlFnQjJQUVRsbXV0Zlk0b3lZbENMRnl0Y3Q?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡) - ライブドアニュース ライブドアニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T18:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "a1e97284f68abe87",
-   "title": "【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡)（2026年10月27日掲載）｜Daiichi-TV NEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjhLSng4a2hxY1N3bHQ0RlhVREZPU1BBRXpFTGFqUUl0bnZGX21JYnRNazdlRTRxazZUc1ZqUnVubUFqY1NEQUh2N1NfY0g5ZS1QbFc0RWN6VmNMaW83OXA1VHdTTjFMT3g2THdUVzF1TkstNk9iSEdUOU41bGlaYVpnZDVYcVU?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "【知事政治判断】伊東市に計画のメガソーラー工事の許可取り消し認める地裁判決について控訴期限目前に県は“控訴しない”方針明らかに(静岡)（2026年10月27日掲載）｜Daiichi-TV NEWS NNN 日テレNEWS NNN",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T18:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "f7bc02734e3ccd53",
-   "title": "ジャパンブランディング、系統用蓄電池のウェビナーを2026年11月開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1YaWJZeUI1M25zYVVGbFRsTUlERmNfMmVUOTJBbU5JeFZwYnliRm5pVU5obzg4d2RmQ1pKay1pZUhEUmpCS2c?oc=5",
-   "source": "Dellows News",
-   "summary": "ジャパンブランディング、系統用蓄電池のウェビナーを2026年11月開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-27T17:48+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "bc26d8b8dc4ef696",
-   "title": "アイネック、あいちペロブスカイト太陽電池推進協議会に参画 第1回会議に出席",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MR3J6eFZNNUhJdjZhNVFSQm9sNWctdHFnZFNHeExIWGQ1aUh3X25LaTRnenhHRThWQU9xeS1aVzZ5TEVYWWc?oc=5",
-   "source": "Dellows News",
-   "summary": "アイネック、あいちペロブスカイト太陽電池推進協議会に参画 第1回会議に出席 Dellows News",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T17:38+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "b86a32d6febcf66f",
-   "title": "◎リコー、ペロブスカイト太陽電池量産へ",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQVEZ0UFpzLTB4R19RdHZCY3U0TzBDWFJ0M2RqUzZsRk1UeHU1WTN5VU1mZ1VqTzRLZmFhUTlLdDZuUDNfc0FlaVAwQS1VdktKdlBZcXE4RWlDaXVpRUE?oc=5",
-   "source": "時事通信ニュース",
-   "summary": "◎リコー、ペロブスカイト太陽電池量産へ 時事通信ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T17:08+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "140276687e4e43e3",
-   "title": "Bluefield Energy、系統用蓄電所の契約手続きを一元化し事業化を加速する体制整備",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42VkxYQzlKYzBpSk5iQVF5Ti1sYkFuSWgtQ1NiLWYwRUo5dUdXNnVVemtSby1iLTRIcDY1TVQwTTNmTzRQTUpv?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "Bluefield Energy、系統用蓄電所の契約手続きを一元化し事業化を加速する体制整備 ニュースメディアVOIX",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-27T16:49+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "31e251f2df6661f5",
-   "title": "リコー、インクジェット式ペロブスカイト太陽電池量産へ：30年までに数百メガワット規模へ",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93TXVYaVBXNHowRmVOb0Mxc2M2c3FIdzFYVTFKVDZ5dm1HcjM2bTVCMGVtcHk0V2hyeVlFMUFra0xHbzVUV0c2Rl81VHFiQ1BzZVNYYm40dzRVTjF4Ry1FampuYzdwRHRRRFJCUDBmdw?oc=5",
-   "source": "EE Times Japan",
-   "summary": "リコー、インクジェット式ペロブスカイト太陽電池量産へ：30年までに数百メガワット規模へ EE Times Japan",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T16:30+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "c5671bad2e63aa53",
-   "title": "タイは、100万世帯への太陽光発電設備の設置を支援するために15億ドルを投じている。",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNkpNWHI1d0Q2eGVfYklGRDRTOEVsdzNDYWFjZ2hUZnpFckNRc0pCQ2w2NmhwYl9XQTNjbktJS0RyMWx4NXJyelVWR2x5SjE1LU1LSlp4MUhacWgtdGV2cldKTzc0LWE3M1BGdTJtczE3WHF5MFlmOUw2SHpVb1BqMjJzSVRQbFdFYjZldGxhQmRkYUVWTFppYjhn?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "タイは、100万世帯への太陽光発電設備の設置を支援するために15億ドルを投じている。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T16:29+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "ed339a0c5c0dcbc7",
-   "title": "ペロブスカイト太陽電池、生産工程を簡素化…岐阜大が電子輸送層開発",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51YjRHa2thdl8yTDFyUmtobV9FcXlvUjRPZGlycW9qR3JJcU9jY1Fsbmczc3BQMGlRVUZHUmZ0X0lPUQ?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "ペロブスカイト太陽電池、生産工程を簡素化…岐阜大が電子輸送層開発 ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T16:01+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "5c0bf4484e72cca8",
-   "title": "Bluefield Energy、系統用蓄電所の運転開始に必要な電力手続きの支援を開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PNVlZV0NjN1d4N0xyQ0dEQ3FOUlJsbG0tcXg4RjdQM0xMa3gzMThFaHkzcEctWDM5OVpXX0pZeEEwUUNGNzNZMGpreFdmZ0tteTVhS1lFQzJHWnJZUXRZdnhwT1E4ZGdWTUE?oc=5",
-   "source": "PR TIMES",
-   "summary": "Bluefield Energy、系統用蓄電所の運転開始に必要な電力手続きの支援を開始 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-27T16:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "Bluefield Energy株式会社"
-  },
-  {
-   "id": "2b2e000d19830517",
-   "title": "FIP転換済み太陽光発電所のリパワリングおよび蓄電池併設を推進",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BUTV2aTl0N2tpNmUzck9ucWZlWUVZZDMydDBhamJaNzcxai13cENTVU5MVnlqeFNSZ3BUN1ZVekNoYVJoRXJ2Zy02OE96a0tCd3Fna0ZWVUVjVmpUNEZqR0liWWVIUTA1Y2c?oc=5",
-   "source": "PR TIMES",
-   "summary": "FIP転換済み太陽光発電所のリパワリングおよび蓄電池併設を推進 PR TIMES",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-27T16:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "topic": "政策・制度",
-   "storage_topic": "その他",
-   "company": "株式会社サンヴィレッジ"
-  },
-  {
-   "id": "eba7bc7c99122157",
-   "title": "改正電気事業法が成立｜メガソーラー規制・原発建て替え・電気代への影響をわかりやすく解説",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16V2VYNlF5WkF5XzNLZkJVajktWjMydVBLclozaW5hZUNibDBRcXdqbGl0YzhIdlkxUnlRd3FZaE1lTW1ha2RiWG1OZjU0TlVJUEVfS2hTMkNVS1hiRmprVDdtNmtNWVdUUDVzMFVzNEltcjk2bHdGRg?oc=5",
-   "source": "セレクトラ",
-   "summary": "改正電気事業法が成立｜メガソーラー規制・原発建て替え・電気代への影響をわかりやすく解説 セレクトラ",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-27T16:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "bb85acde6b5c9205",
-   "title": "Bluefield Energy、系統用蓄電所の電力契約手続き支援を開始 グループ連携で運転開始までの手続きを一元化",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzZHNXWTltY1FVaHM0UnVXMTUtSl9ldWg5SlI1bk5ZTXJRZG5zNFlzVW9XMDluTzB6a3hnNFpoSDNQQmFvOEhF?oc=5",
-   "source": "新電力ネット",
-   "summary": "Bluefield Energy、系統用蓄電所の電力契約手続き支援を開始 グループ連携で運転開始までの手続きを一元化 新電力ネット",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-27T16:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
   }
  ]
 }
