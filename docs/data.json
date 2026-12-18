@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T19:45+09:00",
+ "updated_at": "2026-12-18T23:18+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,20 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "60aa60030aefef81",
+   "title": "上市町の太陽光発電所計画 設置事業者が住民説明会 耕作放棄地活用に近隣住民は 富山県上市町（北日本放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wSjI0ZUhPbzk0enlyNzFENUJmZW1GNkpScDM1ci1Gcjk5VDFmczJHSmduUUFrRVFzdFY0SkxiVVpFRG9OYWxVdGpONDJkX0swVXF5anFJdUZ2SDBKVjhqZmZxU0dFS3E5c3EyQVNnNzdkU3Q5WXplcEpVaXBvVVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "上市町の太陽光発電所計画 設置事業者が住民説明会 耕作放棄地活用に近隣住民は 富山県上市町（北日本放送） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T20:16+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "トラブル・地域"
+  },
   {
    "id": "16938491637a8cce",
    "title": "Bluefield Energyとスターシーズ、GPU併設蓄電池を共同開発へ",
@@ -67,6 +81,20 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpWjhOZ3p0UTlYNTNYMHlpYjhUOUE3N2F3OUFOaW5QSUJPMXFqUDZpdkNvVU5BbzFUUXVRcTdjWlVLMVdvZnBrR0dCMWt3VzB0NjlGc2Z3ajdYTEVydlc4Tnl0Nk1KOU03MGRhWUJPVDkydllVUWhRSFFB?oc=5",
    "source": "イザ！",
    "summary": "系統用蓄電池コンテナに液冷という選択肢――セル間の温度差を抑える冷却方式を読み解くウェビナーを開催 イザ！",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "4b1b974ba91022af",
+   "title": "系統用蓄電池の冷却方式を解説するウェビナー、2027年2月上旬に開催予定",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XVHRBRHZkMXFXeWdRY3Jxb211dkJyeEZxdFIyTUFxY25tVFJ4dlVJMzRRb1ZxQ0M5QWthemVYU3k4dndLNHVZ?oc=5",
+   "source": "Dellows News",
+   "summary": "系統用蓄電池の冷却方式を解説するウェビナー、2027年2月上旬に開催予定 Dellows News",
    "categories": [
     "storage"
    ],
@@ -233,6 +261,34 @@
    "topic": "その他"
   },
   {
+   "id": "0419c06944fd114a",
+   "title": "パチンコ業界のJALCO、栃木県50MW特高蓄電所の70％を出資",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05MllOLUpJdS1pYjgwSHJ0MUtqQTNSRFZnU3p0OGF6cjJTd1lkYUhFeERRaFZlMXA1ME1RV0FzX3R1aTMwT3FNeXZ2YmVXLTBRNHQ2VHQ2Q2JTUU1YVENtTGZjTzJTOU9nSGNuNjZZcmpfMmVjek9Vc0M2MVE?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "パチンコ業界のJALCO、栃木県50MW特高蓄電所の70％を出資 環境ビジネスオンライン",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:19+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "835bebd94e2beee7",
+   "title": "法面で太陽光発電、シリコンとフレキシブルのどっちが優秀？ 資材と一体化",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02WEh4QkozdVk2QXJJVWRQWERGU2dkVVpfRk4zTXhIR0V0NnF4cjU3bjZUcnAwVllicWJwanRYQlFrdy0wdWFPZUZ4QXJWZm1kczQyZGsyTzFhY1BUY21hYV9vRmJWXzhvTDUyOW1rMjVkbjh3VzhLcGxFZmE?oc=5",
+   "source": "環境ビジネスオンライン",
+   "summary": "法面で太陽光発電、シリコンとフレキシブルのどっちが優秀？ 資材と一体化 環境ビジネスオンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:19+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "b1a9970870bdf915",
    "title": "ニュージーランドでLightyears社と太陽光発電事業を推進",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zaW1YOFByUDVyWHJjbW05RnZHMjM1ZkN0U0lXY3hPWkIycUVjOU5xZkxUV3d3ejhwNnFQNktlVXV2TEVzc3FrbUVMOWZMWFV2MzhjM3hLQ3dMenZXRlg5MmdVYWI3a0NQRGc?oc=5",
@@ -294,6 +350,20 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlT2pOV2RxWVpnX2drSWl3UXNZOGU2WWRUSWEyRXhkaUJBVGNMVHBMZ2ZYN1Ayb2dCTVpUNjUwRDNvY1pXNHozYmZqczJySGVOMnVOdmN2VXhiUVpJOGdRTkpmNFRodzZEVHc?oc=5",
    "source": "日本経済新聞",
    "summary": "ジェイホールディングス[2721]：荘川蓄電所の開発進捗に関するお知らせ（主要機器の搬入・設置） 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T14:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "ffcd387077c5285e",
+   "title": "荘川蓄電所の開発進捗に関するお知らせ（主要機器の搬入・設置） 投稿日時： 2026/12/18 14:00[適時開示]",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4zWnNMSDR4YURtei1kUzlkZjRBX1BQUXhKWEhBYU4yMVg4VzZwTUFIVExrOU5PMElaQ1RVNEpLUjRhTDJpbVE?oc=5",
+   "source": "みんかぶ",
+   "summary": "荘川蓄電所の開発進捗に関するお知らせ（主要機器の搬入・設置） 投稿日時： 2026/12/18 14:00[適時開示] みんかぶ",
    "categories": [
     "storage"
    ],
@@ -387,6 +457,20 @@
    "published": "2026-12-18T11:15+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "政策・制度"
+  },
+  {
+   "id": "401d9a79350ef538",
+   "title": "折板屋根に特化したペロブスカイト太陽電池モジュール、伯東",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVXlwWEVjbVl6eEdjaEczQXdBekF0eTdfMzZGRW5aUWxDOW9OUnh1akNSVHhYeFRtUkMwWnBvWDNuaTUxRFltX25KMTBTOWpLcjVydDBKbTBVcnBFV1dkUWc1bXBKam5DNFdhU2s1OXNwemQ3?oc=5",
+   "source": "日経BP",
+   "summary": "折板屋根に特化したペロブスカイト太陽電池モジュール、伯東 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T10:54+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "次世代技術"
   },
   {
    "id": "2f809355636d9f6b",
@@ -574,6 +658,20 @@
    "topic": "政策・制度"
   },
   {
+   "id": "e62732cdad6872dc",
+   "title": "新しい太陽光技術はエネルギー構成を一変させられるか？",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUGN3UjlTYXpNc0tKa3dlUU9jZHlfZHI1NVd2bEREZGdveEd4ZW12MDlEcG13UEtKMElZV1V3aktBNUlYTEJmUUVyUWhBVVRhTWl1QWJBN2IxZmFoeV9CQ01UR29vTUZtUllWc3FKR1YyTGx3WHBvaGIwSzlYVk1FcDJR?oc=5",
+   "source": "Abdul Latif Jameel",
+   "summary": "新しい太陽光技術はエネルギー構成を一変させられるか？ Abdul Latif Jameel",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T02:41+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "55b70d02cab11354",
    "title": "徳島での地域共生型営農太陽光発電「新エネルギー財団会長賞」受賞 出光興産",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VbUw5UG5qeXVvZWhacVZ3b0VQblROSzBsWnlGSDlZTTZ6WXpPOWZXT01jazZHMzl2ZE5Vc0R6VjVzSGI5Yl9QQjRqLUJnb2M1X2l5T3d1TGd3UGF6U3Mtby1vaFU?oc=5",
@@ -644,6 +742,20 @@
    "published": "2026-12-17T19:16+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "トラブル・地域"
+  },
+  {
+   "id": "ea1f277e9d32e3dc",
+   "title": "酸化ケイ素SEI添加剤市場、EV・系統用蓄電の拡大で2035年に向け成長 - ニュースと統計",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUpkVllSVGVJVklzYml1anhmcG9aYUpNNjVhaGNKWHEtQmdub216MzNSTjVkYTZEcmhFM0FzeFVBRVRLczlSc0NUYzRiR1gtQnRnQ2tza1JiSGtZR3BVaDAxMWE4QnB6aTJ6dm1FTzJlNXhvTVFGTWFSLTBKbkR3c0FjUVpfQ00xY2psWXpGSmVzbk1aY0VQbmpjREZMTTd1Q2FZWnlZelJHMUhnTzBHM1U5UXhmVXZhSmxXVUNyWWc1TkU?oc=5",
+   "source": "IndexBox",
+   "summary": "酸化ケイ素SEI添加剤市場、EV・系統用蓄電の拡大で2035年に向け成長 - ニュースと統計 IndexBox",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-17T18:46+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "139635387abab5cb",
@@ -42971,118 +43083,6 @@
    ],
    "type": "news",
    "published": "2026-10-28T07:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "bce4280310eaa100",
-   "title": "住宅の太陽光発電、補助金の受け付け開始",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaQm1BOW02bkR4WmtZcHpXZ3hramFjNmhpV1RiVS0xZ1ZxNjZReEtDc2tVTlRCcENLNTdFak1nT3JFQl8yc3hhdGN1NA?oc=5",
-   "source": "日刊タイビジネス",
-   "summary": "住宅の太陽光発電、補助金の受け付け開始 日刊タイビジネス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T06:29+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "49677e9171c5a316",
-   "title": "長州産業、タンデム型ペロブスカイト太陽電池の量産開始",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05bk9qTmdoTjZLc25YRDU1Z1JEY2Z3V0xQQ18xY0p3TFQ1OXVzSVpHcE9QQXQ2V0JPTm1obGxiTlFxZHhNcm9RRFp4d21UQ3hDUWVZV2lRYw?oc=5",
-   "source": "電気新聞ウェブサイト",
-   "summary": "長州産業、タンデム型ペロブスカイト太陽電池の量産開始 – 電気新聞ウェブサイト",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T06:02+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "ccaf4e40b46ab074",
-   "title": "東急パワー、家庭蓄電池で下げＤＲ／２１日、７８７キロワット時",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FeGxnZEstVWQtMjZraDVuSGRFTlBYc3BEOUg5SURyZG9RRzZBVk5jVzRtSUxoUlJ5RnpWcXcwaDRvc095eFdnQzlxZW5DZjFJd2ZpSUlUQQ?oc=5",
-   "source": "電気新聞ウェブサイト",
-   "summary": "東急パワー、家庭蓄電池で下げＤＲ／２１日、７８７キロワット時 – 電気新聞ウェブサイト",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-28T06:02+09:00",
-   "via": "電気新聞",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "29d9d87f3d737493",
-   "title": "太陽光パネルの下でブドウの房が2.5倍に！ なぜ日差しを遮ると生育が良かった？ 伊バーリ大学研究チームが論文",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nSkxQSDhMaUJ2YW5fdnZUMlY1ZUJWc2FZZm1lc1dBRGVXUXZIaW80MGJzUE0tSC1qeDRIWmo5eTZ5RDRIaVBrRlVvUkxoVHROTVp2TWs3SUVNV3JVNENQcEFpc3Azdw?oc=5",
-   "source": "日刊ゲンダイDIGITAL",
-   "summary": "太陽光パネルの下でブドウの房が2.5倍に！ なぜ日差しを遮ると生育が良かった？ 伊バーリ大学研究チームが論文 日刊ゲンダイDIGITAL",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T06:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "6920f5210be473e1",
-   "title": "中国の風力・太陽光発電設備容量が20億キロワットの大台に到達、新エネルギーで世界の半分を占める",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05bHF1aEdmbXVjWUFBOTlLc3Zzc1R0MXdDWlYzbHUxQkR6NXZEampfMm1fRUtTSUg0ZmVqVFpfZVBtRVVQbUdzUEo0eDVKckxoa3B1OWprOXBOOGFxc0FxNUFkOE4yRlo4QzRjS1o1Q1Z5MnpN?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "中国の風力・太陽光発電設備容量が20億キロワットの大台に到達、新エネルギーで世界の半分を占める BigGo ファイナンス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T03:39+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "e0bc742ca1eb2885",
-   "title": "アルジェリア最大の太陽光発電所：300MWエル・ウェド・フッリアが稼働開始 - ニュースと統計",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3BKS2RwYWdXNS1Hc1U2UnFHWmxNV1hxQkJ4cWNMRVRzanZXZktBNnRPZkdEZzFzanFzSjFCb3FNMUZLbi1RM1hZTmU4Z2xySUt4ZmZUM0hzcWZDbVRXOEVtNEwzVDNVQy16N0ZwRTNBYlczSjhBRVhjZnl5eXVpa2FLY3A4Zlh3cGdINDByRHM?oc=5",
-   "source": "IndexBox",
-   "summary": "アルジェリア最大の太陽光発電所：300MWエル・ウェド・フッリアが稼働開始 - ニュースと統計 IndexBox",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T01:40+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "9810c88ef61edfc7",
-   "title": "産業高度化に太陽光発電の拡大を、ＡＭＲＯ",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4wdWpnVjU0U0tyMDUyQnZfRm1jVDNURF9OVFZNallwMTZQSkR3UXFGek04WlExaGhRbEowSDg5dUt5d1JDZEE?oc=5",
-   "source": "NNAアジア",
-   "summary": "産業高度化に太陽光発電の拡大を、ＡＭＲＯ NNAアジア",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T00:02+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "3e76ccce8ca6bd77",
-   "title": "ＪＴＣ、太陽光発電の設置場所を拡大",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsQjJGTkFTMlFuR3lRZFEyOC14QWFoUDcwdHpVWTBvRDdSNERlRGE2QnNaREl4MXc1R0RHNm1qbDJpekZxVFE?oc=5",
-   "source": "NNAアジア",
-   "summary": "ＪＴＣ、太陽光発電の設置場所を拡大 NNAアジア",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T00:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
   }
