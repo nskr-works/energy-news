@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T15:56+09:00",
+ "updated_at": "2026-12-19T19:15+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,34 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "b3518f65662c9bec",
+   "title": "津波や環境対策示す 白老でメガソーラー計画の会社が住民説明会",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNYkhDSGt5SThXdzdWT3JNRGFsN29yTFJaRWFMWHppYmRYOWd2emE2bUhhYW5LV1pQUUNvNUNkR2NCM0JnaUN5RG11VDhvUDdYcUhJaEl1RmhOZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "津波や環境対策示す 白老でメガソーラー計画の会社が住民説明会 北海道新聞デジタル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-19T18:34+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "fd6ebbabb22eb69a",
+   "title": "ジャパンブランディング、系統用蓄電池の手続き解説ウェビナーを2027年2月上旬に開催",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pcFR0ajFoczVvYUh3UmoxbVhLRHllZlh5V0JUdFFWRmZBLU5aRmthTVhWMFFpdXVNRm1jWVRiY1VqZi15QjAw?oc=5",
+   "source": "Dellows News",
+   "summary": "ジャパンブランディング、系統用蓄電池の手続き解説ウェビナーを2027年2月上旬に開催 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-19T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
   {
    "id": "683d1d94f631d375",
    "title": "太陽光発電用自動再閉路装置の世界市場（2026年～2032年）、市場規模（定格動作電圧：400V以下、定格動作電圧：400～500V、定格動作電圧：500V以上）・分析レポートを発表",
@@ -850,6 +878,20 @@
    "topic": "トラブル・地域"
   },
   {
+   "id": "205c75eb4191b193",
+   "title": "【画像】奈良・平群町メガソーラー訴訟 住民側が『事業者側の上告棄却』訴え「終の棲家と思えるように…」最高裁に反論書面提出",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8ybm50ZzFMUEd6VnFyRWozSC1obUhvLTI2RzRNZWJzWDMxenZVNkdfdFAyWVEza0lvZXp2eUZQOGY3bWhnVVAzUHJIajNNcXFvbU8zY0FpQ2pKUTFlaW5lNDNLelRnYWd5SUFhYW0tV0d1Z19QZDJZMUlIbmQ?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】奈良・平群町メガソーラー訴訟 住民側が『事業者側の上告棄却』訴え「終の棲家と思えるように…」最高裁に反論書面提出 ライブドアニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T09:37+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "トラブル・地域"
+  },
+  {
    "id": "f619334ae905b771",
    "title": "横浜市 市民病院でガラス型ペロブスカイト実証",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT0M4YWZudk5nTWpUWkpxZWFneElUX1JLSXZYTXQ1QUtGd0kxN3F6ODNreGJDVFBha3JzTGZlTWVCRjNwanpIaW9YNFIxOE9QTC01U3czS2NCZG9xdThPTkpHcVc4WkxNUU9nOW5DR181OWdFOEtDR1dGTzg4eXd5Uw?oc=5",
@@ -1413,6 +1455,20 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Jd0JhZWhlbEkzcVpRYUpWX0Y2YW43Q2U5ZzJxNTNuMk1yZlpPOXU5NDFtR1dzWmZOQklfNmVqSDBHeEJrUko0?oc=5",
    "source": "Dellows News",
    "summary": "Shizen Connect、Q.ENESTの系統用蓄電池事業でアグリゲーション基盤に採用 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-17T14:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "c09a1ddc499682c1",
+   "title": "【画像】Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用 1/2",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfLUpldEZuanF2ZlZPT2I2Qmo4cUY4dXBQbUVJQ3pQdEVPR1hxSmVmUnk2RlZuLWI0dUwzRmxQLUZVdS1DTno4X2hyU2YxcU5obk5fblBDX0lOdWp6UUg5N1NqUXhfbmtWUHk0RDA2T2d6THdqcm1z?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】Shizen Connect、Q.ENEST（キューエネス）の系統用蓄電池事業のアグリゲーション基盤に採用 1/2 ライブドアニュース",
    "categories": [
     "storage"
    ],
@@ -43021,63 +43077,6 @@
    "published": "2026-10-28T12:00+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "987c8a2d4ab8f80a",
-   "title": "プレスリリース：グッド・エナジー、中古低圧太陽光発電所の買取契約が前年同期比21.6％増の90件に（PR TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45X1pCeXJ2MUF5S3BFVHJwOHo3Z002VlJSNlVDYlR0Z094OVd1RGwyU0xJU2x6TmhtbF9MSXdRYzJHZVJYbEZsbHNOTE51NUpDd3cyQWE3cXFUS0xXX3dZU2NJZlNaYjFv?oc=5",
-   "source": "毎日新聞",
-   "summary": "プレスリリース：グッド・エナジー、中古低圧太陽光発電所の買取契約が前年同期比21.6％増の90件に（PR TIMES） 毎日新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T11:53+09:00",
-   "via": "Googleニュース「FIT・FIP 太陽光」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "fef7d1a9204d9466",
-   "title": "GCL製ペロブスカイト太陽電池モジュールの量産出荷を開始 企業リリース",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HdjBUcVk0bXpCNENSbFNoc2VWQmdWeDZEeHdlMkxENTlGYVNabzY1djdxaC01QTVqYUkxYmFEMXBqcHZDY0ZxTm9ROXRMRndPVWg0V3hDbXk?oc=5",
-   "source": "日刊工業新聞",
-   "summary": "GCL製ペロブスカイト太陽電池モジュールの量産出荷を開始 企業リリース 日刊工業新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T11:53+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "54afbf31468b0664",
-   "title": "データセンター、太陽光、そして送電網：キー・ミンはマレーシアの次の投資サイクルに接続されている",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckZWck9zaEpaMXNqT2c1YjluQ3lVSTVYU2FORmxsamdTWW91SE1ZSkVRQmg1ZHNtSmxmZnMwUU1QVWdfWmM2bDc1b0E2U3V6TmNKTkNtbjhzX1RIWFBmNUtMY1Fuc05fOXZWelNTV3ZUUWRBYkc1NjVJWnQ1UnFNX1RBZFRPNE16M1lEdk1jdHlweHJtZnFuaXBRWkpLVW9xVnVOVHNkQ1drQQ?oc=5",
-   "source": "Moomoo",
-   "summary": "データセンター、太陽光、そして送電網：キー・ミンはマレーシアの次の投資サイクルに接続されている Moomoo",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T11:47+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "dbc0d7284a9ee3d8",
-   "title": "太陽光発電式障害物表示灯の世界市場（2026年～2032年）、市場規模（低輝度障害物灯、中輝度障害物灯、高輝度障害物灯）・分析レポートを発表 | 株式会社マーケットリサーチセンター",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QQ3Q5ME1GNG9VZUJWN053U0s1SUd3bTN6WUNNVXZFQ1B0cWtTZ3dTMFZyNlAwUVAwc2VOZ1U1eE1BbzNwTmw5T0VvbU9ZMEE?oc=5",
-   "source": "アットプレス",
-   "summary": "太陽光発電式障害物表示灯の世界市場（2026年～2032年）、市場規模（低輝度障害物灯、中輝度障害物灯、高輝度障害物灯）・分析レポートを発表 | 株式会社マーケットリサーチセンター アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-28T11:30+09:00",
-   "via": "@Press（太陽光・蓄電池）",
-   "topic": "市場・企業",
-   "company": "株式会社マーケットリサーチセンター"
   }
  ]
 }
