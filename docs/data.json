@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T19:21+09:00",
+ "updated_at": "2026-12-20T22:41+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -47,6 +47,20 @@
    "published": "2026-12-20T18:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "7c5d931e8880dd22",
+   "title": "【写真】海南太陽光発電事業の金融契約締結式",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sV25oLXFMc0pBZjM3eXp0cmJMQnJrSk5FR09ZQlUwSmxfYWpESE9SWEc3ZWZyaER3SGpBTXFkcW9nNGZDQXZKWkJnYzFzYVBHc2c?oc=5",
+   "source": "매일경제",
+   "summary": "【写真】海南太陽光発電事業の金融契約締結式 매일경제",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-20T17:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "29b7119b70700d02",
@@ -147,6 +161,20 @@
    "published": "2026-12-20T10:32+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "9f475e83053cccd8",
+   "title": "ジャパンブランディング、三木市を例に蓄電池の設置手続き講座を開催へ",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwb3JvOTRNdDk4YTdMZ1JpVUxIdnFhUmtBN0V0NFVrZXl0MkQ1Vk9OcEtoN2g0bTg0TVdIWjEzS3cxSThodjRYNndWUkxIWlpjZUFBcHRURV9SN2xueTBLdUNyUUhxdw?oc=5",
+   "source": "とれまがニュース",
+   "summary": "ジャパンブランディング、三木市を例に蓄電池の設置手続き講座を開催へ とれまがニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-20T10:19+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "5a473e86b62f501e",
@@ -43044,35 +43072,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNnV2SjVhYVJMVXBJVlotZUVIMDhlZUx2UVRkVnJNbkpSdkxIQVlWeW1zRVdMa1k0Z1I5RmRsUDR6bGZwQThzdWp0bHVPTnNiTUs5VFEyUTFzRnFXR042Y19xeXFGYzB3dV9nQlF6X3JqMk9sNlBVWGF5TVh1a0d6bHUyaUNmSENlLXFIczFiWkVlN25pNW9JTzdicmx6c0lxUFM5R3RuaFJJSzFUUWttRDdmZHdEMVRZMEhvQUVkeklGVHlXU1FNNk1mT0U?oc=5",
    "source": "日本経済新聞",
    "summary": "スターシーズ[3083]：販売用不動産（系統用蓄電所の土地及び設備）並びに電力接続権の取得に関するお知らせ 2026年10月28日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-28T16:30+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "3e3e2a1e793acd24",
-   "title": "太陽光発電用シリコンウェハー製造装置の世界市場（2026年～2032年）、市場規模（単結晶シリコン成長炉、結晶シリコンインゴット炉、切断機およびスライサー、その他）・分析...",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KVXlHRFRiU2ZmUHhuUXdZSFB0U2p3TnRxYmo5R002S09jN0JRLUtZX0xJRk11NHhGUW1OX0EzQjNCckxQM2prU1ZjV2dBZVk?oc=5",
-   "source": "アットプレス",
-   "summary": "太陽光発電用シリコンウェハー製造装置の世界市場（2026年～2032年）、市場規模（単結晶シリコン成長炉、結晶シリコンインゴット炉、切断機およびスライサー、その他）・分析... アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-28T16:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "c13474aafc50849a",
-   "title": "スターシーズ(3083) 販売用不動産（系統用蓄電所の土地及び設備）並びに電力接続権の取得に関するお知らせ",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mSVRoaGJqcjhMZ1Zja0N6dG9UX0ZGc3pLWTB5cGZhRFpfVzNLVXRsV1lmX0cxdU5XVERnZ1laY0U1bDFqM0xmNQ?oc=5",
-   "source": "みんかぶ",
-   "summary": "スターシーズ(3083) 販売用不動産（系統用蓄電所の土地及び設備）並びに電力接続権の取得に関するお知らせ みんかぶ",
    "categories": [
     "storage"
    ],
