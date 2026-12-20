@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T08:59+09:00",
+ "updated_at": "2026-12-20T16:03+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,62 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "6ed2b4076371ab1e",
+   "title": "ペロブスカイト太陽電池「国産ヨウ素」の強みは原料費の約6%…中国が製造技術の輸出禁止案、期待先行の“国策テーマ”に突きつけられた現実 (みんかぶマガジン)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMm9FbjBPb1FrdktLcTR3S3ZHWDFzQWYwTGVZNzVVY1ZwRDh1V0t1WjhTcVNwRllaLUlPWnpPbXZmdTZRT0dTR3k4YVk4ZnRaWHNFWC12YV9TdWx5bVdfTWNKM0N1a0ZvT1pWcmJGY2pzbTZDZzQ3dVR0cGxXMEFPYURBYWl0V2ptTlBQa2RR?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "ペロブスカイト太陽電池「国産ヨウ素」の強みは原料費の約6%…中国が製造技術の輸出禁止案、期待先行の“国策テーマ”に突きつけられた現実 (みんかぶマガジン) Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-20T12:10+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "384c5374e982cd1f",
+   "title": "ヨウ素を含む発電層の材料は全体の約6%…「国産原料なら安く作れる」というペロブスカイト太陽電池の誤解",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMSHU5bE5BYW5lay1vRFFvYWgxczliUnpjdG1FLWVXMEowWDE4XzRwUDJFZHU0TUt2bkRZVWlRdkpNcWdTTWRUR3BTUQ?oc=5",
+   "source": "みんかぶ（マガジン）",
+   "summary": "ヨウ素を含む発電層の材料は全体の約6%…「国産原料なら安く作れる」というペロブスカイト太陽電池の誤解 みんかぶ（マガジン）",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-20T12:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "c979e7d06ca9cef0",
+   "title": "発明家、太陽光発電によるビットコインマイニング衛星の米国特許を出願",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fdVNxMG5STGlFZVRWejdNTmhMVmxNeFE4cmhGOFd2cnRKWWZLQ1JBeTB0Ulo4aFlLR1RDMVdzazFRa3FpdHBiLWxLN1ZPZGFfTF9jNzQ2dXJDQXZPZVFsX2ZSa2lrSGdJMXNfMnBxN0dlc1BP?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "発明家、太陽光発電によるビットコインマイニング衛星の米国特許を出願 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-20T11:35+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "海外"
+  },
+  {
+   "id": "4fe247f16cc63fd0",
+   "title": "1枚の読み出し基板にペロブスカイトを3層、カラーフィルター不要のイメージセンサーを試作",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YYm5yc3d2Q1hWdmtQdmxNRklzZ3pwVmNTeG1rQlhhS3F5UThtMXdEdkxKcFVmT3dOR2c1YkxLYXZCYkc0RXFWc3B4NVRBUDM5SzZFeVVEOVp1dUhaQl85NlpvWU1HeEdJV3ZsY1J6SGU?oc=5",
+   "source": "XenoSpectrum",
+   "summary": "1枚の読み出し基板にペロブスカイトを3層、カラーフィルター不要のイメージセンサーを試作 XenoSpectrum",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-20T10:32+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
   {
    "id": "5a473e86b62f501e",
    "title": "太陽光の「発電容量」、目標設置1割強",
@@ -417,10 +473,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-18T18:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
   },
   {
    "id": "4b1b974ba91022af",
@@ -485,6 +542,20 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZXJKZ3B1VG1RVlJyY1JCRUdnc2dralI4LUYwM0d2am1DS1JWemU3V1JVbWlzZGc3TUNyUVQ5UDBGRFFtX3JaMUxYUGR2d0lQNGZpWDVrSVk3VmZFX0NHLVo5RjZzZw?oc=5",
    "source": "読売新聞",
    "summary": "メガソーラー新設「許可制」に…千葉県が全国初、計画から廃棄まで管理・「既存施設は対象外」に「残念」の声も 読売新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T17:03+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "d0e283baed61bdeb",
+   "title": "【画像】メガソーラー新設「許可制」に…千葉県が全国初、計画から廃棄まで管理・「既存施設は対象外」に「残念」の声も",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ESTBXcUhraG1vSnRLcjZCVlEzY3BZNUM1dmpjelRXc3IzRnliUEV0cWtBcGI5TUZNYm1TVUh3a19seGdvSU5paUNNSGVGY1hmQmR3TUZZQUFmVlRCN2xHMGxCTlJ0VjlqS2ZuamcxVDNnNFo0NkxrSjNxeFU?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】メガソーラー新設「許可制」に…千葉県が全国初、計画から廃棄まで管理・「既存施設は対象外」に「残念」の声も ライブドアニュース",
    "categories": [
     "solar"
    ],
@@ -43007,78 +43078,6 @@
    "published": "2026-10-28T15:03+09:00",
    "via": "Googleニュース「FIT・FIP 太陽光」",
    "topic": "政策・制度"
-  },
-  {
-   "id": "d760680a0cf5467d",
-   "title": "【セキュリティー対策】経産省、分散型電源のサイバーセキュリティ対策 JC-STAR★２以上の策定に向け検討準備を進める",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FR3ZFTXVrQlRJbXBiNGM5N1g2c3kyZ25ZdzhUN0FvbW5ySFpvN3dFS0tUb2RUWXk5X05NdnNsU2FNMGYyOXBOa2llVlFSdw?oc=5",
-   "source": "ソーラージャーナル",
-   "summary": "【セキュリティー対策】経産省、分散型電源のサイバーセキュリティ対策 JC-STAR★２以上の策定に向け検討準備を進める ソーラージャーナル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T14:54+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "2934deca44dc0ab8",
-   "title": "次世代太陽電池を搭載した自動販売機の実証実験を完了 約４５％の省エネルギー・ＧＨＧ排出量削減効果を確認",
-   "link": "https://prtimes.jp/main/html/rd/p/000001644.000042435.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[サントリーホールディングス株式会社] サントリーホールディングス（株）と（株）ＰＸＰ（以下「ＰＸＰ社」）は、２０２５年７月から約１年間、相模原市立相模原麻溝公園において実施した、次世代太陽電池「カルコパイライト太陽電池」を搭載した自動...",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-28T14:53+09:00",
-   "company": "サントリーホールディングス株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "c56bae945b5d7407",
-   "title": "大気シミュレーションチャンバーの世界市場（2026年～2032年）、市場規模（温度試験室、湿度試験室、圧力試験室、化学試験室、太陽光試験室、その他）・分析レポートを発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43QVp5X3pNSVpwQ1FzSGJfWmRkWkp2MGlXSzRRWm50aUIyTWlfWFJzVjJ4SnhFeVhtR253OVR0R1JENE1ldjJFLUxRVndsczQ?oc=5",
-   "source": "アットプレス",
-   "summary": "大気シミュレーションチャンバーの世界市場（2026年～2032年）、市場規模（温度試験室、湿度試験室、圧力試験室、化学試験室、太陽光試験室、その他）・分析レポートを発表 アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-28T14:00+09:00",
-   "via": "@Press（太陽光・蓄電池）",
-   "topic": "市場・企業",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "8899e244c1167337",
-   "title": "リミックスポイント、鳥取の蓄電所が需給調整市場参入、5か所目 | マーケット速報 | 企業情報FISCO",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40Mmh4LWV3TTdoMjBLczlNNlZzX3ZONy0xamlBRUZyVFd4US1xcG1UaVdTcGNqZkZudzhvOWo1dm4xc2ZpckRUeWdqV05HUUVaZUhsb0F4cUxseXpZX2FMd2h6bXRqTkVHczBTVTV3WUN1NkdsVElBeWFTbw?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "リミックスポイント、鳥取の蓄電所が需給調整市場参入、5か所目 | マーケット速報 | 企業情報FISCO 投資情報のフィスコ",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-28T13:40+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "cca2efccd2e9161e",
-   "title": "福岡・朝倉市のLPガス販売・太陽光発電会社が破産開始決定 負債約5600万円",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjc0tuTVpTUVdaSkdVLUNRV3VyZ2k1MEppcXllUHRWMWlmUnVVQ195RTZrVG1VNzJ5ejBka3dTVEs1QkRNTFlaZTBfZFB0MVVkRUpLUUx3?oc=5",
-   "source": "西日本新聞me",
-   "summary": "福岡・朝倉市のLPガス販売・太陽光発電会社が破産開始決定 負債約5600万円 西日本新聞me",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T13:36+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
   }
  ]
 }
