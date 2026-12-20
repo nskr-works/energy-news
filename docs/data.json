@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:03+09:00",
+ "updated_at": "2026-12-20T19:21+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,65 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "2b5edd95810534e2",
+   "title": "系統用蓄電池の資金調達はどう組まれているのか――20年保証型・市場勝負型・ポートフォリオ型を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tUms2X1A4QUY4R3FJa2RiZ3RwNDhmelZkMF82LURGREIycnExdVFabnZRM2hwM0h4RmFHazVMNDdiVHZxWUtRQ1B5VmhnNUlkRHU5WEhua2Q2ODg4RF9uS0NZWF9tQkRNd3Fr?oc=5",
+   "source": "PR TIMES",
+   "summary": "系統用蓄電池の資金調達はどう組まれているのか――20年保証型・市場勝負型・ポートフォリオ型を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-20T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "199c6f34e3d0fa4f",
+   "title": "系統用蓄電池の資金調達を解説するウェビナー、2027年2月上旬に開催",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9SaDJYWHo5czZpYmhHc0pQZTBWbk9UWlh0V3ZQZlBWV2trY0x3a0lWclJBY25taHl5dV9PR2xnYXFNdzhyeTBn?oc=5",
+   "source": "Dellows News",
+   "summary": "系統用蓄電池の資金調達を解説するウェビナー、2027年2月上旬に開催 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-20T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "29b7119b70700d02",
+   "title": "グリーンアンモニア燃料の世界市場（2026年～2032年）、市場規模（風力発電からグリーンアンモニア、太陽光発電からグリーンアンモニア）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lQUxPdE5HeXdkZ3AwN0xpazJmNklQeVJuR2g2SGVQSUdSbzg0blRiVzYyZi00N1FTZXlMQnMtN1pxcUpOSk9ZVm56YV8yUEE?oc=5",
+   "source": "アットプレス",
+   "summary": "グリーンアンモニア燃料の世界市場（2026年～2032年）、市場規模（風力発電からグリーンアンモニア、太陽光発電からグリーンアンモニア）・分析レポートを発表 アットプレス",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-20T17:00+09:00",
+   "via": "@Press（太陽光・蓄電池）",
+   "topic": "市場・企業",
+   "company": "株式会社マーケットリサーチセンター"
+  },
+  {
+   "id": "aba0a5d9edfd7152",
+   "title": "系統に繋がっても終わらない自治体ごとの手続きの壁――兵庫県三木市の案内を読み解くウェビナーを開催",
+   "link": "https://prtimes.jp/main/html/rd/p/000000314.000181124.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-20T16:10+09:00",
+   "company": "ジャパンブランディング株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "storage_topic": "その他"
+  },
   {
    "id": "6ed2b4076371ab1e",
    "title": "ペロブスカイト太陽電池「国産ヨウ素」の強みは原料費の約6%…中国が製造技術の輸出禁止案、期待先行の“国策テーマ”に突きつけられた現実 (みんかぶマガジン)",
@@ -60,6 +119,20 @@
    "published": "2026-12-20T11:35+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "海外"
+  },
+  {
+   "id": "4950f7109cbed0c0",
+   "title": "ウリィ銀行、韓国最大級の太陽光事業に5800億ウォン融資",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0RlLWM0aWhsa29yN3lEVk1Hd0x6UTIxa1BBNldxaEdDVmhGb0NhM2hIZ1prLS1BRm12TU5LQkk4VEpjXy1yRi1yd28ydFBMeUlOSDNpRjdBVHZMTVl6dlY3S0ZPQ1gxTVozSjBjN2ZSMFJWSkdzSG5JRFJZVk9EMdIBlAFBVV95cUxNTnBzdGNlbmpydTkxXzl1bDctcFhIS09LYktIOGEyRGtwOFh3a2p4QzdvQVZ2OUQ1YnBPdmwxb1pPUnZMbjZBa2RvTEhiM25SVm9uLUhtY3VUYmM3eEdRLUw4NmtNdzg1dWoxN0toTnhmTTE4VVhQbHZiNVZFQzBTYUh1dmlHcTlOYm10S2NDOXNhNDFh?oc=5",
+   "source": "Chosunbiz",
+   "summary": "ウリィ銀行、韓国最大級の太陽光事業に5800億ウォン融資 Chosunbiz",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-20T11:10+09:00",
+   "via": "Googleニュース「営農型太陽光」",
+   "topic": "その他"
   },
   {
    "id": "4fe247f16cc63fd0",
@@ -43007,77 +43080,6 @@
    "published": "2026-10-28T16:30+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "999099b89a28ac89",
-   "title": "【メガ発調べ】中古太陽光発電所の査定依頼が前年同期比38％増、1～9月として過去最多に 「個人保有×低圧×連系5～8年",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVajhPLW50VUdrTmZwLUx4UHJ3bjVSbENwUHlSd18tTXJaaWF6RkROcndOSFlaNFpZQUJLdXlaZGFwVFhUaEpTVmhCUkRLN01nUXVoU0pLTWM5aXdQT2RKTlB5R2RUeFNNYnkzWDY2Qk1mYjQtNjBKMDZTOA?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "【メガ発調べ】中古太陽光発電所の査定依頼が前年同期比38％増、1～9月として過去最多に 「個人保有×低圧×連系5～8年 ニコニコニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T16:15+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "b307d7a8bdc02834",
-   "title": "【JPIセミナー】「系統用蓄電池の設置・運用における契約実務とリスク対応 ～プロジェクトファイナンス・匿名組合出資による資金調達まで～」11月26日(木)開催",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01dThEeG9BTS02ZHllOVpwOFlFaEtHSDVMRnJ0M3N2cGt6U0dOVUd6YXpfSm5qQU9ZYVgtNUd1Y3pjRkw1M3ptZnZUeF94WU9veUI2VGt0RWFMc1UtT3JldUdJVzFrTklGd3c?oc=5",
-   "source": "PR TIMES",
-   "summary": "【JPIセミナー】「系統用蓄電池の設置・運用における契約実務とリスク対応 ～プロジェクトファイナンス・匿名組合出資による資金調達まで～」11月26日(木)開催 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-28T16:10+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "company": "株式会社日本計画研究所",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "503798c441a41212",
-   "title": "怪しいメガソーラーに19億円の税金を棒に振る自治体――交付税カットで一度破綻させ危機感を持たせるべきではないか？",
-   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPLXdCX3Y1a2xvbkt5Qm9CRmh1UlFSZVV3SW5aVWRUSWI1Z0FTcTJZYXlMdVREeE5yZ0wzdE9DQXM4UU9UTzF4SmkyNU9ySmo4YkxOTlpTOW9NbDhobzZSRkJRR3EtVkdRc3M3N0xaeVNuYk1mX3NjcDZ6WkthUnB0R3VEN1lILWhJTHVtVUwzT0ZMdnY4UGc2d2E1enRzeE5LZm5keW9qVzBUQjZhZ05INm5TT0Q4SUQxTnN1ZXlyajk0c2Q5UGhrRjNmdGY2T1VoanpLVEs3Vk5NcmRrdW5PdHVVaGNKS1poWUVuYUZsZC10ajNPSG16SFRWWXJfQzdBbzVYelFkdW5obnlWUGlMUXg2Q3luYzAwQVNtX20yWGZaRGtVLTF2M3BIWjlTazM1ZHRrOXd6WkRDRWVTSDZWMzZkLV9VdnRUa0pjUHhDRGtsaEVZYUhOdWpZaHdTMUHSAeQCQVVfeXFMTzRtU2FQQmZXdjlIRnJTVjFjYU9oTWJocjBQcDZZdkY0ajJTWFFCRXgtYmpFbUVFT05uZjVsWWFSZFRpSTdZM1d0T2o4SDBEal9uNnNtVmFzdm5PRy1VU3o2ZWotc09VRWduNmJBMUF4T3ZTd2FHMHUyRWg1NXB6V2JueS10bTFkRHZ2R2MxZjF0c2tHdVdJMkNzVDdyTnNkLWdtbXVLSmM2VTdHUlRUYmgzcGNBODRCa1dXbGd1ckxrSkhfRndsZ1g2UG5MZ01BMjBVekpKRXNad0R5UU9BclFINU9YVnJKa0xhZThsMFJNSTVRYVBvQTB4MW84SncwbGpGcUNsbEc3Nm9seGFUVms0dC1wcDAtUnFVbkhmRTlLbU1WLXQ0NXlCQWJXV2pPQlZXQjRZazVfQlEtZUxLVWc5cURJdEowTnJRT1BtakRFamlVSVozOHZTLTNBclJxMXU3QlY?oc=5",
-   "source": "浜田聡",
-   "summary": "怪しいメガソーラーに19億円の税金を棒に振る自治体――交付税カットで一度破綻させ危機感を持たせるべきではないか？ 浜田聡",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T16:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "266e7bf9812dfa04",
-   "title": "リコー、インクジェット技術を活用したペロブスカイト太陽電池を量産へ",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OVS0tczVHTGFGbml4cHotR043MjRFQ250bTY2bGNWaF9SbnFUSWhFR3pZSV9uZWRxbWxrbHJuelJkSW9TbkliaUxDYUw4Yll1RU1hU3N3NFJNRl9nWkE?oc=5",
-   "source": "OPTRONICS ONLINE",
-   "summary": "リコー、インクジェット技術を活用したペロブスカイト太陽電池を量産へ OPTRONICS ONLINE",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T15:33+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "ed8b800860e4bba4",
-   "title": "想定利回り14.5%・FIT単価24円の太陽光発電所（残存11.8年）",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14WFZuRHVVeTVkUEM1TEFwRTV1LU96ODdpYUdCbHg3c3hqVHdqZlI5QTN0aXJnb1FoV2dpSE0ya0pKaWYzTVJNcHExRQ?oc=5",
-   "source": "BATONZ",
-   "summary": "想定利回り14.5%・FIT単価24円の太陽光発電所（残存11.8年） BATONZ",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-28T15:03+09:00",
-   "via": "Googleニュース「FIT・FIP 太陽光」",
-   "topic": "政策・制度"
   }
  ]
 }
