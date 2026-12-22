@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:59+09:00",
+ "updated_at": "2026-12-23T00:16+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,48 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "2bdc7d7c271c2810",
+   "title": "台中ＭＲＴ、デポの太陽光発電４期が完成へ",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0ckNGZTJFZW9iZl9BZDM3OXA4WXhONG1CZFo2d1hqTXdWUUROVWRTM1ZDd3N5RVM3c3BvelRPdXhvaEhxdnc?oc=5",
+   "source": "NNAアジア",
+   "summary": "台中ＭＲＴ、デポの太陽光発電４期が完成へ NNAアジア",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-23T00:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "352887ea60aa7dfc",
+   "title": "平群町メガソーラーめぐり 住民団体が安全対策指導求め要望（奈良テレビ放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tV2dRYlpMOUZvV2VrTXdMQnFNbFlVQjRLbzZsVXBkY25EMnhMY1ZhLXVMQW56UWpDX1dMd1JCTTJ1cG8wQ3RSblJ4dmQtbFBIdnJfSzhNaUlVaWNsSG0tTTR4UXNfaDZabkM2dGNDaVdqMWxKLVRqeDhualVjTmM?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "平群町メガソーラーめぐり 住民団体が安全対策指導求め要望（奈良テレビ放送） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T21:54+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "e80f822399017598",
+   "title": "【注意喚起】太陽電池発電所で発生する氷雪による事故についての注意喚起",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRE9IU2o2Rjdvd0VIUzRtcW1CRENBckhJbmNhWmJJMmhWM29XbGgyYnpydHB1cUZjVGhnSlpOQ2dmUkxEQnZheVNRbExQeGlEcXFQenFPMncyd0k3dlI1MXR6V0lXQWxfaVNuQTVtcHk1RWwtb3JINm42Ni0yVHUzLTV5MTJFZk1tRFByLTNPVXVIamRKWHNtdnZoR1RUNnhrdlE?oc=5",
+   "source": "経済産業省",
+   "summary": "【注意喚起】太陽電池発電所で発生する氷雪による事故についての注意喚起 経済産業省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-22T20:57+09:00",
+   "via": "経済産業省（Googleニュース経由）",
+   "topic": "トラブル・地域"
+  },
   {
    "id": "f239c4718927067b",
    "title": "CATL製リチウムイオン電池セルが電池工業会の消防認定（型式認定）を取得 BITEXが認定取得を推進し、日本の蓄電池設備メーカーへ販売",
@@ -257,6 +299,20 @@
    "type": "news",
    "published": "2026-12-22T14:00+09:00",
    "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "4cb5d7b5060f2a57",
+   "title": "蓄電所（系統用蓄電池）の売り案件、東京エリア64件の県ごとの内訳 埼玉県が29件で最も多く、栃木県・群馬県が続く 売買の一覧を当社が集計",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pbVBQLUE3R2QzY3NkOVplamdYZlR6RHloYlhDNzRUUmUtYWxFY1B1RTVjYm5RUkRiUnZMaU9oMWpCZkNKRzd1RElrWTJ6M0hzLXRHQTBfbC1NQmJ0UVBHUEV2cWNCemVtMEJISG1QcWR5MFRiZWVlZDBsV2g?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "蓄電所（系統用蓄電池）の売り案件、東京エリア64件の県ごとの内訳 埼玉県が29件で最も多く、栃木県・群馬県が続く 売買の一覧を当社が集計 ライブドアニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-22T14:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
   },
   {
@@ -587,6 +643,20 @@
    "published": "2026-12-22T09:36+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "f5117ca33e1614a5",
+   "title": "メガソーラー新設が許可制に！千葉県が全国初の条例、2027年10月から何が変わる？",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wVy1pQWRxeXBOcGFRTXE3d3RXN1hOSFNYV2hxeHJ3ZUFPQTdxWDB5bUluY1pzaktIQko1cTgxMDQ4TGE4UE9Kd2w5TkUxc1RUTzBJWG14TVdLbVJNSzMxaUUwWnJvNktPSGhLTFN4NThDVTF0NGs0QQ?oc=5",
+   "source": "セレクトラ",
+   "summary": "メガソーラー新設が許可制に！千葉県が全国初の条例、2027年10月から何が変わる？ セレクトラ",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T09:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "政策・制度"
   },
   {
    "id": "33a4563e9e64db22",
@@ -1365,6 +1435,20 @@
    "published": "2026-12-21T11:42+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
+  },
+  {
+   "id": "7491798ccf73e3c4",
+   "title": "系統用蓄電所ビジネスの勢い衰えず。向かい風も強気姿勢の背景 (ニュースイッチ)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeWIxRF9QRTI2V0JkdE15ZWw1ZWtsQ0FPeENXbHY1Z0NIY0l4VjdfRENUbDBraEhMWWtlTWJVTUpTaGNKUmRlUUhaQXp4aUotblFsMk41V0Zuck8wb1lSWWY0ckJObVowWGxfUDVreU42c1p0OHpjeG9LRUcybWRJLTdmR1ZFOXJpTXEzRG13?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "系統用蓄電所ビジネスの勢い衰えず。向かい風も強気姿勢の背景 (ニュースイッチ) Yahoo!ニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-21T11:23+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "caf8a76cf48f539b",
@@ -2155,6 +2239,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "bb1d6042e6ffb956",
+   "title": "HSBC、ドイツの太陽光発電所 joint venture についてEUの承認を取得",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGtkN0g5RG5vclYtUjdBY2tCYVd2Q0FBX1VXWVl6YlFfbWlaQjVDUEswY1oxRk85WE1zTDJ5TWRvNFZMakQzNWJJczJaejdUc29zZ3p6azZreVFkaUlPejdXMVdhNXVTeEhCbFoyMURqa0Zha190eGxMbWs2cFQ2Ti1DWjlZUWswU0hoUHJqRkNZQ0ppejdCUFdMVVdIVnlRak81SnRBTQ?oc=5",
+   "source": "Moomoo",
+   "summary": "HSBC、ドイツの太陽光発電所 joint venture についてEUの承認を取得 Moomoo",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T23:11+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
+  },
+  {
    "id": "55b85a054b59b267",
    "title": "中央環境審議会循環型社会部会太陽光発電設備リサイクル制度小委員会・産業構造審議会イノベーション・環境分科会資源循環経済小委員会太陽光発電設備リサイクルワーキング グループ 合同会議（第12回）の開催について",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IcERGN1hXU0hhXy1kMWd0QWo1SHlOaVg2WWJWNklmVURWMUZ2RGFkSVZqMFhVcll1bDU2d2V2RlBacjNWempRdENrVXFTN2J3dTVGT0Nzeng4Mms?oc=5",
@@ -2738,6 +2836,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "5a9c4c24e0d4e7b4",
+   "title": "太陽光封止材の中国向け需給が主要因…三井化学、自動車関連の29年3月期利益目標下げ",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9TTFRMMFhVLWhGaTJMcERiMkNXaVY5d0JKMmVaRTZqVDM4Nk5IWXlqazZ1M1hWNkl1LVg2NEoxQm53UQ?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "summary": "太陽光封止材の中国向け需給が主要因…三井化学、自動車関連の29年3月期利益目標下げ ニュースイッチ by 日刊工業新聞社",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T12:02+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "476d3dc2e1c1c474",
    "title": "この石油化学大手は、コスト削減のため、太陽光発電を利用した独自の浮桟橋を製造している。",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSFAzUFFjTVNBU0poU1dSNm5yZUNncEU3UGl1MTNGZnJ2dUQzNEw1VDFTQngtdTZOV1F3MEZSWm5YeFdjWEhoUm1QU3NUUHFkZXN3azFlUjlnUEhZM2RjanBFQ1duQmRtaDBoMnl3Vmo0UDVyYVZnV2tRMjF3Zzd2OG9IaE1LSXE2aEE?oc=5",
@@ -2757,6 +2869,20 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YXpyM19lbFZXMndlaGh6S1k1YXR0U2RTS0JEd3htWjNqblRhZHZWOFRqU3c4VF9saTZic051ZTh5elNpOEgtNURyQUxjcmU5eUdxaUNiZlh5aDg?oc=5",
    "source": "共同通信PRワイヤー",
    "summary": "太陽電池発電所での氷雪事故 共同通信PRワイヤー",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-18T11:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "82dde708fabe9f3e",
+   "title": "太陽電池発電所での氷雪事故 独立行政法人製品評価技術基盤機構 | 上毛新聞電子版｜群馬県のニュース・スポーツ情報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OVGVVSHJlZ2FCLXNjRF84LXNWU2I5cmRNNm9ueXhmc1VCMEs0SUw5cm9PZnY3Y0lyYm1kbURsRUl1YllWN3hENU9FZVVMLUZ0U1ljQVY5akIzQQ?oc=5",
+   "source": "上毛新聞電子版",
+   "summary": "太陽電池発電所での氷雪事故 独立行政法人製品評価技術基盤機構 | 上毛新聞電子版｜群馬県のニュース・スポーツ情報 上毛新聞電子版",
    "categories": [
     "solar"
    ],
@@ -3493,6 +3619,20 @@
    "via": "PR TIMES（太陽光）",
    "topic": "トラブル・地域",
    "company": "YKK AP株式会社"
+  },
+  {
+   "id": "81a00f09906447ec",
+   "title": "中国A株、朝高後に上げ幅縮小：サイバーセキュリティー・民生用電子機器がストップ高続出、太陽光発電の軟調が指数の重しに",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZQ3RLazNkMnJReHdJVnBvVlJnSXRzczhEWUp1RlVJbGtqV2hrcEtEU2lMR1N4M1laZF9kS1ZCY1lWRjBsZk5aNzlOMWhuNnFmYWlCMVIxRUZqQWpJYlp1dG1FZGs5Nm5sUjhWOTd6TWxNTDg1?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "中国A株、朝高後に上げ幅縮小：サイバーセキュリティー・民生用電子機器がストップ高続出、太陽光発電の軟調が指数の重しに BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-17T14:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
   },
   {
    "id": "e9c35acbc21e3a2b",
@@ -4502,6 +4642,20 @@
    "via": "PR TIMES（太陽光）",
    "topic": "政策・制度",
    "company": "ＭＷＣＣ株式会社"
+  },
+  {
+   "id": "ba8ced4f0e030872",
+   "title": "Korea Western Power、EDFとオマーン1GW太陽光・ESS受注へ共同戦線",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0MmhxMFNyb2xKdFdGSTI4VVJBa1Ixd2liRGNaSG9Xbm5GLWhzd0RSeUc1cDVzWHBsU2hUMGY1TlBaeWJwWjdBQmVmc2hOOW1heE13WnJvRFc5NWJrRHZ5UkxqajVMRGpzRUpCeWZ0TGk2ZTZG?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "Korea Western Power、EDFとオマーン1GW太陽光・ESS受注へ共同戦線 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-16T15:29+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
   },
   {
    "id": "5b40d8fdc7c43187",
@@ -42897,160 +43051,6 @@
    "published": "2026-10-30T12:48+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "7017af2cc36028cf",
-   "title": "グリッド Research Memo（7）：AI事業の領域拡大と特別高圧蓄電所への展開で成長加速（1）",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxX3dYMGxaUGtKTk5mSnNRNWFDU2pEVDJuakFTMWdzUmRrQ3ZSU1lQa25Vb2wxQkZfNUlnVjJxWlU3N296OVRISQ?oc=5",
-   "source": "みんかぶ",
-   "summary": "グリッド Research Memo（7）：AI事業の領域拡大と特別高圧蓄電所への展開で成長加速（1） みんかぶ",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:47+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "3dc78e3ce9d02f71",
-   "title": "グリッド Research Memo（5）：2026年6月期は蓄電所開発の本格化により大幅増収を達成",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdUtzVU9ZQ3pCTFVsQ09veVg1aC1KaUtFTkd2aVA3dFcxd1p3eFJIbU9JMDA3SDVVVEY2b3lGNTg0SlF3REV6ZU9JWVd0X0N5cG92SjEydUJqU1p2V3pUbkdBWU9aQTlzZnFXVmYxOHlrX0h6eXRNcG01c1UzNk9VYUFHQUxHeXFsQlZjX1MxRUVnUnJfU1ZQbElZN21kNEV4R0E4cjBtWnZOeE8tdnV1cHE3QWUxVmZfdktkUkZpQjNaMVJGX0RUTjk3eFhibTBPb0QxMGNpbkE2VzB10gGMAUFVX3lxTFBHT3BqTFZHSVgyT1M2N1JOS1UyeE9YQThiYmROSFFobENvREIxclJ3S2ltQXd5UmlUWlFCbHBmWDQ5VXFaRjh4cVZLWl9jM1BhWExZbzg1X05IOElpVFhtNzY0Z3E5alpudWpKamVGZmlaTS02Zm9zaEhzSWE5UjBrQnNTMENfSnVOOGh4?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "グリッド Research Memo（5）：2026年6月期は蓄電所開発の本格化により大幅増収を達成 ｄメニューニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:45+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "e3983399a19c12c1",
-   "title": "グリッド Research Memo（3）：計画最適化AIと蓄電所開発の2事業を展開",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMEZzc3NlbDRCRGR6UVJtdjNZM0hTeXAwb1VKNjNjODlOT0xXWDhaUE5sbEFjTk1CNldNU0hLcTFXTTEyVDBGM3A4WXpuSXN6RTFnVUs4M2hyU3ljb3lOZlh2UHZoZUhXVnNRWm8yekp3R3M0WGpQWXZJQW9IUzF4TWp0RFFJR0JpOFhBNkdNVXJCRXlSTDJXZVVJblpsOWVrWS10U05nd0VscWFNMS1UOW5rNHZQdzE2OUlJdXlIbkh2RXFfRHFWMmZxSXBaTkZVOG1rdDZHeTJkUXBnOVHSAYwBQVVfeXFMUHlMMmJBUlVMT1gzbDRnSERRSFpyNWVmdlNnNHhxYURNeklkc01GY2d5cXdEcTlvald5SHlRMy1EWmhQNWZNXzVrdWtrNGhkbEJwSU1IbnhrZjFYT2Q3YXNnSGhRQ0FrbmlSQmVUbWN3STR5TjZlNUlLRzNJRzlSekNwU1o5SFlYdDNLVko?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "グリッド Research Memo（3）：計画最適化AIと蓄電所開発の2事業を展開 ｄメニューニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:43+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "3c1d9cefd812edd3",
-   "title": "太陽光発電所 三重県津庁舎で運用 11月2日から 県有施設3カ所目、最大規模：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wVUdRVXhNbVllSkJsUmdveVVFMmdhMV9xN2hxREFLbDVNLUVhOHpYeWVmcGdHeW5pY2RqWGEtaGNfRUkzWTFrUmFZV2wxWDE3SWtuQm9OSjFvLUMzU3ZN?oc=5",
-   "source": "中日BIZナビ",
-   "summary": "太陽光発電所 三重県津庁舎で運用 11月2日から 県有施設3カ所目、最大規模：ニュース 中日BIZナビ",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:34+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "961bf20ccb21718c",
-   "title": "栃木県栃木市における系統用蓄電所 完工・引渡のお知らせ 投稿日時： 2026/10/30 12:31[適時開示]",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZakxzNmZ5TThCWnV5MzhsaXBQckhaNXhCOVViLS1OYTNUOExzV3h6WTFzVzFBRlAyVXA2M1FRN18wR1RMX2c?oc=5",
-   "source": "みんかぶ",
-   "summary": "栃木県栃木市における系統用蓄電所 完工・引渡のお知らせ 投稿日時： 2026/10/30 12:31[適時開示] みんかぶ",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:31+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "cdccb89cdb57c549",
-   "title": "グリーンエナジー＆カンパニー[1436]：栃木県栃木市における系統用蓄電所 完工・引渡のお知らせ 2026年10月30日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WSHhIU2VWZGlubzRReG90Vmo3dWstY00yWXZoYnpvb0FBSnA5TmxZMzlNNFZFcDZtLWdUWG5BVXZUczQxWmZFTFZnNkRNTXUxaWZwT3E5LWtkUjZfVW9rUUJsZUxZMnZhaXc?oc=5",
-   "source": "日本経済新聞",
-   "summary": "グリーンエナジー＆カンパニー[1436]：栃木県栃木市における系統用蓄電所 完工・引渡のお知らせ 2026年10月30日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:31+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "37211d02faf01eac",
-   "title": "グリーンエナジー＆カンパニー[1436]：系統用蓄電所システムの工事受注に関するお知らせ 2026年10月30日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNbVBwOXpuYkF0MVdxeTBzMzRvV3lpbFNoZy1yS2lPVTNyM1VOMHpaZm5jbmI5UXUzMTZfRWRVWVdDVmNmYnQtVDZFQTVZMDZ4dTRIRElEM0lXeko3RW5PNVYxQmJwV1VZY3c?oc=5",
-   "source": "日本経済新聞",
-   "summary": "グリーンエナジー＆カンパニー[1436]：系統用蓄電所システムの工事受注に関するお知らせ 2026年10月30日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:30+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "dfd7de17d1779308",
-   "title": "系統用蓄電所システムの工事受注に関するお知らせ 投稿日時： 2026/10/30 12:30[適時開示]",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SNW5MU0ItWjJBVjlBSk1tZTZIQ2dUcmhYbXkxTU9nODNHSmFqRzB0S002SUZtbG5PcjVWbnpKbnFzN3FwWGc?oc=5",
-   "source": "みんかぶ",
-   "summary": "系統用蓄電所システムの工事受注に関するお知らせ 投稿日時： 2026/10/30 12:30[適時開示] みんかぶ",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:30+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "fce98bf4ace8f00e",
-   "title": "知っておきたい台湾の太陽光発電の”今”｜Energy Taiwan & Net-Zero Taiwan2026 要注目企業レポート",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WTjFPZTJuUTJqM3BzT3VXRzJlR3RUMHFSVDUyRGR6c29hT0dpMmZhZDFqYi1GYm13TDhvRy1aN1RGM2FoRUpBR3VDZw?oc=5",
-   "source": "ソーラージャーナル",
-   "summary": "知っておきたい台湾の太陽光発電の”今”｜Energy Taiwan & Net-Zero Taiwan2026 要注目企業レポート ソーラージャーナル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:04+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "579d19a79710588d",
-   "title": "地球上の発電所が不要になるかも？平均年齢18歳のスタートアップZero Industriesが太陽光発電×レーザー送電サービスの開発を進める（スマートモビリティJP）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKZXI3OGkwT1NEdDFxY0YzMTBkeElEVDVEMUJkYlBGRDdDMjdiOHJPNjRkMmdxYUdLSzY3RG9jNUhRV0R4eEsyemlESkFoZE1WQkpORFVydXR3S3pHcHhfbTd5clBxMUtRMUVFaTd3UkVuS3RMLUk3VXBkdm5oRWM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "地球上の発電所が不要になるかも？平均年齢18歳のスタートアップZero Industriesが太陽光発電×レーザー送電サービスの開発を進める（スマートモビリティJP） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:03+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "65f0f3aed1af6eea",
-   "title": "リコー・長州産業…ペロブスカイト太陽電池量産へ、経産省が補助金で後押し",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UMldldDEwOGNORXoxakJ2anFqNjI2T2JydEMxbEh4VnhGaE9tRDJ3dnhvQmJxUkxoN0JYNEt4RGlLZw?oc=5",
-   "source": "ニュースイッチ by 日刊工業新聞社",
-   "summary": "リコー・長州産業…ペロブスカイト太陽電池量産へ、経産省が補助金で後押し ニュースイッチ by 日刊工業新聞社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
   }
  ]
 }
