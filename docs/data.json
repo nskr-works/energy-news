@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:55+09:00",
+ "updated_at": "2026-12-22T20:59+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,77 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "f239c4718927067b",
+   "title": "CATL製リチウムイオン電池セルが電池工業会の消防認定（型式認定）を取得 BITEXが認定取得を推進し、日本の蓄電池設備メーカーへ販売",
+   "link": "https://prtimes.jp/main/html/rd/p/000000079.000138752.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[BITEX REAL ESTATE BROKERAGE L.L.C] [画像1: https://prcdn.freetls.fastly.net/release_image/138752/79/138752-79-2c1e492f59733fe00e4b00e21c60e5d0-1200x630.png?width=536&quality=85%2C75&format=jpeg&auto=we",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-22T20:10+09:00",
+   "company": "BITEX REAL ESTATE BROKERAGE L.L.C",
+   "via": "PR TIMES 新着（直接）",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "46abaa771c74645d",
+   "title": "太陽光発電施設の設置に関する条例案、市議会が否決…「規制緩すぎる」住民説明会の義務化求めるも・他市は設置を許可制に",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NbGVwVXR1cHp2cGp2bFBrREFfckFUNW1talIxUTRUdFYzcW54WXFGUXdDd2pZUEpoNUJaUE1DaXJvcnp6UTN6UFAzNkowdkVQczh2bUlEdkpJUEExeWtYT2Y5dk91NDBuUjRTVDZ4M2otTHl6VGx0N3Rxakp2SkE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "太陽光発電施設の設置に関する条例案、市議会が否決…「規制緩すぎる」住民説明会の義務化求めるも・他市は設置を許可制に Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T19:14+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "トラブル・地域"
+  },
+  {
+   "id": "d4f2859915e802b0",
+   "title": "農作物を育てながら発電 仙台市の農業法人が営農型太陽光発電を稼働 障がい者の賃金向上へつなげる（仙台放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SQldCSDdZT3RtN0lXUmZZZzY1eEVPalhvc2xONXIxNHNmYWdrOW9xLUMzdWRpcDR3UVB3UjZLaUJESzVXNTlXWlFsN0otdHplcUswTURZalBIdHhCd1JPQy1yZDQtdEh6VGg5TUpiYkdYZzZKVE1GU1diem9vQjg?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "農作物を育てながら発電 仙台市の農業法人が営農型太陽光発電を稼働 障がい者の賃金向上へつなげる（仙台放送） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T19:10+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "営農型"
+  },
+  {
+   "id": "c1492bcdaf766c99",
+   "title": "蓄電池産業を支える人材をどう育てるのか――経済産業省が設立した「BATON」を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IMXE2eEpOaXhfNnJjb2lpc1EtTUtrQ3hZdjE2WlY3aGZwSGxqWmczT2YwM3pNT09SanJQWnlqcGJrQk5SVUtzNzFFam1WR0V0b0paMlRQa2dGV0d1NkJWaUUwNW5hREJPZGdRVXhSYXRVdw?oc=5",
+   "source": "Infoseek",
+   "summary": "蓄電池産業を支える人材をどう育てるのか――経済産業省が設立した「BATON」を読み解くウェビナーを開催 Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-22T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "8d71138c87b27a20",
+   "title": "住友商事、住宅に太陽光を無償設置 屋根で適地不足を解消",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IYzc3RjYycmo4Yk9DU3pEUE9TSEFiNmhyU0NQeE8ybTVQbjBqclZxaW1YRzVXMHl2MVpiYUpuSUYxaURfVnB5WTNDWUFfSkxTM0dfdS1zX0kxM0dEblQzbm9YRDUyMktSYnkyaA?oc=5",
+   "source": "日本経済新聞",
+   "summary": "住友商事、住宅に太陽光を無償設置 屋根で適地不足を解消 日本経済新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T17:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
   {
    "id": "fb070b5fb8d200db",
    "title": "環境フレンドリーホールディングス[3777]：（開示事項の経過）韓国太陽光発電事業に係る特別目的会社の株式譲渡（連結子会社の異動） 及び戦略的業務提携の解消に関するお知らせ 2026年12月22日(適時開示) ：日経会社情報DIGITAL",
@@ -261,11 +332,39 @@
    "topic": "次世代技術"
   },
   {
+   "id": "c5acb17a8cbe53c5",
+   "title": "国内外8団体、日本政府に再エネ導入拡大を求める共同声明",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwVHZZZTBLaVZpRldfOGpTS1dxeEZXNXhhYWtzYUlLbUlvcnctcWVmaHFzTmhxYndlaExrdnBxQXhhalFqTjhwb1BLWFdNRzl5M2d0VGpoMzdJTGR1b0xhWFVVcHFKMWJtN0wzQzVoNTZTZkI2?oc=5",
+   "source": "日経BP",
+   "summary": "国内外8団体、日本政府に再エネ導入拡大を求める共同声明 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T12:20+09:00",
+   "via": "メガソーラービジネス（日経BP）",
+   "topic": "政策・制度"
+  },
+  {
    "id": "0f249b81cabceb1b",
    "title": "交付金の返還命令を受けた猪苗代町の“飛び地メガソーラー” 事業者が一部を納付 初のケース 福島 （福島テレビ）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MQ1lRalZpY2lCeVdPdEFScl9pdTZGejRuZy1xX1E2OXR6YWJyYnRxNnF1V05LcGhianBNaHp1QUJXZlMyTjBwRkxyZl9qVHNXaG0wVmhvR2F1RGZCZ1Nsd1hEMTAtNVBsRUdHRUhvUTJNeVJmaUFsTHQ4QzhRajA?oc=5",
    "source": "Yahoo!ニュース",
    "summary": "交付金の返還命令を受けた猪苗代町の“飛び地メガソーラー” 事業者が一部を納付 初のケース 福島 （福島テレビ） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T11:55+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "73f00b773ecc4273",
+   "title": "交付金の返還命令を受けた猪苗代町の“飛び地メガソーラー” 事業者が一部を納付 初のケース 福島 ：ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92Vm1VY2JMd2Q3UTNyRzVlNFlMYUwwNjBBX19MYlFfeS1oVnZsNTRHVWVYNHJPbkJwUUduRkNvbjJ5T3FQeFA0cmZKRGp1dWFBbEFpLXJPVUJucnpTN293QkxWYnlJZ1p4VUhuSlROSkRjVDE1SEFVWnN3?oc=5",
+   "source": "FTV 福島テレビ",
+   "summary": "交付金の返還命令を受けた猪苗代町の“飛び地メガソーラー” 事業者が一部を納付 初のケース 福島 ：ニュース FTV 福島テレビ",
    "categories": [
     "solar"
    ],
@@ -376,6 +475,20 @@
    "company": "RIA PARTNERS株式会社"
   },
   {
+   "id": "4289ef42934a616e",
+   "title": "法面に太陽光パネル設置、パシフィックコンサルタンツが実証実験",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YQjlyRk9jVkFIZVNjbmRpR1NhZEVtdUtCZlFCNnBZd2NXQmFLMW1SQzhWdFBycC04ZmpIVjJveHBLNWhBMldjNnNtUzFVX3ZidVhrWVZLUjNZOHRtSUw4RkJjdkZJTnRXZHg4TEt6ampROEgw?oc=5",
+   "source": "日経BP",
+   "summary": "法面に太陽光パネル設置、パシフィックコンサルタンツが実証実験 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T10:29+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
+  },
+  {
    "id": "2cb0469f4bb04dfe",
    "title": "厚さ１ｍｍのフィルム型「ペロブスカイト太陽電池」、イオンが福岡市で導入…１０００店に拡大目指す（読売新聞オンライン）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zRXUwSWxzcVZNWFdqNVVyUHlPZUx2M0xPNU5VYUxQYjQzMVpZcnIyMVY0UGxjdFhjZlhQbkVzMXM2VFdTMDFmMHUzYl9YLW12WUphSlF4LTdVS2lMLVZtSk1WUUVhN3YwUkpDTk5pd0VHVVR0a3JZOE5rMjllRms?oc=5",
@@ -441,10 +554,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-22T10:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
+   "storage_topic": "高圧（特高含む）",
+   "company": "株式会社グローアップ"
   },
   {
    "id": "dde4ed616a2a98c6",
@@ -1909,6 +2023,20 @@
    "published": "2026-12-19T10:13+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費"
+  },
+  {
+   "id": "4ca59a9f66bd5836",
+   "title": "プレスリリース：Bluefield Energy、 系統用蓄電所の開発とGPUサーバー事業を手がけるスターシーズと業務提携の基本合意書を締結（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jN1g4UDA4ZHd0eHVtZkI1TFlIYW92aEpXMlNJcjllZTVUYkhpeFZiekdENnhsOURnSWtnODYtek5nNXp1ZTBGRVFiUS1TWEJpTEN3bldZX3Z4ckFweUEtU2JHenNKZERK?oc=5",
+   "source": "毎日新聞",
+   "summary": "プレスリリース：Bluefield Energy、 系統用蓄電所の開発とGPUサーバー事業を手がけるスターシーズと業務提携の基本合意書を締結（PR TIMES） 毎日新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-19T09:52+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "3f7b6365c3de2534",
@@ -42922,137 +43050,6 @@
    "type": "news",
    "published": "2026-10-30T12:00+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "0ca8b0850909988b",
-   "title": "宇久メガソーラーの運転開始目標は２０２９年度…クラフティア、総事業費も増える見込み 長崎",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UeDJXMkJYbHFLVnhLRmZfdUY2MGNDanRqQkhEbTVsV0o5UG1aMUM2aUJtMXdiNjVseGJmMktYNTBzdXNpWlVfUzlNMA?oc=5",
-   "source": "47NEWS",
-   "summary": "宇久メガソーラーの運転開始目標は２０２９年度…クラフティア、総事業費も増える見込み 長崎 47NEWS",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:00+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "1cdf6f6b0e4c6eb6",
-   "title": "福知山市とエクソルの共同事業が 2026年度「ソーラーウィーク」特別賞を受賞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YVHlGczk0YnlYSmZLVkdiR2lqWWViWk5DWHNSMm5jR3hySUtDRTlONkVhdGptc1BSRFJhWmZoZHY5NEVRdUpaZFZ3SEtoUQ?oc=5",
-   "source": "アットプレス",
-   "summary": "福知山市とエクソルの共同事業が 2026年度「ソーラーウィーク」特別賞を受賞 アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-30T12:00+09:00",
-   "via": "@Press（太陽光・蓄電池）",
-   "topic": "その他",
-   "company": "株式会社エクソル"
-  },
-  {
-   "id": "c279299cb7af3c1c",
-   "title": "福知山市とエクソルの共同事業が 2026年度「ソーラーウィーク」特別賞を受賞 | 株式会社エクソル",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YVHlGczk0YnlYSmZLVkdiR2lqWWViWk5DWHNSMm5jR3hySUtDRTlONkVhdGptc1BSRFJhWmZoZHY5NEVRdUpaZFZ3SEtoUQ?oc=5",
-   "source": "アットプレス",
-   "summary": "福知山市とエクソルの共同事業が 2026年度「ソーラーウィーク」特別賞を受賞 | 株式会社エクソル アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-30T12:00+09:00",
-   "via": "@Press（太陽光・蓄電池）",
-   "topic": "市場・企業",
-   "company": "株式会社エクソル"
-  },
-  {
-   "id": "4861b2b35f62e1f8",
-   "title": "2027年卒内定者20名と内定式・懇親会を開催！代表からの激励と交流で深まる絆",
-   "link": "https://prtimes.jp/main/html/rd/p/000000295.000096742.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[サステナブルホールディングス株式会社] 【概要】 蓄電池事業をはじめ4つの事業を展開するサステナブルホールディングス株式会社（本社：東京都渋谷区、代表取締役：茂木健太）は、2026年10月27日（火）、2027年4月入社予定の内定者を対象とした「内定...",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-10-30T11:41+09:00",
-   "company": "サステナブルホールディングス株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "e168ad65a55eb3bc",
-   "title": "東洋鋼鈑、マツダKDセンターに導入する屋根上太陽光発電設備の余剰電力に係る環境価値をオリックスから購入 -サプライチェーンおよび地域で創出した環境価値を有効活用-｜ニュース",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zeDBybjZoak1UUVZ1aUxfaHFBTW9EZGJtbGo3YjF3SkNON0hPREJCRkdtUW0yNVlIMHhJcE5qbHhoeWwxRk8tbWFfNk9QblVpUHVveTMzWFFYS2l4ckIyRzZ2bkluRTg0b1lCUnlR?oc=5",
-   "source": "東洋製罐グループホールディングス株式会社",
-   "summary": "東洋鋼鈑、マツダKDセンターに導入する屋根上太陽光発電設備の余剰電力に係る環境価値をオリックスから購入 -サプライチェーンおよび地域で創出した環境価値を有効活用-｜ニュース 東洋製罐グループホールディングス株式会社",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T11:31+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "5942f621ac817d06",
-   "title": "東洋鋼鈑、マツダKDセンターに導入する屋根上太陽光発電設備の余剰電力に係る環境価値をオリックスから購入",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE44OEo5OXk3V1BUYXQ3ZXJ6SzhZSHhZTkg3NXhwWElNXzNqODJpSWF5bG5oVS12eVRvNjZ4NlZPZGh1UHc?oc=5",
-   "source": "Digital PR Platform",
-   "summary": "東洋鋼鈑、マツダKDセンターに導入する屋根上太陽光発電設備の余剰電力に係る環境価値をオリックスから購入 Digital PR Platform",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-30T11:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費",
-   "company": "東洋鋼鈑"
-  },
-  {
-   "id": "10901e27f5a92638",
-   "title": "Sustechがアグリゲーターを担う、安藤ハザマ保有最大規模の太陽光発電所が北海道美唄市で運転開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xQ3FwdldHaVFSUHhWbHVIeE5vUmlsMWlqSDAwOG04elBkdVBVWnJWbzE4UDY0MkdHMHliTzh5T1lRZ2FMNFZmSVNGRjZsc2ViOWNTSEJudVJHM1RXV3FJeUtueldBdWxSLUE?oc=5",
-   "source": "PR TIMES",
-   "summary": "Sustechがアグリゲーターを担う、安藤ハザマ保有最大規模の太陽光発電所が北海道美唄市で運転開始 PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-30T11:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "topic": "発電所・開発",
-   "company": "株式会社Sustech"
-  },
-  {
-   "id": "2460b77b401b40c9",
-   "title": "EVN青年連合は、屋上太陽光発電の普及を促進するための「1+2」プログラムを開始した。",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkh2bDA1ZUp1VEpCOWxXdjNHbDVIOVJqbU9YR2JSMVgwWWt5YWtOTFFjcC01bEN6bkJXWTBoUGN0X0xiM19IbkZxRjVRdG9od0tXcXZwVW5KOTItNDJxb0w5S2hXUGlUVm5jS0RZN04zRk54MjdwUlFSQXZyemc3QUluYjZmcjBZdjBsZXE3U1hYT24wZ0MzMWZyLWM0V1RONl96VnZoeXFlTi10TzI3cDJCVkM?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "EVN青年連合は、屋上太陽光発電の普及を促進するための「1+2」プログラムを開始した。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T10:46+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "8f93df3252333f5f",
-   "title": "光州科学技術院(GIST)研究陣が太陽光発電とエネルギー貯蔵装置(ESS)などの電力出力を調整しながら、電力網の過負荷を防止する技術を開発した。 再生可能エネルギー発電施設が増える状況で、電力網の安全..",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sSHNRUmRvRWpwZmtRTFk4T1VDRjBORWVnRi1tRHUtaWE5MmYwNG1JOTJuREl4UURfNjdKMncwUk5VZ3BkNmtvNzV1Y0JQeTFzWkE?oc=5",
-   "source": "매일경제",
-   "summary": "光州科学技術院(GIST)研究陣が太陽光発電とエネルギー貯蔵装置(ESS)などの電力出力を調整しながら、電力網の過負荷を防止する技術を開発した。 再生可能エネルギー発電施設が増える状況で、電力網の安全.. 매일경제",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T10:42+09:00",
-   "via": "Googleニュース「太陽光発電」",
    "topic": "次世代技術"
   }
  ]
