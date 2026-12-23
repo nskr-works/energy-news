@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:43+09:00",
+ "updated_at": "2026-12-23T14:53+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,22 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "ce25c4f5ed7bd35b",
+   "title": "太陽光から効率よく発電が可能！アウトドアギアブランド“NESTOUT”より、最大60W出力で防水・防塵仕様のソーラーチャージャーを新発売！",
+   "link": "https://prtimes.jp/main/html/rd/p/000001658.000026881.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[エレコム株式会社] エレコム株式会社（本社：大阪市中央区、取締役社長執行役員：石見 浩一）は、防塵・防水仕様で、合計最大出力60Wの3系統の出力を備えた、アウトドア向け折りたたみ式ソーラーチャージャーを12月中旬より新発売い...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-23T13:15+09:00",
+   "company": "エレコム株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "市場・企業"
+  },
   {
    "id": "34e8ab143e55d3d9",
    "title": "【プレスリリース】バイウィルが創出支援する山陰合同銀行の太陽光発電プロジェクト、 J-クレジット制度にて初の正式認証を取得",
@@ -43031,20 +43047,6 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "家庭用",
    "company": "エリーパワー株式会社"
-  },
-  {
-   "id": "f36b15137142c0c2",
-   "title": "50トン以上廃棄で計画義務付け 太陽光パネルのリサイクル（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWTmNWMlJacElFNldxR0ZvVHJWR1JxVXFseExzNzM0ZzBncGM2ekFiV18wc1Y3ejhkOUVKdHl0TnFKQUZPM25EM2xITXVHVFNCOHg2TVRwaTRRMHBCSmhHME5XQ05ZX0hNWVdDNDhDSHNpQ1M2VUlKc2VaT0RmWm8?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "50トン以上廃棄で計画義務付け 太陽光パネルのリサイクル（共同通信） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-30T14:52+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
   }
  ]
 }
