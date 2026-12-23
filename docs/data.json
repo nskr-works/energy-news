@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T20:46+09:00",
+ "updated_at": "2026-12-24T00:07+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,50 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "e6505ef11fe1546f",
+   "title": "蓄電所（系統用蓄電池）の売り案件、2028年3月までに動き出す見込みは160件 2027年度の予定は中部と東京が24件",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HajR0MlA0d2RLQ1J6RnlxVmhmeGNLSmRqblFrYTBfTG01TFViOF9FS0JkOHhNR0ZyV0VRUHhMU25fSHgxS0ZsWHd0QlBLZHJwMkZvTk9feFFWMTQ1TVZ0Z2xOUWE4anlxbWlPSVZ2ZFE3a1FKa3c?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "蓄電所（系統用蓄電池）の売り案件、2028年3月までに動き出す見込みは160件 2027年度の予定は中部と東京が24件 ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-23T23:15+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "c663dbbf3559e208",
+   "title": "【倒産】蓄電池や太陽光発電システムの販売・設置工事会社が破産開始決定 人件費・外注費・原材料価格の上昇などから資金繰りがひっ迫【東京商工リサーチ】（RKB毎日放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc3RKOXpZQlVxWTYySkJGTFNTa3lHQ1RXOWU2VlZ2UHkxQklXYnFjeEJfSGVxTWFoa2xGaW9rXzVHWUx4MEk4Y05DZVRCWG5scG5nbFpxV3ZuTXZSRFdvY3JobWxDNV9sRUJXWHBxemJKaUN5Vm5Mc0lVR1NaSEk?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "【倒産】蓄電池や太陽光発電システムの販売・設置工事会社が破産開始決定 人件費・外注費・原材料価格の上昇などから資金繰りがひっ迫【東京商工リサーチ】（RKB毎日放送） Yahoo!ニュース",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-23T22:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "4ca497efa4987dc5",
+   "title": "【独自】三菱商事系、釧路町にメガソーラー 来秋にも着工 独自の保全区域",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xTjhDNHBzOFk1dW9XU28ySDQ2R2VOTS1JSExRRjVuRUlWdGlsNU9qV3djQW1PcWJsQWJ6bl9vM2tIYlk2bTNvUXJ2RmM0MERxU3pQeU1XYm1KQQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "【独自】三菱商事系、釧路町にメガソーラー 来秋にも着工 独自の保全区域 北海道新聞デジタル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-23T21:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "発電所・開発"
+  },
   {
    "id": "31cacaf48a474a69",
    "title": "蓄電所（系統用蓄電池）を電力網につなぐまで、九州の売り案件は回答書の半分以上が「25か月以上」 東京の中央値は8か月",
@@ -135,6 +179,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "c40f8898e174fa0e",
+   "title": "大きな蓄電所（系統用蓄電池）の売り物はどこに 特別高圧の売り案件52件のうち34件が九州エリア、その34件はすべて権利渡し",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhSEhFMVlRUnV5a2hucXJxQXh1YmZxVTZUc084ZmNWQ2I0SlNwOXp4TUhhd05wVFowanE4bDFSOXloVnBaMDlOandFSlVVQm9VOEVma3hJQ0pPaG05Vi1IREJTNFBCRFNMU2dYcHBhRHQ0UQ?oc=5",
+   "source": "Infoseek",
+   "summary": "大きな蓄電所（系統用蓄電池）の売り物はどこに 特別高圧の売り案件52件のうち34件が九州エリア、その34件はすべて権利渡し Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-23T16:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
    "id": "4713d77f2067cb00",
    "title": "蓄電所（系統用蓄電池）の売り案件、2028年3月までに動き出す見込みは160件 2027年度の予定は中部と東京が24件ずつ、九州は7件",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uTDA0NGEyZzZGdVhzY3YyN3JLV1BZMmRMbTJFd21LX2NMbE1zZmlNVXJrMWlXRkRjQTNoRVk2NkgzNXdBVUx1YklienJhaGlSV0NqVHpNVlMzQ2xlRUcwdWppRG03TS1JeDcwQzJkaVltSnRpeTkyTA?oc=5",
@@ -223,6 +281,34 @@
    "company": "パワープール株式会社"
   },
   {
+   "id": "be31b74d9ea12752",
+   "title": "TAOKE ENERGY、仙台市の2MW蓄電所で受電完了",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hTE9vbU03TWZtbW5XaUlGUjhTVWk4SkpJY3Bjd05xZC1yNDBISlpYLWRvVXFtZFduUFQ4Z1BOdHFudVkyRXVn?oc=5",
+   "source": "Dellows News",
+   "summary": "TAOKE ENERGY、仙台市の2MW蓄電所で受電完了 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-23T15:30+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "640f48db0d2e3fce",
+   "title": "日立と京大、AIでペロブスカイト太陽電池の材料開発を加速 2029年3月まで共同事業",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ub2ctMXFPMy1id0VsYmdDdzYxZjlZcF95bXFYa1BJVFNQR0o3bnptNlFoUHRHbUhRYWFvNTNCMk9XaE50UWwwRDhzbXhzaGNJYnpfZ0stcThvZGZYdTFkb3k1MFB6Mi1FTGc5ZlRRWktoSGI4?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "日立と京大、AIでペロブスカイト太陽電池の材料開発を加速 2029年3月まで共同事業 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-23T15:25+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "96528d25c01a0ad3",
    "title": "京大と日立、AIで材料開発を効率化 ペロブスカイト太陽電池向けなど",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PTU04Rk9oU2VUX3IzNjQzaGFRMWRZaHdEUUQ0bER6TXZOVjlQaHJIaTFleDlvZHAyX2xEM3NtQThoNnJySkVrVXI5ZXlteUFQQzBMU0pEdjV6bVFoU2V1Tnc5ME5vRk10UzlXUg?oc=5",
@@ -302,10 +388,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-23T13:46+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "サイエンスエックス株式会社"
   },
   {
    "id": "3b05c272ef4eed64",
@@ -3390,6 +3477,20 @@
    "published": "2026-12-18T17:00+09:00",
    "via": "環境ビジネス",
    "topic": "その他"
+  },
+  {
+   "id": "17ad725f2c5ba945",
+   "title": "TAOKE ENERGY、新潟県村上市で2MW蓄電所の連系完了",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DMzFpSjFzMmUtQVQ1TUg3cnVIQTM4blJzX051dWtPVFlhVVQzZ0lwaWFKTHlsbTFkcFR6VFpiN0E3ai1PM0Fn?oc=5",
+   "source": "Dellows News",
+   "summary": "TAOKE ENERGY、新潟県村上市で2MW蓄電所の連系完了 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-18T17:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "高圧（特高含む）"
   },
   {
    "id": "dc590db65e3fab38",
@@ -42944,109 +43045,6 @@
    "published": "2026-10-31T12:56+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
-  },
-  {
-   "id": "e7faee883a33c9c1",
-   "title": "共生変更「該当せず」 知事 否定的な見解／おいらせ太陽光発電計画",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxYlkyOGdzb2o5YUk3TGtpc0lQT2M5NkJRSjRaRDhIOGVSMmxHQUJOendWTk9VaWxJMXZCeVhOenp6SFZzUW12Yzdnbw?oc=5",
-   "source": "47NEWS",
-   "summary": "共生変更「該当せず」 知事 否定的な見解／おいらせ太陽光発電計画 47NEWS",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-31T12:56+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "5759b25d92a747bf",
-   "title": "屋根から蓄電池へ：マレーシアの太陽光シフトがヴァーダント・ソーラーに機会をもたらす理由",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblRDZk43aC00T2ZDNFRGUG82Qmlnc05TQ0hva3RXall2NHBRMC1OblBubWF3ekF0MzVySm9QUElUTjVrNnVrOFhiZjBLQUFCSEZlVWdLcS16bkFjUVpOTi12UVRaTGpGbmpoaF9ueThMZTFUQVhFMTlrU1Z2XzdNcmQ1bWEyYi1FdWNRenh3ZmUzcGExeEtMUEtCWDVGejVmV3lqLUJlaTNpN1ZYdzRlVm9GOA?oc=5",
-   "source": "Moomoo",
-   "summary": "屋根から蓄電池へ：マレーシアの太陽光シフトがヴァーダント・ソーラーに機会をもたらす理由 Moomoo",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-31T12:29+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "d43c9692f470b267",
-   "title": "太陽電池は、60年以上という物理的な寿命を間もなく超えるのだろうか？",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa2NLc1l3b2o5Q0w0NUJKcWljeTlmQkVyWk5FQmtpU1NQSlZjQ2JSeUJwZlBZSER5amhmRl9fVk0wa3MyVmZjVlowQUE1RXZhVXYyV1B3dWtoaGhMR3Z1bnRfOWFZNHE2ZlU0QXdvazJzRmdtMkxHMTRCbmJrcUx0bEpwQmRvT01NX3c?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "太陽電池は、60年以上という物理的な寿命を間もなく超えるのだろうか？ Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-31T10:48+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "11906a855fb69db6",
-   "title": "マツダ、三次事業所で蓄電池と太陽光を併用のシステム稼働",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92ZHJZQ1VLbDVSQ3N3a1QyREg5TFhMZHFtZGZPRElpbDVSVFZSMFZUZ09pdzZsdlIyVGpNZkYtbnVjOGxfMWtockFnQQ?oc=5",
-   "source": "47NEWS",
-   "summary": "マツダ、三次事業所で蓄電池と太陽光を併用のシステム稼働 47NEWS",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-31T10:38+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "cd2cf8dd621a109b",
-   "title": "【蓄電関連】グローバルクラウドエステート：山梨県の系統用蓄電池投資ファンドが完売、募集金額3億8500万円を達成",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTU2Rwb3Y4blpKSGctcHFqSXQ1OEZxOGZOSGZSTWhLNmstT0pVV1N3SGkybkRha2pReGFkejItYzFDUVozVEx0QVNOV0tEZkpFUUxkLU0waVp0QWdkcWYwTVphYWtxWmpueXhrRHRpVVY5UQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】グローバルクラウドエステート：山梨県の系統用蓄電池投資ファンドが完売、募集金額3億8500万円を達成 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-10-31T10:38+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "2bdcd943ccc61b43",
-   "title": "スマート太陽光エネルギー貯蔵システムの世界市場（2026年～2032年）、市場規模（10kWh以下、10～19kWh、20～29kWh、30kWh以上）・分析レポートを発...",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Rek90SkcyUnN0UUlTalZyREttLU1fU09KUlRBOWs5cUFMTlRvREJ3XzNiN3ZyR3E0eTBGUmtKaUQ0WGdQYW9nZXpnZ0t4MU0?oc=5",
-   "source": "アットプレス",
-   "summary": "スマート太陽光エネルギー貯蔵システムの世界市場（2026年～2032年）、市場規模（10kWh以下、10～19kWh、20～29kWh、30kWh以上）・分析レポートを発... アットプレス",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-10-31T10:00+09:00",
-   "via": "@Press（太陽光・蓄電池）",
-   "topic": "市場・企業",
-   "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "ea575dde4d7e3794",
-   "title": "スマート太陽光エネルギー貯蔵システムの世界市場（2026年～2032年）、市場規模（10kWh以下、10～19kWh、20～29kWh、30kWh以上）・分析レポートを発表",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Db1FKVS1uMHlJLUZHTkR2ZVExM2VQSU5SNG1xbVQ1VFVGekFZQ0RVakRHb0YzNjJsbjlfZ1lySVNTS0JhTTlvX1Q0U0ZWSEk?oc=5",
-   "source": "Newscast.jp",
-   "summary": "スマート太陽光エネルギー貯蔵システムの世界市場（2026年～2032年）、市場規模（10kWh以下、10～19kWh、20～29kWh、30kWh以上）・分析レポートを発表 Newscast.jp",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-10-31T10:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
   }
  ]
 }
