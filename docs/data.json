@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:53+09:00",
+ "updated_at": "2026-12-25T00:03+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -138,6 +138,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "070f3eca6612bbdb",
+   "title": "太陽光パネルの廃棄ガラス、建材に 資源循環が課題 大手５社、来年度中にも実証開始",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWMXR4cUwya0RqN3RaWE9PMEw3RmVPU21sZnoySEJwTmpvVkNOTjNFODdDdFdNMHIxd19yVDlhX09BWHpSMlFEREdwN0JJMWRIXzlndWxFbmRfN0Jx?oc=5",
+   "source": "朝日新聞",
+   "summary": "太陽光パネルの廃棄ガラス、建材に 資源循環が課題 大手５社、来年度中にも実証開始 朝日新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-24T16:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "f4d2a9d0020bbe21",
    "title": "プレスリリース：ミナト・フィナンシャル・パートナーズ株式会社と小規模太陽光発電所の流通事業で協業を開始（PR TIMES）",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XYTNYZG1GUFVvMXo2UDJTSGpXcGR1NUwxY2dac3QxR201Qm5Vd3hNRURYakhFYWtWbmNGUU1idzl3eFY4b0tpWWRhQ1VqVFpYWVVHc0M1dlByZV9kc2NzSF90U25Ic0NI?oc=5",
@@ -196,6 +210,20 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "発電所・開発",
    "storage_topic": "その他"
+  },
+  {
+   "id": "b05d2227fdc8a6b5",
+   "title": "ミナトホールディングス[6862]：ミナト・フィナンシャル・パートナーズ 株式会社アポロと小規模太陽光発電所の流通事業で協業を開始 2026年12月24日(適時開示) ：日経会社情報DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTc3Y3cHpvbW1qWGwybnlrLU54MXhITTg2XzBMdHBVeWhBenlaX0gwT05xX2NyQ1NZN3Utak8zWHNrbVJDaGY4OHFSWjVETmNTU3BCaGJJTDQySUxCYTlZYl9GaWpPaFROTkE?oc=5",
+   "source": "日本経済新聞",
+   "summary": "ミナトホールディングス[6862]：ミナト・フィナンシャル・パートナーズ 株式会社アポロと小規模太陽光発電所の流通事業で協業を開始 2026年12月24日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-24T15:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
   },
   {
    "id": "9fc385c0cd2b9244",
@@ -465,6 +493,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "f04a009788c07995",
+   "title": "蓄電所（系統用蓄電池）に20年の収入が決まる国の入札、落札した蓄電池は場所が読める分で東北775MW・北海道457MW",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KTjFBUGlKTzlOTjlwMlMtUE9rNW1Dc2RkUjloSEp4ZzdLUGl4djhHRlV4bFlpa0tqTGFDNVdjT3RHdExXY2w3akxnNEZQTHZvQjg4NmwyVXljSVhKa3NaMFJWRkNtSXNkX0ZfbXUxd2NOZmlOSkE?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "蓄電所（系統用蓄電池）に20年の収入が決まる国の入札、落札した蓄電池は場所が読める分で東北775MW・北海道457MW ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-24T12:30+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
    "id": "79369c78a50430ab",
    "title": "パワーGX戦略解説3：2027年はペロブスカイト普及元年 目標は2万カ所",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRVHZoR0JsNE55UzcwVUF5ZmY3OHR6WE95cnZxb2IxUTl3Qk5DbTM4cDVxaWhRb1loSHRkNHRkSlN4Wlo4dTlRaEZEcC0xc3E0OGZpdk03bE9Sb2Z1S1VDRFdsTUh2NHdSeGQwQ1JnY2pyOC10aXJyM212Sno?oc=5",
@@ -559,10 +601,11 @@
    "categories": [
     "solar"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-24T11:21+09:00",
    "via": "Googleニュース「FIT・FIP 太陽光」",
-   "topic": "政策・制度"
+   "topic": "政策・制度",
+   "company": "株式会社グッド・エナジー"
   },
   {
    "id": "6c343cbd0a6b8b1f",
@@ -43014,48 +43057,6 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "市場・企業",
    "company": "株式会社グローバルインフォメーション"
-  },
-  {
-   "id": "8bc0efdec8bb6ebe",
-   "title": "工場に253kW太陽光＆本社を再エネ化、低炭素供給網に貢献へ コルコート",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBldGZid2JpRUtDa1VIaDZjYndGZURoZXlfSE03QlE1S24yVk9KVGloZUJqZ3dHMXRLWmFTV1VTUnMwcmxxWjJNRUFhVFMxVlBnNzdvQzVUM1dpZzhXUEVJZGNUUDREMjJJd3JGQWxzanZaZE9RMFF6YTExNC0?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "工場に253kW太陽光＆本社を再エネ化、低炭素供給網に貢献へ コルコート 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-02T14:06+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "e074f94639a0563e",
-   "title": "UPDATER、不動産会社の営農型太陽光を事業化 異業種参入を支援",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLZktmWDAtdU42TFlEcUZ5UjhiUnV2Ni1hOXlIY1FLd2hMN3RrdDFOSDRCRGJjWXhmeW4xcEpBbUNqT1ZJLUhsOXJGV2dsQk9WSTBpRWI1YlpnRjRjQmNhMWlwSWhCUElNYldpci1YalN0VHEtTDk0bm1Kb2Q?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "UPDATER、不動産会社の営農型太陽光を事業化 異業種参入を支援 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-02T14:06+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "営農型"
-  },
-  {
-   "id": "4199797a8edff0fe",
-   "title": "非FIT太陽光14MWの環境価値調達、CO2年6300t削減へ 共英製鋼",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54LW5oS1YwS0FIOGZfNTJqVzg0bkZvejB5SzZqd0R1bzVXVE55dkdldFRhcUF5TFUyN0Nic2tiQlFLaFdvX2RzdjRuMGIwUUZUbnVSQjZSOWZyTW5qU1NpeG9zX0ZyT3FBSG9ac2NaRm95WUx6bWNpdmxNdXI?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "非FIT太陽光14MWの環境価値調達、CO2年6300t削減へ 共英製鋼 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-02T14:06+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
   }
  ]
 }
