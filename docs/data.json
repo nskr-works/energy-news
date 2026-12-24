@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T10:51+09:00",
+ "updated_at": "2026-12-24T14:57+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,54 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "f3f8806803646999",
+   "title": "蓄電所（系統用蓄電池）を電力網につなぐ申し込み、契約まで進んだ量は九州が接続検討の約9割、東北は約8% 国の資料の数を当社が管区ごとに計算",
+   "link": "https://prtimes.jp/main/html/rd/p/000000048.000195288.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、系統用蓄電池（蓄電所）を電力網につなぐ申し込みが、管区ごとにどこまで進んでいるかを、国の資料の数で比べました。電力会社への申し込み...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-24T14:40+09:00",
+   "company": "サイエンスエックス株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
+  {
+   "id": "40eb11e94a3e5d48",
+   "title": "茨城県神栖市における蓄電所事業への共同出資について",
+   "link": "https://prtimes.jp/main/html/rd/p/000000020.000154894.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[RSアセットアドバイザーズ株式会社] RSBM株式会社（本社：東京都港区、三井住友信託銀行株式会社とRSアセットアドバイザーズ株式会社が共同で設立した系統用蓄電池事業のアセットマネジメント業務を行う会社、以下「当社」）は、当社がアセットマネ...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-24T13:40+09:00",
+   "company": "RSアセットアドバイザーズ株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
+  {
+   "id": "73d91aae6581d5c4",
+   "title": "IKUYOブランド「定置型蓄電池システム」の製品情報公開および展示会出展予定のお知らせ",
+   "link": "https://prtimes.jp/main/html/rd/p/000000023.000184530.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社イクヨ] [画像1: https://prcdn.freetls.fastly.net/release_image/184530/23/184530-23-5cb5bf74861cd40fabdc3e55fe1eccd5-3278x959.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-24T12:41+09:00",
+   "company": "株式会社イクヨ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
   {
    "id": "d54b2ee5e7fc0223",
    "title": "需給調整市場の複合入札を解析し、約定率と系統用蓄電池の収益を試算。Gridwatchが有料プランを1月1日に開始、月額5万円から",
@@ -1317,6 +1365,22 @@
    "published": "2026-12-22T20:10+09:00",
    "company": "BITEX REAL ESTATE BROKERAGE L.L.C",
    "via": "PR TIMES 新着（直接）",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "92af1057868f56a1",
+   "title": "CATL製リチウムイオン電池セルが日本電気協会（JEA）の蓄電池設備型式認定を取得 BITEXが認定取得を推進し、日本の蓄電池設備メーカーへ販売",
+   "link": "https://prtimes.jp/main/html/rd/p/000000079.000138752.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[BITEX REAL ESTATE BROKERAGE L.L.C] [画像1: https://prcdn.freetls.fastly.net/release_image/138752/79/138752-79-435ec5e37cd69edf4aebe1d39be66fbc-1200x630.png?width=536&quality=85%2C75&format=jpeg&auto=we",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-22T20:10+09:00",
+   "company": "BITEX REAL ESTATE BROKERAGE L.L.C",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
    "storage_topic": "その他"
   },
   {
@@ -42981,64 +43045,6 @@
    ],
    "type": "news",
    "published": "2026-11-01T23:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "dda92a4883eea80b",
-   "title": "系統用蓄電池はなぜ無人で動かせるのか――遠隔監視・制御システムの仕組みを読み解くウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mM1JRT2NZdGJFMHN1N2pCSW92UG9aTWpxN3FVNDhtYUVLUU9GN1lwdlk1R2tmb3p2M3VDX1FfZ1VKVjc2UFZ4djZfNUtCVXFYY1ZaWlFxQkoyTElKQ3E2TEhTQWFPZTdUSlE?oc=5",
-   "source": "PR TIMES",
-   "summary": "系統用蓄電池はなぜ無人で動かせるのか――遠隔監視・制御システムの仕組みを読み解くウェビナーを開催 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-01T18:30+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "ジャパンブランディング株式会社"
-  },
-  {
-   "id": "236500edbb11b1ed",
-   "title": "ジャパンブランディング、系統用蓄電池の遠隔監視・制御を学ぶウェビナー開催へ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84VFI0cmZWQlpDWndWYzlGQjB3QmpHT0Z5X2Q5bE9jd1IzNkFYZ2hNaWpPNWo0MXhkbXRHLVk3VXZsc2dPQ0p4UU9NTkdlNlByejlWUGZ0VGY2UU1TeWd4MkxQWmQ?oc=5",
-   "source": "Dellows News",
-   "summary": "ジャパンブランディング、系統用蓄電池の遠隔監視・制御を学ぶウェビナー開催へ Dellows News",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-01T18:30+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "747c7ef2febf9b8a",
-   "title": "蓄電池を「賢く」動かす頭脳、EMSとは何をしているのか――エネルギーマネジメントシステムの重要性を解説するウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjNERJTmpJcE5CUFQ1WFgyNXJYTTFsYk8tQUtUUUx3M0NMVWg1Q212N1VnYksxbDNUZmJHelZ1RmtxbG5MOHpnamNmNFNJS0NReXVtWXhQazg1WjlvV3R0eHdrbTRXQ2pMRXc?oc=5",
-   "source": "PR TIMES",
-   "summary": "蓄電池を「賢く」動かす頭脳、EMSとは何をしているのか――エネルギーマネジメントシステムの重要性を解説するウェビナーを開催 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-01T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "ジャパンブランディング株式会社"
-  },
-  {
-   "id": "f5adb1f7801849ea",
-   "title": "マツダが三次事業所で太陽光と車載電池を組み合わせ、脱炭素化を推進 (2026年11月1日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GMjFTMFZ4N1YwbkdFMWhTQW0zM1lJbVVNWGlFLWxaN1RkNTVIM2g4Y2dOUWFIMXc3MVJZZlRDUEFSNE5Sdml4eE1pclNjdTlpei1SUjktUnh3MmVkTVE?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "マツダが三次事業所で太陽光と車載電池を組み合わせ、脱炭素化を推進 (2026年11月1日掲載) ライブドアニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-01T15:26+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
   }
