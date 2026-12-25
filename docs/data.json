@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:45+09:00",
+ "updated_at": "2026-12-26T00:05+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,11 +20,40 @@
  ],
  "items": [
   {
+   "id": "7b471cf82cb8069f",
+   "title": "蓄電所（系統用蓄電池）や発電所に払う「容量市場」のお金、電気の会社への仮の請求は2027年度分が約1兆4,606億円 前の年度の約1.6倍",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ScnUxVXlHOV9fdl9IQmNXdE5nNHNLa3dJbHRHbzg2UG1EYThNY2hOSjljT1ZNZFJrVVFVWlZRYldZNE11eVhQSkxNX2tiT3dHdndYNHl3NGY3Qzk1Q2QwTHI5SGdyREVLVWtrdkpzcUtmQQ?oc=5",
+   "source": "Infoseek",
+   "summary": "蓄電所（系統用蓄電池）や発電所に払う「容量市場」のお金、電気の会社への仮の請求は2027年度分が約1兆4,606億円 前の年度の約1.6倍 Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-25T23:10+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "company": "サイエンスエックス株式会社",
+   "storage_topic": "その他"
+  },
+  {
    "id": "92d618655d3cb631",
    "title": "【倒産】太陽光発電設備設置工事業者が破産手続き開始決定...住宅用太陽光発電の設備や屋根の修繕、メンテナンス製品に関する研修も開催【帝国データバンク】",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwYmExVEh1Y3RCTU9jRzRNd1NxTXFOMFNlWktJdkJ4amdFQm5uUkdZVS14VldPZ1hRU3ZvTDlua3loMkE2S0c5YU5LV3VCd1FKTC1RYWN6RQ?oc=5",
    "source": "TBS NEWS DIG",
    "summary": "【倒産】太陽光発電設備設置工事業者が破産手続き開始決定...住宅用太陽光発電の設備や屋根の修繕、メンテナンス製品に関する研修も開催【帝国データバンク】 TBS NEWS DIG",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-25T20:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費"
+  },
+  {
+   "id": "a09afe2ea0f7105d",
+   "title": "【倒産】太陽光発電設備設置工事業者が破産手続き開始決定...住宅用太陽光発電の設備や屋根の修繕、メンテナンス製品に関する研修も開催【帝国データバンク】 | 岡山・香川のニュース | 天気 | RSK山陽放送 (2ページ)",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qX05PLWVDVmFlMm1uZG9KVFpCUTJMTzVodEZsUnJTZ2FPbDVYS21aVm1rWEJJbXRhY1I4Y0pMd2JNTG40RFlRRDhHZGFPTXY2V0REM3VCbmtNUHZhNDV6Wm1jQQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "【倒産】太陽光発電設備設置工事業者が破産手続き開始決定...住宅用太陽光発電の設備や屋根の修繕、メンテナンス製品に関する研修も開催【帝国データバンク】 | 岡山・香川のニュース | 天気 | RSK山陽放送 (2ページ) TBS NEWS DIG",
    "categories": [
     "solar"
    ],
@@ -217,6 +246,34 @@
    "published": "2026-12-25T15:48+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "営農型"
+  },
+  {
+   "id": "29359e0641955a43",
+   "title": "農地を無許可で転用の太陽光発電事業者名を公表 宮城・大崎市が再エネ条例制定後初めて",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVd3owWklfYnM4am5hb2hmZ051bEtxeE90Tk1qTjBKYXBUOFBPcWJyMXlLRWp0VE9TRTZwalRNcXlYSUZDUWlFSEM1ZTRWNmd0YnA2b0pkSFlvOGs?oc=5",
+   "source": "河北新報オンライン",
+   "summary": "農地を無許可で転用の太陽光発電事業者名を公表 宮城・大崎市が再エネ条例制定後初めて 河北新報オンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-25T15:48+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "営農型"
+  },
+  {
+   "id": "c82f8ce3ee053d54",
+   "title": "のり面で太陽光発電",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kM2k4VzJfMm1CWEhwdEtmWDlPU25WLWU5TUg5c2ZyRXBlX0FXM2w5QWdlLXVyWnZ3bTdnc1lEaGI4UkxrQV9SVFNTMkhJb19WYzR3YjBQV3pSMU43XzkwVy1OWnRHRHJ6OFE?oc=5",
+   "source": "繊維ニュース",
+   "summary": "のり面で太陽光発電 繊維ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-25T15:39+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "ee172b88dac54100",
@@ -668,6 +725,22 @@
    "topic": "その他",
    "storage_topic": "その他",
    "company": "株式会社えねこ"
+  },
+  {
+   "id": "1a4157aee2702f42",
+   "title": "せっかく発電した太陽光の電気、なぜ捨てる？ 日本だけ発電量が減少、九州電力が古い発電所に蓄電池",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOekdFQk41N3VmZmhEOG9LbDlnVmNNajFoNE1mVXRydU01X1lXLTRxb09ybFpaaFIxdmFtZ0JUZm1TWVladWJ3UWx3alFSRHVEdm15QnRFMGJ1Z2RiX3NaYkxBYk12V1cxVWJuQS1rYzNTQ3RVcnRqMUhqaHhvQXJmdDNCRG5tYkFMUFVpRGVrblIzOXho?oc=5",
+   "source": "セレクトラ",
+   "summary": "せっかく発電した太陽光の電気、なぜ捨てる？ 日本だけ発電量が減少、九州電力が古い発電所に蓄電池 セレクトラ",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-25T07:16+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "O&M・保守",
+   "storage_topic": "その他"
   },
   {
    "id": "9e9f236bad873acf",
@@ -42997,76 +43070,6 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費",
    "storage_topic": "その他"
-  },
-  {
-   "id": "8c6435e652fcc0a3",
-   "title": "ペロブスカイト電池の国内市場、2040年度に982億円へ拡大 富士経済",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85TFFESmkwY2tUd3B5a3AxZVVHM3I0ajRkM1ExMUV4THhacjJCZHROQ19DUmd6TFhKeHBXQ0hsck16RkpxNFM4TzIxanNvT1hsLUE?oc=5",
-   "source": "新建ハウジング",
-   "summary": "ペロブスカイト電池の国内市場、2040年度に982億円へ拡大 富士経済 新建ハウジング",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:05+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "95e1bd9d7a5dcd6a",
-   "title": "【太陽光発電】アイ・グリッド・ソリューションズ：フォルクスワーゲン国内拠点に再エネ電力を供給、オフサイトPPAで年間4.6GWh・再エネ比率100％を実現へ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oZUZjbVY5cm1jc0dJVjV5OEtaellDbERvSHFpNndVUEVVYnI5aFlXdXVxYlJTS2hxOE1vaFlWRXgxTmMyMWZ4Ukx2dl9oQ0VVQVVHNFUyLVUzbExqQXMtYzN5eXV5bFBzbjdpb010eUVUZw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【太陽光発電】アイ・グリッド・ソリューションズ：フォルクスワーゲン国内拠点に再エネ電力を供給、オフサイトPPAで年間4.6GWh・再エネ比率100％を実現へ みんなの広報宣伝部",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:54+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "57f8eacf3aaaaddf",
-   "title": "【海外】LONGi：蘇州に蓄電システムのスマート製造拠点を開設、系統用蓄電池の年産能力を2027年上期に50GWhへ拡大",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03S19ReWJxOUFIWVNHZzRPODQ4MzBkOElRNEo1WkxielNWMlN0N3ZsME5rTG4xajdza2ZfYmhHY0tXMVpvSldxbkRudHVjenhVWHlDOGdwQTlNTjdNUkpPU0JLRDVzandZMTZKZU53bnh0dw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【海外】LONGi：蘇州に蓄電システムのスマート製造拠点を開設、系統用蓄電池の年産能力を2027年上期に50GWhへ拡大 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:49+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "5ad14386024039a2",
-   "title": "太陽電池のリサイクル義務化、「50t以上」の事業用太陽電池廃棄者を対象に",
-   "link": "https://www.itmedia.co.jp/smartjapan/articles/2611/04/news035.html",
-   "source": "スマートジャパン",
-   "summary": "環境省・経産省が新たに「「太陽電池廃棄物の再資源化等の推進に関する法律」の下位法令の策定等に係る検討会」を設置。いわゆる「太陽光パネルのリサイクル義務化法案」の施行に向けて、対象とする太陽電池の種類や重量、具体的な対象事業者の選定基準などについて検討を開始した。",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:00+09:00",
-   "via": "スマートジャパン",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "d57c5278c75ac37c",
-   "title": "太陽電池のリサイクル義務化、「50t以上」の事業用太陽電池廃棄者を対象に（1/4 ページ） - スマートジャパン",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vM0s1ZFVacDd0a0VHM2czMlhiQ3FsMHVWdTZENU00N0k3dWtTWmNCM2o4TUU0RC1sY1NxTzNrQkplZ0ZLWDNOekpXTTlxVXZQMnZVZGI4Z2RSLW15eWlXTmRaWWQ3NUpfcXFUcmVGRWdMbERQ?oc=5",
-   "source": "ITmedia",
-   "summary": "太陽電池のリサイクル義務化、「50t以上」の事業用太陽電池廃棄者を対象に（1/4 ページ） - スマートジャパン ITmedia",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
   }
  ]
 }
