@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:45+09:00",
+ "updated_at": "2026-12-25T14:52+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,22 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "3ab2c971f34420d2",
+   "title": "系統用蓄電池（蓄電所）を計画している会社へ、送電線の計画に使う調べが始まりました 50kW以上なら構想の段階でも対象、2027年2月15日まで",
+   "link": "https://prtimes.jp/main/html/rd/p/000000076.000195288.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、電力広域的運営推進機関（広域機関）が2026年12月15日に始めた「電源等開発動向調査」を、蓄電所（系統用蓄電池）を計画している会社の目線...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-25T14:40+09:00",
+   "company": "サイエンスエックス株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
   {
    "id": "be9cea5d5f53dcc0",
    "title": "熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定",
@@ -43051,20 +43067,6 @@
    "published": "2026-11-02T17:54+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "トラブル・地域"
-  },
-  {
-   "id": "2b728be5cb565a6e",
-   "title": "エア・スップ・トゥオン湖における452MWの太陽光発電プロジェクトが承認された。",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3BJWmlKOElKSmZKb3JOZnMwb2lkdnEybzJWQWRYTWdPdFJTZTNSaElPTVBSc1oyRmxnME5MUzJIVGNOWWlqRHNlV3REZ1VYREVzUnl6cmJLMUhyZlNCWlRxUFVuOVU1ZTFWZVJseUxTMWdfOWJzNV9OMXBld2FFSjV1ZEZiMTdQS2NlbWtxQXhlb0gxbkFzTGdzNA?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "エア・スップ・トゥオン湖における452MWの太陽光発電プロジェクトが承認された。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-02T17:15+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
   }
  ]
 }
