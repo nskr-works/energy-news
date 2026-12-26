@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:14+09:00",
+ "updated_at": "2026-12-26T23:24+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,20 @@
  ],
  "items": [
   {
+   "id": "f7f1758b42c81e22",
+   "title": "太陽光パネル下のメルロー、スペイン南部の試験で収量2.2％増",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlBFQUFVSDJlZFd6UFdBVUFzb0dZR2dYcHN5b1dlOUJNNUREVUptY1dabzE3OXRYWmQtalRzcTRtanpTSzVjTElRNHlCVUpJTlQ2c2lpSEc1WE40RmtucU1xcjgwaFBreXZZTy1XYzZCSW1EeEVEYk5odTJMQ2VmcUJ5YVR6NnJweldNTlVtVXRmSk8ya3E4WGJnZk1IYlpFbE1nc1NSSHB5RHZueFYtaU9RYWloWXNycHc1Z05FUDFHVkpCUWfSAcsBQVVfeXFMTWJPVFdDVHZ1UVhEaDJSOUpYWDN5UDd5ZUJ0WXZlR2NTaUtPRlF6bmVvSWpOeWFaTnV2Zk1ONWtPSWxvaEFsUk9Ec1h2LURsck5YcXAyTkxvZkhjVVVTaHNpd3kxNE0zRm5wQmJPV0JUeFp5UEtyRkpzSy1ERThCLXVBd3BpVWluUWRzUGhUMmlwZG1JOWJqS3ZvNGxHM0p1anpvLUI0UFVnYXdKRFcxQzg3c1A3SS1qTVZNVnFHOEpJOFpVNnk2a0VTVnc?oc=5",
+   "source": "Vinetur",
+   "summary": "太陽光パネル下のメルロー、スペイン南部の試験で収量2.2％増 Vinetur",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T21:57+09:00",
+   "via": "Googleニュース「営農型太陽光」",
+   "topic": "その他"
+  },
+  {
    "id": "03647063e223481f",
    "title": "電力会社と住宅・建設会社はなぜ組むのか――東京電力と大和ハウス工業の系統用蓄電所提携を読み解くウェビナーを開催",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpMllOSWo1YUJlVDhfUXpyOF9kS0RwREl5TlEzNzdacFFPZHhsRGtKMUg5RnRNOFRSamxKeTlxRk5SckpwRl80OXhQZVROQVlJdG5GMEZLM3NLd21za0lMSWFyN1czTk54VG13?oc=5",
@@ -33,6 +47,22 @@
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他",
    "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "17449cb72f71285a",
+   "title": "年末年始に家族で話題になる空き家・空き地、グリーンエナジーが買い取り。太陽光発電所や系統用蓄電所に再生、特設サイトを公開：山陽新聞デジタル｜さんデジ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VcllZSnNkVVRHQVplczZNaHB4X09ESjFCTkpKcUlWNzE1UVVEQTM0ejA0a3p6aFpjVWtIdGtjNWhQNFRpZUNaNVRzYzZ6blh5bzIyUGptWFoxUlYzWHYxR1VVTUdMQUE?oc=5",
+   "source": "山陽新聞",
+   "summary": "年末年始に家族で話題になる空き家・空き地、グリーンエナジーが買い取り。太陽光発電所や系統用蓄電所に再生、特設サイトを公開：山陽新聞デジタル｜さんデジ 山陽新聞",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-26T15:30+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "topic": "発電所・開発",
+   "storage_topic": "その他"
   },
   {
    "id": "5e284dfadf63354c",
@@ -1124,10 +1154,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-24T19:11+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "ヘキサ・エネルギーサービス合同会社"
   },
   {
    "id": "202dbb06c5fc9c5d",
@@ -43033,34 +43064,6 @@
    "published": "2026-11-04T12:50+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
-  },
-  {
-   "id": "ff9114deac760bf9",
-   "title": "マツダ、PPAや蓄電池導入で再エネ導入強化 サプライヤーにも環境価値供給",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05RFdlZmFoSGlJZjliZUEyWVZ3NHJPbDhEcVhVcXItSWpoY1ZzNDBCbDN0V0VZVVlrVnBhN2hraFpER0d6TWpBVks5X1ZCWVU3b3VJLXBCVThfMm04bTdmVy1SWXlhWXU3RlNFVThxU2hQcU5mampGLUo5SHU?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "マツダ、PPAや蓄電池導入で再エネ導入強化 サプライヤーにも環境価値供給 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T12:36+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "fe5188ec9fcaa714",
-   "title": "パワーエックスと関西送配電、蓄電池で系統接続拒否・遅延などの緩和手段検討",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yVVU2S2xHX0s1R3A4VlNyaFM0djJIbVc1blRyRnVROFhpQnJzQ1VuQzZwM3FoUm1keU9GNXZ2dTUwNUpXTFduUGEwd19LSWk4bWFMWDltUFVubENnMS1CRXlNOUZxa0NQSzhldE5fdVlicHh6RklaLXdRZUo?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "パワーエックスと関西送配電、蓄電池で系統接続拒否・遅延などの緩和手段検討 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T12:22+09:00",
-   "via": "環境ビジネス",
-   "storage_topic": "その他"
   }
  ]
 }
