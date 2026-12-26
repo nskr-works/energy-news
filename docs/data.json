@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:43+09:00",
+ "updated_at": "2026-12-26T16:48+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,48 @@
  ],
  "items": [
   {
+   "id": "5e284dfadf63354c",
+   "title": "中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCMW12eTBNeHFGcXQ2M24yNy12N3VUNjd6bHZUekVoU1hNQ3ctQlZZN1BtMGFhakNiajlyTThEOEU2NjQ0QllVODIzUzlyUVF3b00taUpPRWV6bmFUeUJ3RzVNenJBaUk?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ TBS NEWS DIG",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T14:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "13acb1674481f987",
+   "title": "大規模蓄電所向け高容量蓄電システム 「Mega Power 4000」シリーズを発表",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TbFB1SmNpLW93QUw1X0pEUS1RcmM5MjgtYUtrSFZ2QmFhRXhMQUtNblZvZEE4VXNWenN6bmxVLVo1N2lSb0RPdWM0Z2xyTFg3MG9WQ2d0clJRZ0dsd3RId0t3R3NsbEZGS0w2dE54Yw?oc=5",
+   "source": "山陽新聞",
+   "summary": "大規模蓄電所向け高容量蓄電システム 「Mega Power 4000」シリーズを発表 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-26T13:06+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "e6a42be2468e64ce",
+   "title": "太陽光発電は本当に地球環境を守るのか―中国製への依存脱却を(天野健作)へのコメント",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOXRjU2xOZ29vSDNqR01XRWwzdTlLNGNzQVhGM3pWX2plYmxRMEJUMk8yRHY1Rk9fdHNhOUJQSTZqOWRNYkZMc2N3T1I2UEczZEZZcG9JTTU1S1lpenRjRVVZQmIwNDlkQTQ0Tnl0NV9TcEwxem5ab0xraVBhZllIQkd2RU1nTVZuajUxYmdB?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "太陽光発電は本当に地球環境を守るのか―中国製への依存脱却を(天野健作)へのコメント Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T10:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "d9290fb3cb76b5bb",
    "title": "公認会計士が読み解く「系統用蓄電池投資の財務・税務戦略」【第2回】大胆な投資促進税制と即時償却によるキャッシュフローへの影響",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TQ0RaQlZITmdQTmFIM3N3OWlYQ0ZnemdXNTJMeFdYY3BDY0xnZ016T3RVSFoyS0ptMFB4Z19fTnV2TlhVRlNydQ?oc=5",
@@ -32,6 +74,20 @@
    "published": "2026-12-26T08:34+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "716b51df86719d0c",
+   "title": "太陽光パネルの再資源化促進のための環境整備",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMGstRWV5SEFoZThsbWFidk96SVBSMVNraENPRXZQb2lWVE11cVhOOHp0akJ4d05YV0Zsdmx6SlFvaXFRV29KZVNpTnNGTGNMdVVOblFB?oc=5",
+   "source": "環境省",
+   "summary": "太陽光パネルの再資源化促進のための環境整備 環境省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-26T08:34+09:00",
+   "via": "環境省",
+   "topic": "政策・制度"
   },
   {
    "id": "aefd51bfc75a19d6",
@@ -60,6 +116,20 @@
    "published": "2026-12-26T05:30+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "590c821d600cd185",
+   "title": "蓄電所（系統用蓄電池）の2027年カレンダー 1月に20年の入札、4月に機械のラベルの要件、11月に東北と東京をつなぐ",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yM0o0Z0h2Nmp5MElMNU41NXRkRlZPUEszVkprMEVGelZfOVNWVTZQaEdvYkdhaE02TE5Tc3g0bm1rRkdiU2JzSU1HX0RNNWlUQVZlNHU2bXlOOXJtTDk5cXFSRGZlZUVMXzRvZEtucWFvU3VybEV0QUVlRQ?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "蓄電所（系統用蓄電池）の2027年カレンダー 1月に20年の入札、4月に機械のラベルの要件、11月に東北と東京をつなぐ ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-26T01:48+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "e45d653960cf8d95",
@@ -718,6 +788,23 @@
    "published": "2026-12-25T12:02+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "675b259110737252",
+   "title": "蓄電所（系統用蓄電池）に2027年4月から順に要る予定のJC-STAR、太陽光・蓄電池まわりの製品は197件 うち24件は2027年10月に期限が来ます",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41MVBoc1ZLa2tzOWI5WG1paElMTFJjTDRjd3NncW56Y1hhVFlaUnRoYXZkRE1tZnR1Y1Q5elR0UDBnZTR1SGR5ek1BY1pOd1lEaHo4M0VJTFdtY0hDUXJCTjhKa0lnaXRiU3A0?oc=5",
+   "source": "PR TIMES",
+   "summary": "蓄電所（系統用蓄電池）に2027年4月から順に要る予定のJC-STAR、太陽光・蓄電池まわりの製品は197件 うち24件は2027年10月に期限が来ます PR TIMES",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-25T12:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "topic": "その他",
+   "storage_topic": "その他",
+   "company": "サイエンスエックス株式会社"
   },
   {
    "id": "d54f797e4c47bd7e",
@@ -2191,6 +2278,20 @@
    "company": "レオパレス２１",
    "via": "PR TIMES 新着（直接）",
    "topic": "住宅・自家消費"
+  },
+  {
+   "id": "5d74f47c80253911",
+   "title": "「ペロブスカイト太陽電池の社会実装モデルの創出に向けた導入支援事業」の採択について",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIZVdFNElSeFZnSnNiaGNIaTJwaDQ5UkZOS29vODdveHZIWGtZQVR6M2U2ZW4tLUhCREZCZ0c0MHJqMWJFdWZ4ZzB1S2ltaXhpUmN6Znl5U01vWm40VjZGNmZ6OUp2bUJzbEk4T0hoc3ZCZUFwajNMUTN3?oc=5",
+   "source": "NEXCO 西日本 企業情報",
+   "summary": "「ペロブスカイト太陽電池の社会実装モデルの創出に向けた導入支援事業」の採択について NEXCO 西日本 企業情報",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-23T17:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
   },
   {
    "id": "cbd0833f39e3126b",
@@ -4179,6 +4280,20 @@
    "published": "2026-12-21T17:00+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "発電所・開発"
+  },
+  {
+   "id": "32a1a0ea37386e19",
+   "title": "BIPROGY、Shizen Connectと系統用蓄電池の収益最大化を支援するサービス提供に向けた協業を推進｜プレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kXzZpZGZ5MVFlNGgzdzlfV0JlYm42cjFENW5yUTZWTlB4NjBCOWhRWEZ4Nkh5X1d3SkJhYkcyWjhRZFBLaTdv?oc=5",
+   "source": "新電力ネット",
+   "summary": "BIPROGY、Shizen Connectと系統用蓄電池の収益最大化を支援するサービス提供に向けた協業を推進｜プレスリリース 新電力ネット",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-21T17:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "b39af3011e80fa58",
@@ -42950,124 +43065,6 @@
    "published": "2026-11-04T11:26+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "市場・企業"
-  },
-  {
-   "id": "130190d10cc358c0",
-   "title": "家庭用蓄電池の系統放電を最大70円/kWhで買い取るサービスを開始",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9laUVQaENzRUl6UnoyMnhlQ3ZTcWRmckJkaS1LeXh5ZTlaYjlONm5rSUhQdklmeU5tWDJUNXkzSDVkUXpnSnRJejNlLTJuZmhES216eVpEVTRveTBsMVREckEzOGVIUQ?oc=5",
-   "source": "東京ガス",
-   "summary": "家庭用蓄電池の系統放電を最大70円/kWhで買い取るサービスを開始 東京ガス",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:02+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "家庭用"
-  },
-  {
-   "id": "8aec330b12fcaa25",
-   "title": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8weE9VY3BwamFmZk1EZmF4d0JmRGkzd2lqbk5mUlNHLU5hQkthMVNQbXp4bWdLS2t0dFJlZ2ZCbUJHRmNHek5BUG5KeUJteFpqLUNxR1p5bFg4VWQ4VWNUcWtOWmFkSjNaRWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入 PR TIMES",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T11:00+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "topic": "発電所・開発",
-   "storage_topic": "その他",
-   "company": ""
-  },
-  {
-   "id": "00a9b26727df51d0",
-   "title": "家庭用蓄電池の系統放電を最大70円/kWhで買い取るサービスを開始～「制御に応じた継続的な還元」と「効果の見える化」で低圧DR・VPPの普及を加速～",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hV1RMakowbnRaMUVMQmJacWtJWklPblZSSlYzSDBJRDlwdFBVT1kzak53UXJCR0QwUEZMWnQ0SjhPanlXWUxTUFhkdDNEblhRZnJXaFBXNUduZlFLV3c3anpwNE1iMzl2TWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "家庭用蓄電池の系統放電を最大70円/kWhで買い取るサービスを開始～「制御に応じた継続的な還元」と「効果の見える化」で低圧DR・VPPの普及を加速～ PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T11:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "storage_topic": "家庭用",
-   "company": "東京ガス株式会社"
-  },
-  {
-   "id": "09e3ffe4a6181162",
-   "title": "家庭用蓄電池の系統放電を最大70円/kWhで買い取るサービスを開始～「制御に応じた継続的な還元」と「効果の見える化」で低圧DR・VPPの普及を加速～ | 東京ガス株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hV1RMakowbnRaMUVMQmJacWtJWklPblZSSlYzSDBJRDlwdFBVT1kzak53UXJCR0QwUEZMWnQ0SjhPanlXWUxTUFhkdDNEblhRZnJXaFBXNUduZlFLV3c3anpwNE1iMzl2TWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "家庭用蓄電池の系統放電を最大70円/kWhで買い取るサービスを開始～「制御に応じた継続的な還元」と「効果の見える化」で低圧DR・VPPの普及を加速～ | 東京ガス株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T11:00+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "storage_topic": "家庭用",
-   "company": "東京ガス株式会社"
-  },
-  {
-   "id": "c270d412c66cc68c",
-   "title": "【系統用蓄電池のO&M連携体制を構築】24時間監視・点検・保守を組み合わせた運用支援へ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NM2ZzcXlXRnYwbGdWbE1NQXh3VVJTR0JCM3E5ak9xYWJaWlRiZHRaMThmUzlsZDJVeHhVaDdUZ083Z29pREFZWF9HaHY3S0g4bXQ3NVBrRldBMWNvTVIzYzlEUG01ME5fQjc4MldoRTVJU2RO?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "【系統用蓄電池のO&M連携体制を構築】24時間監視・点検・保守を組み合わせた運用支援へ Excite エキサイト",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T10:45+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "サステナブルホールディングス株式会社"
-  },
-  {
-   "id": "8b232422d6a839e3",
-   "title": "【蓄電関連】RSアセットアドバイザーズ：全国7カ所の系統用蓄電池ファンド運営開始、SBIスマートエナジーと日本蓄電池が共同出資",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOU3ZPT2Y1a0lJb1hoNXk1c3czY2ppRGE5NnFUeVMtSWpFd1NiTXVfSFBEelJBWUpEbmdRVGZHNEE3YlVfZXNNdEktVGtPWm5VV1d2aEdZeHc3MEU4eWk4TUhFWThkbExWUEZzVld2YVdNdw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】RSアセットアドバイザーズ：全国7カ所の系統用蓄電池ファンド運営開始、SBIスマートエナジーと日本蓄電池が共同出資 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T10:37+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "8915780209761961",
-   "title": "【蓄電関連】サンワシステム：系統用蓄電池事業の第1号案件が運転開始、追加5件を受注し2027年に30MW規模への拡大目指す",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qdEtzX01TNHVpaFcyUjBVMER5bkR3OUVVZU1YazJ0blpQMGJjMlRwTDdsbU5XeXN6OEhScHI4YllRbDZUMzZpNW1IdS1UcTEtYVdKZlFidlB0b08xTzZsWGpOTTFBZlhQOTZvMW9KVXZQUQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】サンワシステム：系統用蓄電池事業の第1号案件が運転開始、追加5件を受注し2027年に30MW規模への拡大目指す みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T10:37+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "66252a927b31a10f",
-   "title": "【蓄電関連】ミラリタ：熊本市の系統用蓄電所開発・販売事業で投資ファンド募集、想定年利25％・運用約11カ月で設備完成後の売却収益を分配",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UWE9OVGwxNEpwNEcwTW4waEZUQmFnTEc5Y0d3Uk1Ldl9lT3dJVkxMRmNER3Y0UWlZcmdCOGQ0TW84ekxBcE01RUgyTWVBb2xuZDRKNXRuaDkwemxEUFBjQUlOUmZhX29MNFpadDh0bjllZw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】ミラリタ：熊本市の系統用蓄電所開発・販売事業で投資ファンド募集、想定年利25％・運用約11カ月で設備完成後の売却収益を分配 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T10:37+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
   }
  ]
 }
