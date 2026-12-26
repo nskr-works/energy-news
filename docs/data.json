@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T00:05+09:00",
+ "updated_at": "2026-12-26T10:43+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,62 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "d9290fb3cb76b5bb",
+   "title": "公認会計士が読み解く「系統用蓄電池投資の財務・税務戦略」【第2回】大胆な投資促進税制と即時償却によるキャッシュフローへの影響",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TQ0RaQlZITmdQTmFIM3N3OWlYQ0ZnemdXNTJMeFdYY3BDY0xnZ016T3RVSFoyS0ptMFB4Z19fTnV2TlhVRlNydQ?oc=5",
+   "source": "新電力ネット",
+   "summary": "公認会計士が読み解く「系統用蓄電池投資の財務・税務戦略」【第2回】大胆な投資促進税制と即時償却によるキャッシュフローへの影響 新電力ネット",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-26T08:34+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "aefd51bfc75a19d6",
+   "title": "太陽光発電は本当に地球環境を守るのか―中国製への依存脱却を（天野健作） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmpiTTNMV05uekh1dG9XM19QWW1NZXdfT21BcG9HQWtaWkdSUDg3SVFkUzdOQkFLTGhVUTFPbzhrUW9MZ0U5YzFnVnd0bnY4RVJ2NTBuTjcwTFRMSTNaR0hfRmRVSlAtN3ozRHJVOHFtLUFwNjJMX2RKalNqck9ZMjlROTJRbU5l?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "太陽光発電は本当に地球環境を守るのか―中国製への依存脱却を（天野健作） - エキスパート Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T06:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "7c779a1aba4d94f3",
+   "title": "ニュースファイル 郡山 太陽光発電設備導入の研修会",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5SkM3UFVPdzlsX1FGb2pfWWRKbnh1ZlhYX3JibVZiclhmcDFvNUdfcWNIOUxBSjNucXNSUDZ6WGVGY2lHNU4wTnd0Y05ISXc?oc=5",
+   "source": "福島民報デジタル",
+   "summary": "ニュースファイル 郡山 太陽光発電設備導入の研修会 福島民報デジタル",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T05:30+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "e45d653960cf8d95",
+   "title": "【近所に「蓄電所」ができると聞いたら、まず何を確認しますか？】",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfamdFWElNdG5vY1ExX3RTLThkd1FfcExNbGU2eW1RY0hES09WNWRfUXdaVVMyajF4X1RqOUJicWx0WkhqMjRVdVkzWENzOUItZUYtZkgtYXdUV1UzN3Fn?oc=5",
+   "source": "選挙ドットコム",
+   "summary": "【近所に「蓄電所」ができると聞いたら、まず何を確認しますか？】 選挙ドットコム",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-26T00:53+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
   {
    "id": "7b471cf82cb8069f",
    "title": "蓄電所（系統用蓄電池）や発電所に払う「容量市場」のお金、電気の会社への仮の請求は2027年度分が約1兆4,606億円 前の年度の約1.6倍",
@@ -77,6 +133,34 @@
    "via": "Googleニュース「蓄電所」",
    "topic": "その他",
    "storage_topic": "その他"
+  },
+  {
+   "id": "d9c2de43a58c1aef",
+   "title": "住宅用蓄電池普及の新たな姿!? 低圧VPP が本格始動",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KME1CLXJnY3ZLd3hKUE8zOVpSWFBoR1VJbGxGTFlSejRuOFlKNndMemlseGtqT2hvbDNxeG5DZHA1eW1ldnBva2V6OWhqa280bDRNaGppaFdCVG9B?oc=5",
+   "source": "www.pveye.jp",
+   "summary": "住宅用蓄電池普及の新たな姿!? 低圧VPP が本格始動 www.pveye.jp",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-25T19:24+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "storage_topic": "家庭用"
+  },
+  {
+   "id": "f611660625a949cd",
+   "title": "数少ない安定成長株 普及速度が加速するオンサイト太陽光",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KVFpLT3dtdlRhaXpqNzBKTUVVQTc2MV9MMmlaeFhsYnpDdEpmTTZITnVJMHJodHF6N2s4UWNGSEs0Mm1XczNuNkpONDBoeUgtSC1CRFllT0N6bHNF?oc=5",
+   "source": "www.pveye.jp",
+   "summary": "数少ない安定成長株 普及速度が加速するオンサイト太陽光 www.pveye.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-25T19:02+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "住宅・自家消費"
   },
   {
    "id": "142bba2bc08b6586",
@@ -520,6 +604,20 @@
    "company": "株式会社マーケットリサーチセンター"
   },
   {
+   "id": "7cbd1e0725884b85",
+   "title": "中古太陽光発電所のFIT買取価格は18円と21円が過半数、グッド・エナジー調査",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wa3VNZ2FSVWFWLXVsNVNOVlFwNFd2MVlDNUNTamhLaFk2SFIwOGlUNWoyZzExOGNPcEg2dHZOTmNrS182Xy1GTE0ySjh5V0FSc1FFbVZYZllROFJnZmhzbW84d2tRZnRCZXQ2WGotVFd0SmF3?oc=5",
+   "source": "日経BP",
+   "summary": "中古太陽光発電所のFIT買取価格は18円と21円が過半数、グッド・エナジー調査 - ニュース - メガソーラービジネス plus 日経BP",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-25T13:58+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "政策・制度"
+  },
+  {
    "id": "23319ab4f34a04de",
    "title": "電気代を「高い」と感じる人は80.2％！一方、65.4％は太陽光発電に「興味がない」と回答",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sNC13ZXMwTFBxeUlQNEZIMTRXcmFNQzhoeDlWdWJhRjBRdVJ0UWFjYXRzYldNaExndjVySkgyYi1iZkszeUFKRUxBX09sRXRXWExGWmROU3ZGQUdsRjBj?oc=5",
@@ -673,10 +771,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-25T10:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
+   "storage_topic": "高圧（特高含む）",
+   "company": "株式会社Sassor"
   },
   {
    "id": "31d1aebec2b0d41b",
@@ -708,6 +807,21 @@
    "via": "PR TIMES 新着（直接）",
    "topic": "住宅・自家消費",
    "storage_topic": "その他"
+  },
+  {
+   "id": "4e5f9b23e9c6576f",
+   "title": "ワタミエナジー 群馬県みなかみ町で太陽光発電所の建設に着工 ～ワタミグループのRE100達成に向け、「再エネ100プラン」の電源を拡充～",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11cHVuWTI2TFU2OVhKaXZmcDlBU2tvYUx3TXVxSHVEMHBxU3BDVnJOUFhiWURqYy1lNXZVam02RDZva3dYUXBxVGJLd2pSSEx0Q3BCNFhaOHljYjczTmotWktQbjJYQUZtRVhZ?oc=5",
+   "source": "PR TIMES",
+   "summary": "ワタミエナジー 群馬県みなかみ町で太陽光発電所の建設に着工 ～ワタミグループのRE100達成に向け、「再エネ100プラン」の電源を拡充～ PR TIMES",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-25T09:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発",
+   "company": "ワタミ株式会社"
   },
   {
    "id": "ccd79a74d46558cd",
@@ -1858,6 +1972,20 @@
    "topic": "その他"
   },
   {
+   "id": "0f8f046f5c2ec685",
+   "title": "壁貼り太陽電池でメガソーラー超え",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0lqdmtDYi1HbWJIc0V1aDRaRGl2M2dvTTZrMWRiZ1NWZXJxOUlvRk1QWUFRN2ZKbDBhOXRVT2U3STB6YVc0VDZzUEdzcmM3WXpLVmFYVndURlBUR3RPanRrV3lOTWNkeW1KMmpEdm9fVzloTXJlbW8wdVA5em96Y2FoQ3JDcXBVNlhoMFM0SWk5RUxRS3VkcHQyVEtlZV9vWUg2Z1JkTm11ZjZTWndUZg?oc=5",
+   "source": "日経クロステック",
+   "summary": "壁貼り太陽電池でメガソーラー超え 日経クロステック",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-24T00:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
+  },
+  {
    "id": "55dc02df6d1e25f7",
    "title": "北浜キャピタルパートナーズ、太陽光発電設備工事子会社のトラストコーポレーションを経営陣に譲渡",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SR0FMR09sRkVFOC1LWUtWZGs3dHZnQm9KS3YyLUhEX2hIVTlUWDV1YkxKc0R5anZqV0t5UkRuck1LMFg2UjhXbkJoUmk0NHhiZnFRUDhFQVUxQ0sycm93?oc=5",
@@ -1884,6 +2012,21 @@
    "published": "2026-12-23T23:15+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "fe6053349c0c909a",
+   "title": "蓄電所（系統用蓄電池）2MW・1基の2026年11月の売上は、北海道で月1,638万円、東京で月583万円と、管区で約3倍の差でした（当社の計算・料金を引く前）",
+   "link": "https://prtimes.jp/main/html/rd/p/000000045.000195288.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、出力2MW・容量8MWh の蓄電所（系統用蓄電池）1基が、1か月にいくら売り上げるかを、2025年4月～2026年11月の公表データから、9つの管区ごと...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-23T22:10+09:00",
+   "company": "サイエンスエックス株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "storage_topic": "高圧（特高含む）"
   },
   {
    "id": "c663dbbf3559e208",
@@ -42924,151 +43067,6 @@
    "type": "news",
    "published": "2026-11-04T10:37+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "58ca4ef40f2ae987",
-   "title": "【海外】LONGi：ドイツの18.7MW太陽光発電所に裏面電極型モジュール約2.9万枚を供給、変換効率23.9％の「Hi-MO X10」で年間2100万kWh発電へ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBER1lGY1pmZGNWTGJGT1pTZlVMcFkyenpSejlnVndUNURKajZNdl9Mc3plTTZnUVQ5MjRvSWpZZ2ZSU2lramxMdTl1cXJSQURpd1owcXVDWWQ2NnhCNngzd3VLYmZMQXFCUGlWaG0tZXVadw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【海外】LONGi：ドイツの18.7MW太陽光発電所に裏面電極型モジュール約2.9万枚を供給、変換効率23.9％の「Hi-MO X10」で年間2100万kWh発電へ みんなの広報宣伝部",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T10:37+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "824d3cfa1bb75015",
-   "title": "系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JblpyNEFOc2dGQ2FWX3Z4N2dFOExzeTNWdnZjV0gydnNpSjlvcUVlQkZwSUhuZnRva2FMMHA0dmhJbW43UWpUZU90R2FNOVp5Xy1XQUg1cUVlUnB2Z0JsX0ZLTENPUXcyREE?oc=5",
-   "source": "PR TIMES",
-   "summary": "系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T10:30+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "RIA PARTNERS株式会社"
-  },
-  {
-   "id": "de9f6571a2b1892c",
-   "title": "ペロブスカイト太陽電池の関連企業・製品について整理した「需要波及マップ」特設サイトを公開 量産工場の整備から材料・製造装置・施工・保守まで - 株式会社Lister",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nbFBPWVVKeDFqZnBqZEFnOHlaeVpZd0Q0RW1vYlYtZFlTZHdKR1ROR1ZLX3lsQkp4VXBqcGp5QkNWNTk5NmJyaXV5MV9hdlRvN0QzVnF1YjliTFgzeTkzNEsyWUJRVjZNakE?oc=5",
-   "source": "PR TIMES",
-   "summary": "ペロブスカイト太陽電池の関連企業・製品について整理した「需要波及マップ」特設サイトを公開 量産工場の整備から材料・製造装置・施工・保守まで - 株式会社Lister PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-11-04T10:30+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術",
-   "company": "株式会社Lister"
-  },
-  {
-   "id": "fab06ee1e467a1da",
-   "title": "マツダが再生可能エネルギー導入を拡大 11月より2.2MW等のオンサイトPPAを順次稼働",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1rTDlKaGJtMWJBTzE5MjZYSWhsUGhQWndKTlJVd1dGNnJySDFXUm90R3VkaG93MW5kcC1PdzEzeVlTZ2YyZ1pF?oc=5",
-   "source": "MSRweb",
-   "summary": "マツダが再生可能エネルギー導入を拡大 11月より2.2MW等のオンサイトPPAを順次稼働 MSRweb",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T10:29+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "3655bbb4c3d93330",
-   "title": "マッコーリー傘下Blueleaf Energy、マイクロソフトと日本で太陽光発電PPAを2件締結",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YczRuYkdvVUNZeFR0R2xzTWFZN0hTbDZ1ZDA2dDVvWVNfamItMlIxY2xWVzZwZWltSWFKZVk5UlBEVDBLcUJScElQX1ZwWjlCUmltRm5iQQ?oc=5",
-   "source": "ESG Journal",
-   "summary": "マッコーリー傘下Blueleaf Energy、マイクロソフトと日本で太陽光発電PPAを2件締結 ESG Journal",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T10:13+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "95373ca1323143eb",
-   "title": "グッド・エナジー、太陽光発電所の都道府県別買取契約件数ランキングを公開【2026年4〜9月】",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rQTgyZk1keGxEbmd0OEFQWndfS3pYMzlBWEY1TGVUVHBiWjJQMklBdFVsUWJzZFU5SmRYUTlWX2NZaUUyeEFLeEFMMEdLRVI3cko4SmJ3NUtBNmVpRk8wd1pOanBUdTBqbFE?oc=5",
-   "source": "PR TIMES",
-   "summary": "グッド・エナジー、太陽光発電所の都道府県別買取契約件数ランキングを公開【2026年4〜9月】 PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-11-04T10:10+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発",
-   "company": "株式会社グッド・エナジー"
-  },
-  {
-   "id": "c176a8373aec6830",
-   "title": "厳格規制で普及にブレーキ？ 岐路に立つ営農型太陽光発電「農家を助ける技術なのに…」",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YRXRacFc3aDF0c0Jic0RoNXdVenctRmY4TFZ4QnhZdFdKcXpabXU4SUR6OS04MWpjU2F5c1NMQTVKZ3M4Q19qREdUaG1nYWdqT0h6SlN3?oc=5",
-   "source": "朝日新聞",
-   "summary": "厳格規制で普及にブレーキ？ 岐路に立つ営農型太陽光発電「農家を助ける技術なのに…」 朝日新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T09:05+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "営農型"
-  },
-  {
-   "id": "b39308b44b513678",
-   "title": "大和ハウスの関西初レンタルラボが神戸に開設、壁面太陽光や交流施設を整備：プロジェクト",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ba0tNRDItbnFMc29TUE1EY0tQNXRHNWN0MTF3bXlROU9aWV9fZDdCb0l2ZTQyVWFOb3JnMngyanAwdW1NLWhHMThfcEpxdWtUNTU0Vy1LSUh4dVBaQzQ4cWtJUS1mNmtkSWFlUA?oc=5",
-   "source": "ITmedia",
-   "summary": "大和ハウスの関西初レンタルラボが神戸に開設、壁面太陽光や交流施設を整備：プロジェクト ITmedia",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T09:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "5cf77437fe1d4319",
-   "title": "強化ソーラーPVガラス産業レポート2026：市場規模13270百万米ドルと将来展望",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13cmM4bVFCcW5yc0dtVWRpNkdXNlhNRGQ2VVVHaXVCQkg0cnRid1NJTmZjVGpZc2thNFBlZG51amIyRHVpbURVQ2llT2RXZGFYb0xJMXQzYlZrQ01WaWUzTEhXUEN4X3dXNHc?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "強化ソーラーPVガラス産業レポート2026：市場規模13270百万米ドルと将来展望 Excite エキサイト",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T09:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "aff9fe4f14d55080",
-   "title": "マツダ、地域連携による再生可能エネルギーの導入を拡大 オンサイトPPAと蓄電池システムを活用へ",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51NHN4UV8xN0lyVVNVaUc5UVVia29KMlRwUW4xV1BJU2JULVFQTUVqaWhLX1lweEdMLTUyckZoNC1Jb3pOWTJ1dkl1dGdBYXRBVGpn?oc=5",
-   "source": "LIGARE（リガーレ）",
-   "summary": "マツダ、地域連携による再生可能エネルギーの導入を拡大 オンサイトPPAと蓄電池システムを活用へ LIGARE（リガーレ）",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費",
    "storage_topic": "その他"
   }
  ]
