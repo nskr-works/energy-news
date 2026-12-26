@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:48+09:00",
+ "updated_at": "2026-12-26T20:14+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,11 +20,40 @@
  ],
  "items": [
   {
+   "id": "03647063e223481f",
+   "title": "電力会社と住宅・建設会社はなぜ組むのか――東京電力と大和ハウス工業の系統用蓄電所提携を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpMllOSWo1YUJlVDhfUXpyOF9kS0RwREl5TlEzNzdacFFPZHhsRGtKMUg5RnRNOFRSamxKeTlxRk5SckpwRl80OXhQZVROQVlJdG5GMEZLM3NLd21za0lMSWFyN1czTk54VG13?oc=5",
+   "source": "PR TIMES",
+   "summary": "電力会社と住宅・建設会社はなぜ組むのか――東京電力と大和ハウス工業の系統用蓄電所提携を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-26T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
+  },
+  {
    "id": "5e284dfadf63354c",
    "title": "中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCMW12eTBNeHFGcXQ2M24yNy12N3VUNjd6bHZUekVoU1hNQ3ctQlZZN1BtMGFhakNiajlyTThEOEU2NjQ0QllVODIzUzlyUVF3b00taUpPRWV6bmFUeUJ3RzVNenJBaUk?oc=5",
    "source": "TBS NEWS DIG",
    "summary": "中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ TBS NEWS DIG",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T14:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
+  },
+  {
+   "id": "293720e7b54916dc",
+   "title": "中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ－無秩序な競争抑制",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6eHpyaVM3LTRKNmlzWTA4cmtHejVwcUZxQ0JJWHN0WHdxS0hEejNFMG43WF9fRjZZS1I2RXpMMW9GQ0dMeU1RYldDclBITVU5MVN4V1I2UW5KdkQ1d3Z4QmV2UzdkQVJZMG1BWUQ1MkFPeng2TnZB?oc=5",
+   "source": "Bloomberg.com",
+   "summary": "中国、2027年に太陽光発電とリチウム電池業界の生産能力を規制へ－無秩序な競争抑制 Bloomberg.com",
    "categories": [
     "solar"
    ],
@@ -87,7 +116,8 @@
    "type": "release",
    "published": "2026-12-26T08:34+09:00",
    "via": "環境省",
-   "topic": "政策・制度"
+   "topic": "政策・制度",
+   "company": ""
   },
   {
    "id": "aefd51bfc75a19d6",
@@ -104,6 +134,20 @@
    "topic": "その他"
   },
   {
+   "id": "eddf4a1cbb088392",
+   "title": "競争激化とコスト高 断念相次ぐ系統用蓄電所開発",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SODBheGQ2cWJtaWlZd1NGMnVPbkozcW5hbzRxTFpCRVBUb05UYjM1VWNpdThUTjFxRlNlX3hHSk4zWFp6WjZ6Ykp4RmJGVlp3bUoyd0FzQ1hNUUpN?oc=5",
+   "source": "www.pveye.jp",
+   "summary": "競争激化とコスト高 断念相次ぐ系統用蓄電所開発 www.pveye.jp",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-26T06:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "7c779a1aba4d94f3",
    "title": "ニュースファイル 郡山 太陽光発電設備導入の研修会",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5SkM3UFVPdzlsX1FGb2pfWWRKbnh1ZlhYX3JibVZiclhmcDFvNUdfcWNIOUxBSjNucXNSUDZ6WGVGY2lHNU4wTnd0Y05ISXc?oc=5",
@@ -116,6 +160,34 @@
    "published": "2026-12-26T05:30+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "b022ad0b8ba172d8",
+   "title": "雌伏の太陽光発電",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xNmRuTGJoeV9ycmo5ZldjWnA5VFJkZW5jVFBSZnlDVG40WC14RmY3V09CUElNY0tRVThuQnpQWnVseU9iSU85TkRaN2hveGxPcnNidjFuZ1dSWGI4?oc=5",
+   "source": "www.pveye.jp",
+   "summary": "雌伏の太陽光発電 www.pveye.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T04:01+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "6230d2663baf2993",
+   "title": "苦境のオフサイト太陽光 〝卒FIT〟 とデータセンターに活路か",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNzc0QzNIcF9Jb1RfTUdhcnljSmJFU3ZyTFFjRzA5TVdNeTBNNE5jRFBZajJ2UVZlaERSVjBoX21PQXVyNU9WMWFUckR5SFdwS1ctRFhjV1I4dUNm?oc=5",
+   "source": "www.pveye.jp",
+   "summary": "苦境のオフサイト太陽光 〝卒FIT〟 とデータセンターに活路か www.pveye.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T03:57+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "政策・制度"
   },
   {
    "id": "590c821d600cd185",
@@ -877,6 +949,20 @@
    "published": "2026-12-25T10:00+09:00",
    "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
    "storage_topic": "高圧（特高含む）"
+  },
+  {
+   "id": "8c6dbbd03fc7e4fb",
+   "title": "蓄電所（系統用蓄電池）への国の補助金、5回・94件の置き場所を当社が集計 北海道19件・福岡県13件、東京都など14の都府県は0件",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KX2RVN1pTYlgzUkhpbTBMbWk5Wmp6MThwTzNnUEtuQjRJQXI5VFFFYmViMnJaa0o4TUVGSHV5QWcxSU1ITVlfaGpDTURvbWlMQ2hzNWw0YmR2NU9YMGx0VXhfQXJTdVQ2WlM3WlBqTW45RVNYWmE3NVBIWQ?oc=5",
+   "source": "産経ニュース",
+   "summary": "蓄電所（系統用蓄電池）への国の補助金、5回・94件の置き場所を当社が集計 北海道19件・福岡県13件、東京都など14の都府県は0件 産経ニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-25T10:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "be9cea5d5f53dcc0",
@@ -1859,7 +1945,7 @@
    "published": "2026-12-24T08:30+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他",
-   "company": ""
+   "company": "デジタルグリッド"
   },
   {
    "id": "d2a7efb18042a84a",
@@ -4011,6 +4097,20 @@
    ],
    "type": "news",
    "published": "2026-12-22T05:52+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "2fe147978cea43a1",
+   "title": "データセンター発電と国産AIサーバーを潤す「パワーGX」製造業支援の全貌：ガスタービン能力倍増・高電圧保安実証・次世代革新炉・ペロブスカイト量産投資",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1acjhnX1V6SkdBenZLY190d2llcmh0bDEwdkx5YjRxN29oYUhOSUIyNVZicTVDMjdVQkpjVEVGRkJwMjVYdXJVbkNXbmpULUJHSVBqUVpDQU5uUFlfaHVIR25uWkJWUW8z?oc=5",
+   "source": "さっつーのAIエージェント",
+   "summary": "データセンター発電と国産AIサーバーを潤す「パワーGX」製造業支援の全貌：ガスタービン能力倍増・高電圧保安実証・次世代革新炉・ペロブスカイト量産投資 さっつーのAIエージェント",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-22T05:37+09:00",
    "via": "Googleニュース「メガソーラー・ペロブスカイト」",
    "topic": "次世代技術"
   },
@@ -42961,110 +43061,6 @@
    "published": "2026-11-04T12:22+09:00",
    "via": "環境ビジネス",
    "storage_topic": "その他"
-  },
-  {
-   "id": "b06dcf6e2ac27a5d",
-   "title": "スズキとディーラー、オン・オフサイトPPAで太陽光電力を融通",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkVYSHh3S2pwMFZ1alY3cUxYNjFRWW1xSlBuRVoxM0RUZ3FpZW9WR3JTZGpYdkxDeG5nZVBTU2RKYV9HZ1hXb1NBTWRxdGNTdUZnbVhNMjAwcjVtblBmY0dNQ0xkcVRrNk1VTy14NzRyVjk0Q0k2N2NtVjlvdk5UR3h6OGRjQjRLUGtXaGRNaWY3UQ?oc=5",
-   "source": "日経BP",
-   "summary": "スズキとディーラー、オン・オフサイトPPAで太陽光電力を融通 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T12:13+09:00",
-   "via": "メガソーラービジネス（日経BP）",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "571ff9a995ff8740",
-   "title": "浪江町に大規模蓄電所を建設へ 約2万6000世帯の1日分を蓄電 福島（2026年11月3日掲載）｜中テレNEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUg2VHp5NHJxeHJTanRQS09HUlZpcEZPaEo3SDhEcF9ia29WWE45b3VOMVREQll1MWVyMVRtbVY0NVl1WGxLS2NTQWl1U1NOSXVUeERyWGxVd3gxbjFSVWt4V0trUmdIZDlJYTB2TG5VQjVvU3h0X0VpNl9aN2VzUmV6cTJDa0k?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "浪江町に大規模蓄電所を建設へ 約2万6000世帯の1日分を蓄電 福島（2026年11月3日掲載）｜中テレNEWS NNN 日テレNEWS NNN",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:55+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "3032408a5e255b12",
-   "title": "浪江町に大規模蓄電所を建設へ 約2万6000世帯の1日分を蓄電 福島",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTDc4MHh4SUVCSzRNOHEtdXRHRGNwVVhBWmtrOEFTMDlucGk2TjN6SnplOFVTTU05VTBnQVl0bU84YmVual92cEsycUlVZHpYWVRvX3VNY1E2czExMnZORkZpTy1Qc1d4UE1sTE130gFuQVVfeXFMT09MNzgweHhJRUJLNE04cS11dEdEY3BVWEFaa2s4QVMwOW5waTZOM3pKemU4VVNNTTlVMGdBWXRtTzhiZW5qX3ZwSzJxSVVkelhZVG9fdU1jUTZzMTEydk5GRmlPLVBzV3hQTWxMTXc?oc=5",
-   "source": "Infoseek",
-   "summary": "浪江町に大規模蓄電所を建設へ 約2万6000世帯の1日分を蓄電 福島 Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:55+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "c4f914fb948f774c",
-   "title": "太陽光・蓄電池の補助金を全国1,741市区町村ごとに1ページで。無料サイト「ソラカルテ」が市区町村別の補助金ページを公開",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DTmxCOElYT2xRMUNRWHVFeGlpeUh2eTJVMDJqUnVUUVRXNGo0dkIxVEtPZFp6TjFHa0pPc0M1OURPTlJXZ0t2OFgtU1djejNGTTBWYTFiQlluZTE1dkpsOXI0RVFPblM1YkhR?oc=5",
-   "source": "時事ドットコム",
-   "summary": "太陽光・蓄電池の補助金を全国1,741市区町村ごとに1ページで。無料サイト「ソラカルテ」が市区町村別の補助金ページを公開 時事ドットコム",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T11:46+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度",
-   "storage_topic": "その他",
-   "company": ""
-  },
-  {
-   "id": "6a47a26a770c47f0",
-   "title": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入 ～FIP 移行と蓄電池の最適運",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWk9TSU5PU2E2WjFreFlPRkNGV0stVFZfUXpsV1NyMHZGWl90a0d3M3Mtd1owY0lEdVczSUthWm9WLVg2aC1NVS1CYWp6U3lEaUh2VWNhdXdiZUxKV2MtS3ZfV3dKbkRkS1FRSDlhTDBhYnB6YWJJM0otM1B0cElNaGhYV3lMcUdWWDdBTl93?oc=5",
-   "source": "PR TIMES",
-   "summary": "小豆島太陽光発電所に再生可能エネルギー電源併設型蓄電池を導入 ～FIP 移行と蓄電池の最適運 PR TIMES",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T11:36+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "topic": "政策・制度",
-   "storage_topic": "その他",
-   "company": ""
-  },
-  {
-   "id": "e605782b8ff9024a",
-   "title": "レ・コン・ディン議員は、屋上太陽光発電の発展を促進するために、法的枠組みの改善を提案した。",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEd1Ri0weGlXWXRZdWpnc19CNEJhRW9nS0k3c2p0Z1dTYXkwZXdTOHBwWFlZMXVZai04cHFobTNrYkt6QVBqUVd3bFROY2N2djRUTEVTb0o4TUxQejZqSzRFLTQ5T1Jqam1fTDZzaG5RTHFYenIwbWhaUVFuR3JhY0pJdFZGaUd4eFM3OXloTnp3QzNBTEM2NFVNaUVLYzJza2twOXduUUJqWTBkdVFtcDNweHRHUk9KeTFnMXFnR0RSYmZZbUNzYVZR?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "レ・コン・ディン議員は、屋上太陽光発電の発展を促進するために、法的枠組みの改善を提案した。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:27+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "010a68991b0feb7e",
-   "title": "「Gateway Gulf 2026」開催中：Beyon、太陽光発電への投資を加速させ、グリーンデータセンターのポートフォリオを3カ所に拡大すると発表 Bahrain EDB",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQLWhoMmtZYjVNOXR5WHVZT040OTEtenNDcDRrak1VcURFUnRlRzFxZDktbUw4d3RRSHRPMGlfMzZqVXZnLW9vcmpTV2p3cnZBbkJMN3ZkWTdHdGtwV3c?oc=5",
-   "source": "新潟日報",
-   "summary": "「Gateway Gulf 2026」開催中：Beyon、太陽光発電への投資を加速させ、グリーンデータセンターのポートフォリオを3カ所に拡大すると発表 Bahrain EDB 新潟日報",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:26+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
   }
  ]
 }
