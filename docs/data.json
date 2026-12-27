@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:45+09:00",
+ "updated_at": "2026-12-27T20:23+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,49 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "c361fd808c9b5cc2",
+   "title": "国の蓄電池戦略はなぜ名称ごと変わったのか――「蓄電池・電源産業戦略」への改称を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XWkRkOVJQcV9wVTNiRGRjVUZ0VGxNTlMyc3IteUVrLWlTWWtYZEc2R0xHNVQ1Tk9GUlF0RmZkZm9rbXhQVjlfYmdLdnpqYnVzemlRaDhUdTZOWGFtVHFILUhaNnIteFgxb3RB?oc=5",
+   "source": "PR TIMES",
+   "summary": "国の蓄電池戦略はなぜ名称ごと変わったのか――「蓄電池・電源産業戦略」への改称を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-27T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "4cbff21cb87ec237",
+   "title": "30％超の高利回りうたう商品も、急拡大する「蓄電所」投資の仕組みとリスク",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4QlhDVVcwYXN0dFV1WlppZlhqN2owYmVaTUpYTFhLTVJkMTlWbHpodjdYWW0zckN3QjgwMTMyLVVqcURQZkMtQUZabXBhcWhTck11bUF3?oc=5",
+   "source": "楽待",
+   "summary": "30％超の高利回りうたう商品も、急拡大する「蓄電所」投資の仕組みとリスク 楽待",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-27T18:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "944cac1eed56bc6e",
+   "title": "「蓄電池事業が拡大し、年商100億円が視界に」",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxVmEzMWtJRU1ZR2VWaHJ3Sktyb0ktQy1OVWh4cmR0UFFaR1JfVmMxWld5dVQyV2JRRlJTVm1TdldUUDJMVTZza2Jsd1EyZXNLMUxDV014NEV2bmJf?oc=5",
+   "source": "www.pveye.jp",
+   "summary": "「蓄電池事業が拡大し、年商100億円が視界に」 www.pveye.jp",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-27T16:01+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "storage_topic": "その他"
+  },
   {
    "id": "53352525b0f35cd3",
    "title": "中国の太陽光発電はなぜ多いのか｜世界の設備の約半分を占める4つの理由 – SDGs特化メディア-持続可能な未来のために",
@@ -3519,10 +3562,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-22T18:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
   },
   {
    "id": "8d71138c87b27a20",
@@ -43023,49 +43067,6 @@
    "via": "PR TIMES（太陽光）",
    "topic": "その他",
    "company": "株式会社商船三井"
-  },
-  {
-   "id": "bc0a1ad451c06456",
-   "title": "― ペロブスカイト太陽電池・水素の最前線と、地元金融機関、メディアの視点から「GXを地域企業の成長戦略に」を考える。12月1日（火）まで参加者募集 ―",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51RlhJalVFVzBnaUN0NzAxZzVkT0hZNmU5Z05XNnR1MTVFT1h6SkJlanByeXlSSkNZcWIzTUUyaXRab1VGU0J2WkMwZ2NZbnJKSm02SC1EVXpUNkc4TE45aWRrbUxSVzZ4UEE?oc=5",
-   "source": "PR TIMES",
-   "summary": "― ペロブスカイト太陽電池・水素の最前線と、地元金融機関、メディアの視点から「GXを地域企業の成長戦略に」を考える。12月1日（火）まで参加者募集 ― PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-11-04T13:49+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術",
-   "company": "一般社団法人静岡県環境資源協会"
-  },
-  {
-   "id": "1505f44cf7fb0dd0",
-   "title": "ペロブスカイト太陽電池・水素の最前線と、地元金融機関、メディアの視点から「GXを地域企業の成長戦略に」を考える。12月1日（火）まで参加者募集 ― (2026年11月4日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CY1ZRN0lHSmdhaWduSXFONVdhcHVKOG9YclBDb1hqTVFCb0g4NVZCQkRJV2lSNFBUWkZUV0drLUR2N0NmSHEyV1c4RTdfNnpsbUM5TEZwSlBOeFRaX2d0aU93?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "ペロブスカイト太陽電池・水素の最前線と、地元金融機関、メディアの視点から「GXを地域企業の成長戦略に」を考える。12月1日（火）まで参加者募集 ― (2026年11月4日掲載) ライブドアニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:49+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "967df8cd2804c088",
-   "title": "太陽光パネルのリサイクル、50t以上の廃棄事業者に義務",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SQ3lXdE1uRV9sVzZzdlV2a3hMTkhQS1k1ZEJTbkZJWTN5dFpBcHQ1R285NlYtWnFtR1BydkRlN3BPT28zQjdmXzZNWUxzWWQtVGxXYTktMnlaQ01oVk4tWE5tbkg1Y3lONThZc0RXRVhYQU5T?oc=5",
-   "source": "日経BP",
-   "summary": "太陽光パネルのリサイクル、50t以上の廃棄事業者に義務 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:42+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
   }
  ]
 }
