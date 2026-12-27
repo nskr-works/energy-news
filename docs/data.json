@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:00+09:00",
+ "updated_at": "2026-12-27T16:45+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,34 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "53352525b0f35cd3",
+   "title": "中国の太陽光発電はなぜ多いのか｜世界の設備の約半分を占める4つの理由 – SDGs特化メディア-持続可能な未来のために",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BYUU0UU1tMHB0a3ZZUjNJc2J5V1pSdnZTVW9lSWY4a1ZzX1NOTlZpM1YwbFdtNWFBSkRwSGdLLU0xUWdsS1FLSXIxbFM?oc=5",
+   "source": "MIRASUS（ミラサス）",
+   "summary": "中国の太陽光発電はなぜ多いのか｜世界の設備の約半分を占める4つの理由 – SDGs特化メディア-持続可能な未来のために MIRASUS（ミラサス）",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-27T10:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
+   "id": "67c5dea0299e7085",
+   "title": "【大田原市】約1万平方メートルの敷地に大規模な蓄電所を計画。2028年12月の稼働開始を目指すそうです。",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4dmtoTDJaQXBXM0ZJZGQwNkIzMFBDb19icDczc1dITlRfRTNCWXZOOHNwblo0ZW82a2lCUE5xMzB2WVF0SjZSUXpXUGlJS1FMVF8yT01wNW0tOXlNci0tS0JPNlhWVTd3LWxfMjdwcl9mUQ?oc=5",
+   "source": "地域ニュースサイト号外NET",
+   "summary": "【大田原市】約1万平方メートルの敷地に大規模な蓄電所を計画。2028年12月の稼働開始を目指すそうです。 地域ニュースサイト号外NET",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-27T08:10+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
   {
    "id": "c911cdc89eb989cf",
    "title": "ペロブスカイトが2連覇､2027年の3大テーマ株を読み解く",
@@ -302,6 +330,20 @@
    "published": "2026-12-25T23:10+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "company": "サイエンスエックス株式会社",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "dfb1a35db4b037c5",
+   "title": "中津川市系統用蓄電池設備に関するガイドライン",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTERBcU1YQ3JOV3pKM3V4RmJDM3Z4UkxFWkxCYjUzVGVGTm5NVE80d19kaVRHS2ZyTlVxZnhfUm14SzVENmxfOWs1aWh6TWFTT3hoTHByX1NWT0c3bEZUYld1UVpFSm11NVhuLThfX3cweDJ5THE0S21BMU1WUmVRU2ZB?oc=5",
+   "source": "中津川市",
+   "summary": "中津川市系統用蓄電池設備に関するガイドライン 中津川市",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-25T21:45+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
   },
   {
@@ -1542,7 +1584,8 @@
    "type": "release",
    "published": "2026-12-24T14:03+09:00",
    "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
+   "topic": "その他",
+   "company": ""
   },
   {
    "id": "aad8881257281ab2",
@@ -43023,50 +43066,6 @@
    "published": "2026-11-04T13:42+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "政策・制度"
-  },
-  {
-   "id": "9d7047f3c4da48af",
-   "title": "千葉・幕張で新エネ展示会、「低圧系統用蓄電池」が活況",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR25pXzNMc1NqSmdWa3Q5dFRpOXBVaGVPbUZKWDd2d3JNeWtzSENraEcySlQwQVI2Zzd3cVh2TUxVYXYwYkRnS3RKdGZrTG1PVnRlQTM0cDlxV1FrMWdzWjBWR1c2WDRkZmlyaXp4ZWx1RkpBR2YzelplOXc1M2VUMVEySTg3azFKa2dnSHlXX1U5R1k?oc=5",
-   "source": "日経BP",
-   "summary": "千葉・幕張で新エネ展示会、「低圧系統用蓄電池」が活況 日経BP",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:42+09:00",
-   "via": "メガソーラービジネス（日経BP）",
-   "storage_topic": "低圧"
-  },
-  {
-   "id": "024303a24b82e2dc",
-   "title": "宇久島の国内最大メガソーラー計画、「FIP転＋蓄電池」に変更",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJTnVFbEx0QV9aUmtIa0JxMVdmcEZHTWVndUxsYk9ybzF2YXI5MjRMeVJGdlpseGtzUzJVMFpFdGlLbjNTaFBJOFJMNFJDaEFoZVdjSmxjYWd1VjhGOHhCZmtQSGdpeWZTTlozYm1FeENkUlVY?oc=5",
-   "source": "日経BP",
-   "summary": "宇久島の国内最大メガソーラー計画、「FIP転＋蓄電池」に変更 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:39+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "2d1d04af2ed08250",
-   "title": "都内複合施設でグリーン水素活用、屋根上太陽光で製造",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzQ1NEbzVLTV9GcWkzU3RlYXZIcHh0YzIxeEJ3TmJET1pqVHZ3b2g0MTFmYU5sTVZ0SEVSak1fa29ra3FaU3VOb0RxY29kTnpHRk5uZDhSWTZ2QldzdTJfczY2RE1lVEM0QlNYSHpjdjlMa2Zi?oc=5",
-   "source": "日経BP",
-   "summary": "都内複合施設でグリーン水素活用、屋根上太陽光で製造 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:36+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
   }
  ]
 }
