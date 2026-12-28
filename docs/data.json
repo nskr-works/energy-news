@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:40+09:00",
+ "updated_at": "2026-12-28T15:13+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,70 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "886572d23893f482",
+   "title": "【データセンター時代の新商機】系統用蓄電池ビジネスに注目、1月セミナー開催決定",
+   "link": "https://prtimes.jp/main/html/rd/p/000000384.000096742.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[MIRAI X holdings株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/96742/384/96742-384-0fa18ba1a374fd09d87d0b47d51fa66a-1672x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-28T14:40+09:00",
+   "company": "MIRAI X holdings株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
+  {
+   "id": "997ae426b403708f",
+   "title": "蓄電所（系統用蓄電池）も売る「待機」の値段、東京は1年で7.56円から2.05円に 北海道なども下がり、関西など3つの地域は上昇",
+   "link": "https://prtimes.jp/main/html/rd/p/000000122.000195288.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、蓄電所（系統用蓄電池）も売る「待機」のうち、いちばん速い種類の値段を、1年前と比べました。東京の2026年11月の平均は2.05円で、1年前の...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-28T14:15+09:00",
+   "company": "サイエンスエックス株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "その他"
+  },
+  {
+   "id": "9729855e0fc831b0",
+   "title": "農業と再生可能エネルギーの両立へ、営農型太陽光発電の先行事例を有識者と視察。現場で学ぶフィールドツアーを開催",
+   "link": "https://prtimes.jp/main/html/rd/p/000000016.000181109.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[一般社団法人ローカル・スタートアップ協会] 一般社団法人ローカル・スタートアップ協会（代表理事：斎藤潤一、以下、LSA）は、2027年1月19日（火）、千葉県内で営農型太陽光発電に取り組む先行事例を訪問する現地視察を行います。 本視察では、2つの事業者...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-28T12:15+09:00",
+   "company": "一般社団法人ローカル・スタートアップ協会",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "営農型"
+  },
+  {
+   "id": "1548db84ffe97846",
+   "title": "Tensor Energy、低圧系統用蓄電池のアグリゲーション申込容量が2GWhを突破",
+   "link": "https://prtimes.jp/main/html/rd/p/000000057.000096424.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[Tensor Energy株式会社] 福岡発のエネルギーテック企業、Tensor Energy株式会社（本社：福岡県福岡市、代表取締役：堀 菜々、フィルター ヴィンセント、以下「Tensor Energy」）は、低圧系統用蓄電池のアグリゲーション受託サービスへの...",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-28T12:15+09:00",
+   "company": "Tensor Energy株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "storage_topic": "低圧"
+  },
   {
    "id": "0f99322fc80d2054",
    "title": "蓄電所（系統用蓄電池）を市街化調整区域に置く許可、桐生市と神戸市は条例に明記 「基準が無い」「置けない」と書く自治体は",
@@ -840,10 +904,11 @@
    "categories": [
     "solar"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-25T15:04+09:00",
    "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
+   "topic": "発電所・開発",
+   "company": "マーチャントバンカーズ株式会社"
   },
   {
    "id": "ccebc3fd513a603f",
@@ -43012,63 +43077,6 @@
    "company": "株式会社アールシーコア",
    "via": "PR TIMES 新着（直接）",
    "storage_topic": "その他"
-  },
-  {
-   "id": "2fd7aadc71c22f31",
-   "title": "商船三井／シャープなどとケニア支援、太陽光パネル420枚を輸送",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KNFp5WG1NTVNFZE1uLXB2Z0haT0VJVjBYZHNtb3RKRVEyNTVGZlAtSVh2SEpaU1NRNmdCTTJnMWxteFZPSEFmZTNJLVdyR2tHek5lVA?oc=5",
-   "source": "物流ニュースのLNEWS",
-   "summary": "商船三井／シャープなどとケニア支援、太陽光パネル420枚を輸送 物流ニュースのLNEWS",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:15+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "119b027d40de0861",
-   "title": "太陽光パネルリサイクル法、廃棄50t以上で事前届出必要に 分割廃棄対策も",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZN3p2NndPbUwyVlZnVktIcHJwZnZZNGxsbTFLM1RMM1RKdzYtWWR5d1lQUU1haUZmYTd3Zjd1QU1abWJpOHFuajF2cEJVTDhsTG1zaFJ3T2k5NVY3NDJNN09CekxEQ1UtV25rdUs2VFl0YWJnZmdJNEVPX24?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "太陽光パネルリサイクル法、廃棄50t以上で事前届出必要に 分割廃棄対策も 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:00+09:00",
-   "via": "環境ビジネス",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "7c466beb985309b3",
-   "title": "アドソル日進、東京ガスのエネルギーエンゲージメントWEBアプリ開発を受注",
-   "link": "https://prtimes.jp/main/html/rd/p/000000059.000061250.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[アドソル日進株式会社] アドソル日進株式会社（本社：東京都港区、代表取締役社長 篠崎俊明、以下：アドソル日進）が開発を受注した東京ガス株式会社（本社：東京都港区、代表執行役社長 笹山 晋一、以下：東京ガス様）の「蓄電池ネット...",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-04T16:41+09:00",
-   "company": "アドソル日進株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "617db5e325fb3442",
-   "title": "住宅用蓄電システムの価格実態を把握するアンケート調査を実施｜事業者・導入ユーザー双方から回答を募集、回答者には調査結果サマリー版を進呈",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaVlBaTml0OFhubFhsYU54VGl1WHRNOGl6eXhXZDBLenBqUTF0eGZwblpGSmJOV1M1YWdMTmtHdDRGMy1Hc0dnejB0WFZBdm9RMnN4RThkS3E2eUowWmc?oc=5",
-   "source": "valuepress",
-   "summary": "住宅用蓄電システムの価格実態を把握するアンケート調査を実施｜事業者・導入ユーザー双方から回答を募集、回答者には調査結果サマリー版を進呈 valuepress",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-04T16:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "storage_topic": "家庭用"
   }
  ]
 }
