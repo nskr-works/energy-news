@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T15:58+09:00",
+ "updated_at": "2026-12-29T17:49+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,20 @@
  ],
  "items": [
   {
+   "id": "2c4ff058a118e4d1",
+   "title": "太陽光・民間発電など9団体「地域別電力卸売価格制撤回を」",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLURXUldEdXlxZDB0Zy13bDVnVTIwb1c5UzdmazREdlMyQktsclFhNmJyQThJbEE0eGVYdF84THE1dUo5OElOd2c2b2tGMjRKZXJ3SW5MYnNuSmJJcG9CdXNQVHRNVnItaVJnbFpEOUJGMGhxSWtRUTBZVmg2Vk1xaQ?oc=5",
+   "source": "조선일보",
+   "summary": "太陽光・民間発電など9団体「地域別電力卸売価格制撤回を」 조선일보",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-29T16:41+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
+  },
+  {
    "id": "8c52ab32318c6e7f",
    "title": "外出しなくても、自宅で姿勢と身体を整える習慣を。 体感型・室内運動器具「ソーラーポール(R)フィット」がCAMPFIREにてクラウドファンディングを開始",
    "link": "https://prtimes.jp/main/html/rd/p/000000012.000096639.html",
@@ -32,8 +46,21 @@
    "published": "2026-12-29T15:15+09:00",
    "company": "株式会社YAK-OH",
    "via": "PR TIMES 新着（直接）",
-   "pending_notify": true,
    "topic": "市場・企業"
+  },
+  {
+   "id": "cf8611e3eca8fd19",
+   "title": "荘川蓄電所の開発進捗に関するお知らせ（系統連系・受電開始） 投稿日時： 2026/12/29 14:00[適時開示]",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ONjJUcGE5aXRIbnNfWjVnOGFJdjJUZXI4Nkp3UVRueVFBdHpfOTN0NVVPTlFXS0JmaXBfeVhtX0NSSmw0WnQxSg?oc=5",
+   "source": "みんかぶ",
+   "summary": "荘川蓄電所の開発進捗に関するお知らせ（系統連系・受電開始） 投稿日時： 2026/12/29 14:00[適時開示] みんかぶ",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-29T14:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "7b3d68849e857d53",
@@ -107,6 +134,20 @@
    "storage_topic": "低圧"
   },
   {
+   "id": "402c449ed8afac28",
+   "title": "【再エネ時代の電力インフラ構築へ】グリーンエナジー＆カンパニーとクラダシ、系統用蓄電池の普及に向けた合弁事業の実施に基本合意",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZWdVMEZTb2hZM2tvYXp5RWlQcktiYWdkVXJ1ZkVXbUpMdm52RVhxc3ZIRmJBajNhYWhkOTdVamRDMmdXZmhJYXRmSFJVSjdHcndRQWE3dzZGRGM?oc=5",
+   "source": "山陽新聞",
+   "summary": "【再エネ時代の電力インフラ構築へ】グリーンエナジー＆カンパニーとクラダシ、系統用蓄電池の普及に向けた合弁事業の実施に基本合意 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-29T01:18+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "16a8e96ae7b6fe99",
    "title": "系統用蓄電池 収益シミュレーション（Tensorアグリゲーションサービス）",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tNVRDM3ZBOWNhbjkzSHRITTIxSko3bDhmc3lUcUFyNDFHRHNKQzdhSGVkdHNJU0RjWlBISF9PRVFneVNaVjBVdXVwREdFNWx0M2dWb3lYYUtFbk1kcVc3S1p5WUdSYWVrTmlB?oc=5",
@@ -175,6 +216,20 @@
    "published": "2026-12-28T22:16+09:00",
    "via": "環境ビジネス",
    "topic": "その他"
+  },
+  {
+   "id": "fc101ba08c840d66",
+   "title": "蓄電池運用のバックテスト、2026年10月の収益は月2,342万円",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lT1hSczZ0M1EtQkpmZGlEWEFtUWU4TEhBWjdSNEJ3LURjY1hpQlIweG15RTRpUHcwSTR3U0tfSWw2ajFJT3B3?oc=5",
+   "source": "Dellows News",
+   "summary": "蓄電池運用のバックテスト、2026年10月の収益は月2,342万円 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-28T20:37+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "その他"
   },
   {
    "id": "9c99b72b29e58f1b",
@@ -742,6 +797,20 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xaEVSbDlHZWRjSzFFSDJUeWNiV0RSOE9pLXZTRUg5YUd4RmR1SkFtZ196RTJoSHk3UXlmbXdiNU03dGxLcU13?oc=5",
    "source": "Dellows News",
    "summary": "マーチャント・バンカーズ、ａｕＲＥ社向け太陽光発電所の取引開始 Dellows News",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-28T10:30+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "発電所・開発"
+  },
+  {
+   "id": "ee4ab55d35a14adc",
+   "title": "【画像】au リニューアブルエナジーとのNon-Fit 太陽光発電所に関する取引開始のお知らせ 1/2",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZ21WTWpxcjVZQlRZcEdWMWpWT05mcXhPUFVDZEVhbUI3UTJmc18yeTFIZFRnVzJnOFRMZktBQWxUQjVzTWtSNGFKNDF2YTItZlZyczZEa09BRGJma0RuTGduUFF6MkhMLWtCVG5xSXVkbjdGdlJn?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】au リニューアブルエナジーとのNon-Fit 太陽光発電所に関する取引開始のお知らせ 1/2 ライブドアニュース",
    "categories": [
     "solar"
    ],
@@ -1392,6 +1461,20 @@
    "published": "2026-12-25T17:54+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費"
+  },
+  {
+   "id": "b15faea56529c564",
+   "title": "太陽光発電と次世代技術で農地守れ ヤンマー、岡山でプロジェクト始動",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ieGFZTm1KWFNuY3VyUW1vSG5LYkFVUGJGdWNsNGZHRHRjWWxYVWZ6T3VzTDMtRDlRcjM4VGU3QzRWeUt3NGltWGdwQW84eno3aWdyN240Q08zZHhDenI5dEJtNFBWRmR2cHphUGpyTQ?oc=5",
+   "source": "山陽新聞",
+   "summary": "太陽光発電と次世代技術で農地守れ ヤンマー、岡山でプロジェクト始動 山陽新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-25T17:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "営農型"
   },
   {
    "id": "a66f4fbd71777cd3",
@@ -2923,6 +3006,21 @@
    "published": "2026-12-24T12:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "59521c3c28ba5be7",
+   "title": "蓄電所（系統用蓄電池）でお金を借りた国内の例、当社が確かめた公表は12件 市場の売上だけを元にした例も 公表された額は1か所で約50億〜100億円",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BS0VKczB1Znl4RTZaQWxRQmpHcEF6TGQ1dFhUNEdkOHZMV09uMHp0b2F3ZGw4MzBuV0tGRzBNejI4dmFLZlFGWkYtYkNFcm41ZWpDZkQzd3otSnJzb25OaVh1U0VYRVpxM0ZN?oc=5",
+   "source": "PR TIMES",
+   "summary": "蓄電所（系統用蓄電池）でお金を借りた国内の例、当社が確かめた公表は12件 市場の売上だけを元にした例も 公表された額は1か所で約50億〜100億円 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-24T12:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他",
+   "company": "サイエンスエックス株式会社"
   },
   {
    "id": "df72dce8b3bed689",
@@ -42983,104 +43081,6 @@
    "published": "2026-11-05T14:45+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
-  },
-  {
-   "id": "77bd474a4c2a716e",
-   "title": "ツルハグループ、首都圏48店舗にオフサイトPPA CO2排出年743t減",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KeFJVX0h1VjBOODVCNmRPLVJRWThiZ3lobnJpRDB4WC1xR1dKOEpPbE5ocTNpcEw3c19UeEwzT3hKOVJMaTF3TEhKSnhlODFMZnhKSE9VY01XZ0RFcUFOODFIRjV1TjRWY0JpUHI4YXItNzhucC1pSFhja1g?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "ツルハグループ、首都圏48店舗にオフサイトPPA CO2排出年743t減 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T14:45+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "57adace5f769518e",
-   "title": "蓄電池の海外流出を防げ！ 日産など6社、EVと車載電池を動静脈連携で循環",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JNEJRYXVQaTB5LUxmYWpwYzl3U0dXYVpFVEhSbWZ4RnlSMjlGZVQxU1NoUkYzbjZtWm0wNTJUM3lIRTVfY210SEtvN1pEMGZ0M1gtOUNzZy13bVJNb1VtMGZCQnRPRHhwVGJyQ2VvekdsZzVndVRnYmo5X2s?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "蓄電池の海外流出を防げ！ 日産など6社、EVと車載電池を動静脈連携で循環 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-05T14:45+09:00",
-   "via": "環境ビジネス",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "d9ab6d17c1571373",
-   "title": "福島の東邦銀行、地元・太陽光由来の再エネを28拠点へ 排出量年481t減",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tWGd1OU5TaVBEY1RlbnBTVkc2NldmcUZNSVlwWU5fTk5ERVAyS3BPLXNQM3JJeVV0S3J1cWJaUUJwM29nNnNkR0Q2cXBxSXZXN2Vjbld3OTlzQTV0U2ZvUHJNekdrekEtTkdiOWozNEVaUG9UUXEzUnJkNC0?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "福島の東邦銀行、地元・太陽光由来の再エネを28拠点へ 排出量年481t減 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T14:10+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "5cab9ba2944c01da",
-   "title": "東邦銀行、PPAで県内28拠点に再エネ導入 東芝が太陽光5カ所の電力集約",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tWGd1OU5TaVBEY1RlbnBTVkc2NldmcUZNSVlwWU5fTk5ERVAyS3BPLXNQM3JJeVV0S3J1cWJaUUJwM29nNnNkR0Q2cXBxSXZXN2Vjbld3OTlzQTV0U2ZvUHJNekdrekEtTkdiOWozNEVaUG9UUXEzUnJkNC0?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "東邦銀行、PPAで県内28拠点に再エネ導入 東芝が太陽光5カ所の電力集約 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T14:03+09:00",
-   "via": "環境ビジネス",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "6e5ab1ea92589eda",
-   "title": "デジタルグリッド、系統用蓄電池の取扱量が２５０ＭＷ突破、約１カ月で５０ＭＷ増",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kX25oYWd6RkQ1VEdTakU0bTh2RlB2a1hZc1NSRkFKNVkwM0VRMnVBbERxcFZOeFVrbmw2Q0JDMHNYMkowUTFja2dlQVRPcEJKRGdQSQ?oc=5",
-   "source": "https://kabu-ir.com/",
-   "summary": "デジタルグリッド、系統用蓄電池の取扱量が２５０ＭＷ突破、約１カ月で５０ＭＷ増 https://kabu-ir.com/",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-05T13:56+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "b58ce88677c2b05d",
-   "title": "共に民主党のシン·ジョンフン議員(羅州·和順)が発電公企業5ヶ所を一つに統合し、本社を羅州ピッカラム革新都市に設置する法案の必要性を強調した。 統合公企業が風力·太陽光など再生エネルギー資源を直接調査..",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yYy1ZbEE5YmlkTFhtdnlSSE1PRDBvN01WX1BxbEZHUkxkalVqX0o1clJFUVgxaXMwLVE2ZGJHOHhBcnpvVWU2eVVqdGJGaHhEYThR?oc=5",
-   "source": "매일경제",
-   "summary": "共に民主党のシン·ジョンフン議員(羅州·和順)が発電公企業5ヶ所を一つに統合し、本社を羅州ピッカラム革新都市に設置する法案の必要性を強調した。 統合公企業が風力·太陽光など再生エネルギー資源を直接調査.. 매일경제",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T13:56+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "6795d88c609702e9",
-   "title": "プレスリリース：系統用蓄電池の取扱量が250MWを突破（PR TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ocWRUTEN5NzR6dUp6d1lISDBhS3ROdl9UTE52MTdzM2R5ZGVhZWp6cXFrQTlXckJ6SHgxTmY2d2tuX1BBT3IzZTJBWDVRYXdqYnF1d0xyNWZ1SDdjWGxRYWtOLUVDb1VY?oc=5",
-   "source": "毎日新聞",
-   "summary": "プレスリリース：系統用蓄電池の取扱量が250MWを突破（PR TIMES） 毎日新聞",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-05T13:53+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
   }
  ]
 }
