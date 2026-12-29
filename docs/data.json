@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:06+09:00",
+ "updated_at": "2026-12-29T12:58+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,77 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "7b3d68849e857d53",
+   "title": "【日本蓄電池株式会社】鹿児島県姶良市にて系統用蓄電施設「NC姶良市加治木町蓄電所」受電開始",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40aGFUOTFIMEswcFVJVWdNRDJJSlhpTHhCc214T2E1SUpqN1M5LXJBWDJGZjhaUDlDZGlQbXVreDRKRjMxaUxhaHkzQXhyeENyZGJwVEM3X3BCcDdrNzBRVTFueHpTcDFWZGNCSkdXdVZ1d3V3MXMzc1hRQQ?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "【日本蓄電池株式会社】鹿児島県姶良市にて系統用蓄電施設「NC姶良市加治木町蓄電所」受電開始 ニコニコニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-29T12:30+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "company": "日本蓄電池株式会社",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "9cdf7e2384573275",
+   "title": "日本、ペロブスカイト太陽電池の国際規格づくり主導を重視",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdmJfUmtHVkhyeUJOU3BSTklOVkZaYy1YWEJwcG1OV2VDMkZfblhwZ3d0MlVXWjdsRXRpOGhVZjBpOW1IUVpaUGFPVExpbDRWaVloNkYzZ3V4eHhLYmhwNW5Kcmo5TURqNktWNHhuR0VUUmR1YjVMLTM3ZGRlVVZoQWc2UUw1UEU2UFpGXzRCWEI4Smo1NWdsMkl3?oc=5",
+   "source": "Traders Union",
+   "summary": "日本、ペロブスカイト太陽電池の国際規格づくり主導を重視 Traders Union",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-29T07:22+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "f1f85aab946dbeee",
+   "title": "「ペロブスカイト太陽電池」国際標準化、日本の現在地と主導するために必要なこと",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiQjBIVkp5WGhLWGZDcEs2ZF84d0V4QWRmRnQ2bV9IUjFnYy15Ul84eU9lM0RNUGpKUHNXWVlFSVpqZw?oc=5",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "summary": "「ペロブスカイト太陽電池」国際標準化、日本の現在地と主導するために必要なこと ニュースイッチ by 日刊工業新聞社",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-29T06:02+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "6ae3bc386f5f3131",
+   "title": "【中学受験の良問・社会】「太陽光発電による電気を有効活用するには、どんな電気料金の設定が効果的？」広尾学園で出た「変動価格制」の問題 | 中学受験塾「進学館ルータス」からの挑戦状",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VWm1rcUdxZlpOWjkyenhFdFVrMEwySTJZdU9MY2V4bmRCOTdZYnlsTVlXY1dqVWpyeTA2bjFBbXM2OTR4SjBLSjY0a18?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "【中学受験の良問・社会】「太陽光発電による電気を有効活用するには、どんな電気料金の設定が効果的？」広尾学園で出た「変動価格制」の問題 | 中学受験塾「進学館ルータス」からの挑戦状 ダイヤモンド・オンライン",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-29T04:15+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
+  },
+  {
+   "id": "ea9090e76142ecf9",
+   "title": "Tensor Energy、低圧系統用蓄電池のアグリゲーション申込容量が2GWhを突破 - 写真・画像(1/1)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmTDZSZXg4QnZnV3lTd2M1ckR3QjJXR1BFVVRWOUhweVZKWG5WNUU3c00tQTRVUlFZeUczelphU3RTOGJOaVdQN0lZSXhod0pHdkdLSkhxcw?oc=5",
+   "source": "西日本新聞me",
+   "summary": "Tensor Energy、低圧系統用蓄電池のアグリゲーション申込容量が2GWhを突破 - 写真・画像(1/1) 西日本新聞me",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-29T02:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "低圧"
+  },
   {
    "id": "16a8e96ae7b6fe99",
    "title": "系統用蓄電池 収益シミュレーション（Tensorアグリゲーションサービス）",
@@ -146,6 +217,20 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "市場・企業",
    "company": "川崎市"
+  },
+  {
+   "id": "6b1186c7c4a2aa92",
+   "title": "川崎市と東芝環境ソリューション、リユース太陽光パネルを約5年間検証",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wWm1Rb3BNN3l5Zk5FQUdKRUlsY1hnRHB1SWpJVHhqcnBLQ2xFSHBiT2RtbXd5dHpBenA1dzJTR3dFcGE4Y293?oc=5",
+   "source": "Dellows News",
+   "summary": "川崎市と東芝環境ソリューション、リユース太陽光パネルを約5年間検証 Dellows News",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-28T18:00+09:00",
+   "via": "Googleニュース「FIT・FIP 太陽光」",
+   "topic": "その他"
   },
   {
    "id": "3344d861bc29f6de",
@@ -551,6 +636,20 @@
    "company": "サイエンスエックス株式会社"
   },
   {
+   "id": "fafd03c91f3e4ebd",
+   "title": "売り出し中の蓄電所、動き出す予定は2027年4～9月がいちばん多い 予定の決まった系統用蓄電池の売り案件152件のうち43件 当社が集計",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40OXlZMGNDUnFIUkhZeTd6VjFZQmx4cmxiUzUwRy1wM0ZyZnVhdldsc2c1MjR0cW5GSkF1c3hFV1lJTjBENU92NTIzLWotSW1nMUtVTFJIQWpTS1lTQ3dvRHZ2djFrN3lEMnFBT0FmQ3hDdw?oc=5",
+   "source": "Infoseek",
+   "summary": "売り出し中の蓄電所、動き出す予定は2027年4～9月がいちばん多い 予定の決まった系統用蓄電池の売り案件152件のうち43件 当社が集計 Infoseek",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-28T12:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "2c37d176d2accc02",
    "title": "太陽光の余剰電力を、水素で冬まで貯める。産総研・清水建設、建物付帯型水素システム「Hydro Q-BiC」の季節間活用を実証",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SN2c1c1k0UzhQR3RmdUJpRnBkaXZudWpaQlRlZnFOUlBxVTNkYzNRMTJ0NDNvbDJ1ZENmV1Z2eEVUNHY2OVlSRW5YbFB5cHdKZDR3?oc=5",
@@ -585,6 +684,20 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QcnhOMWROM0VyQTZRTjVTTFlnQzR4aVg2N19CV2g3RDVscVBjXzI0V0RuMXpRRjFHT3lyU0hlRmFFRUc2a2tV?oc=5",
    "source": "Dellows News",
    "summary": "LSA、2027年1月19日に千葉県内で営農型太陽光発電を視察 Dellows News",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-28T11:00+09:00",
+   "via": "Googleニュース「営農型太陽光」",
+   "topic": "営農型"
+  },
+  {
+   "id": "e24fad291c3846e7",
+   "title": "【画像】農業と再生可能エネルギーの両立へ、営農型太陽光発電の先行事例を有識者と視察。現場で学ぶフィールドツアーを開催 1/6 - ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fdUFBZHRKMGc0dmkxWGVqVXRrUklwcTVBQXY5aGlibXF3RlkzelVyWHNWLU1WekN2TWkzeHctRENYMkFxQVdRa3F6VE9YQndhNEZQWEtsWmN6WWR0TlBRdU50VVJtUFQ5eExIa3hEQ21rVzlnY2pB?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】農業と再生可能エネルギーの両立へ、営農型太陽光発電の先行事例を有識者と視察。現場で学ぶフィールドツアーを開催 1/6 - ライブドアニュース ライブドアニュース",
    "categories": [
     "solar"
    ],
@@ -1534,6 +1647,20 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "発電所・開発",
    "company": "マーチャントバンカーズ株式会社"
+  },
+  {
+   "id": "d312475af0bf1661",
+   "title": "蓄電所に関わる2027年の日程、入札や制度変更を月別に整理",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9lcVNCRy1qbWtSZjhxRlFxTzY0ZWR0czA2VVJxZ3NiNDZ5cVZtSThIWEdtbUxKc1JxdHdHWjZRRTJ2ZUY5ZF9z?oc=5",
+   "source": "Dellows News",
+   "summary": "蓄電所に関わる2027年の日程、入札や制度変更を月別に整理 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-25T15:00+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "その他"
   },
   {
    "id": "ccebc3fd513a603f",
@@ -42952,132 +43079,6 @@
    "published": "2026-11-05T13:41+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
-  },
-  {
-   "id": "48b4e829ac70f4a8",
-   "title": "太陽光と風力関連株が急騰 Solar and Wind Stocks Jump. Clean Energy Bulls See Hope.｜【日刊】2026年11月5日号",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9HUmxHTjc0Z1JFTmJudWhGbENXM1VVbWxjOE9GUGt4TlY0UWR0WEthOHJSTEN5Y0ZDZ0N2YjhmVHZDLVpXOG5RMDZYRkg3QQ?oc=5",
-   "source": "バロンズ・ダイジェスト",
-   "summary": "太陽光と風力関連株が急騰 Solar and Wind Stocks Jump. Clean Energy Bulls See Hope.｜【日刊】2026年11月5日号 バロンズ・ダイジェスト",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T13:37+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "cfa13a1ccddf5fe0",
-   "title": "台湾株が一時1000ポイント超下落も太陽光関連が逆行高、民主党勝利の恩恵銘柄に買い",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wX0ppbGc4TEtDWVFVWmJQNFhKR1FsdGNZcEtvRnNEZVkzbl9BWVh3TmtSeS02NzFBZG50bTdtMGZvX1pWelJ4elBwRXhmZkxybDM1OUhKRjhrY1JzbWNvbW9EeGJYdnFPRmdnQ21qcDQ4ME91?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "台湾株が一時1000ポイント超下落も太陽光関連が逆行高、民主党勝利の恩恵銘柄に買い BigGo ファイナンス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T13:35+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "0e76b2e056ada858",
-   "title": "中国A株、前場の売買代金が膨らみ5,393億元 太陽光発電セクターの全面ストップ高で深セン成指1.44%高",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yc1dUVjByUkdESlVJeEtVaWVEUDZrNi1jLTh6N2VjM0dlRDFBSm9iXzNDQmlZbjJpTzhyR3JlLTFfN3prdTI2TjFENGxIcENTZzZDemMyZUZoLWFrWTdNSnRzV0Q4eEZCb195ekN0OWNlazRQ?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "中国A株、前場の売買代金が膨らみ5,393億元 太陽光発電セクターの全面ストップ高で深セン成指1.44%高 BigGo ファイナンス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T13:05+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "dbef3198d362e1ed",
-   "title": "「ポスト系統用蓄電所ビジネス」と題して、株式会社H Energy/株式会社悠Green/環境エネルギージャーナリスト",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94dEJjWk56R2lOZEhEcEtOY0h1U3FzY3pzVHRfZEZZUWNTcE5vZWpFSkZnb0J1NmpsOEJzQTE0dkdHNmFXQUtmUXo1UGQwWXhsUWotVQ?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "「ポスト系統用蓄電所ビジネス」と題して、株式会社H Energy/株式会社悠Green/環境エネルギージャーナリスト ニコニコニュース",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-05T12:45+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "ff3e3509b228718d",
-   "title": "屋上太陽光発電に新たな推進力が生まれる。",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBON2J3V01weENmbjFVS2FVUjlhZ3U0WTJ1Z3NDU2hROE5ldlVZQTc3eTlnVkF6RmNzQzlMbFEyMkFEblR3cmVuOGJTRGg4ZW9pU2hPVHZMSEd2Z3U5WjNoTk1UN09OUjhSTVlkdGRKTllRQQ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "屋上太陽光発電に新たな推進力が生まれる。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T12:44+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "fc70e882006efaca",
-   "title": "系統用蓄電池ビジネス、20年収益をどう確保する？ 長期事業化の要点を解説",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yS2o3WWZlMUJfREhRS1VZbEhrdTZWNlJIMWg0aW5WeWRXSlZKTVpfbzN5TG9VSG1ZcmJXRThuRjRWaEVRalA1SGhiMlpSaTc3MXpRZVRXQWdocXpVWXRnZ1FwdThPNExCR0RURjFGUG5tOE9acXpIang0ckZRSzg?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "系統用蓄電池ビジネス、20年収益をどう確保する？ 長期事業化の要点を解説 環境ビジネスオンライン",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-05T12:25+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "56689845439669ff",
-   "title": "EVシェア倍増！CEV補助金で加速する日本の脱炭素化｜北村和也さんの再エネの達人",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5UEIyTnNwYlFMRnE2QVF0OXYtNWowR3o5Zk42eDJfODFJMGRZTzlPcDVQLThBSDhReGZfZE1GQUd0OXJtblJUQjVXTQ?oc=5",
-   "source": "ソーラージャーナル",
-   "summary": "EVシェア倍増！CEV補助金で加速する日本の脱炭素化｜北村和也さんの再エネの達人 ソーラージャーナル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T12:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "8a105a95901e9d51",
-   "title": "民主党が中間選挙で大勝、マスク氏が「宇宙データセンターは魅力的」と口調変化 太陽光株が一斉急騰",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55c1BBcFQ4d0JvNk1sQ1ZSWm5MNGMzMmowMk1NYWZyZS1oRTZXalhGeFg0aENkVkhhUlFYUS11TEMyOXgwc1BwNnlBYXFPSlNxa3ZEYklyUWgtX0E0MmY3WC1KRmpmcVBYT3pFenJHWHUzTWo4?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "民主党が中間選挙で大勝、マスク氏が「宇宙データセンターは魅力的」と口調変化 太陽光株が一斉急騰 BigGo ファイナンス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T11:56+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "7f45a9dca208091c",
-   "title": "NEXTES の蓄電池が“地域の防災インフラ” に：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wckJMb0xUQjhmYXZWV2FDSEZyX3p4ZmFRS3phZmtqTlo1UmxRRjBQWGkwMUhGWDk5ZDI1Wkc4bmxHQnpKVkZuSlV2NS13bU9LVjVvSTZhQko4c211eG9wS0pkVUp5OUtPY0RB?oc=5",
-   "source": "時事ドットコム",
-   "summary": "NEXTES の蓄電池が“地域の防災インフラ” に：時事ドットコム 時事ドットコム",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-05T11:46+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
   }
  ]
 }
