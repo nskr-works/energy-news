@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T21:58+09:00",
+ "updated_at": "2026-12-30T00:55+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,20 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "115df0c43b2d3f1a",
+   "title": "福莱特、31.25億元投じてオマーンに太陽光発電用ガラス生産拠点を建設へ A株は8.94%急落",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nbGd3S2FDTXNYU1ZOUGFwcmRIR29tSVRkRUlLN0F6OUM1WjF6QU9UbEVGelU4SUlvR2xkVzNtSmNEbUpmVmxwTzh5dUVoOHU1TFVJSmhJOHlmaFAwYWpkR1p3aWFiZl9yUDdCVlZzLXdpYUVU?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "福莱特、31.25億元投じてオマーンに太陽光発電用ガラス生産拠点を建設へ A株は8.94%急落 BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-29T22:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
+  },
   {
    "id": "9c9140ab54d72e31",
    "title": "劣化度がバラバラの中古電池をどう束ねるのか――トヨタとマツダの「スイープ蓄電システム」実証を読み解くウェビナーを開催",
@@ -43070,20 +43084,6 @@
    "published": "2026-11-05T15:14+09:00",
    "via": "メガソーラービジネス（日経BP）",
    "topic": "住宅・自家消費"
-  },
-  {
-   "id": "b873b3d1ba274cec",
-   "title": "カルコパイライト太陽電池の量産、県がPXPを1.6億円支援",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DMExRYUdLTEp3b19xYXM0cldTVVN3VzVRYVRPUE9QNVRIMGhsU3JJUWVsdzVmX3VmMzhBNi1EOFJUaEQtZmdSOC1CT2Z0Smh5RFplOVN1eHh6SnlxMU1oZTI3bkdrN3l5a2hnNnNrcVdHdEcw?oc=5",
-   "source": "日経BP",
-   "summary": "カルコパイライト太陽電池の量産、県がPXPを1.6億円支援 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T15:11+09:00",
-   "via": "メガソーラービジネス（日経BP）",
-   "topic": "次世代技術"
   }
  ]
 }
