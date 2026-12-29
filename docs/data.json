@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T17:49+09:00",
+ "updated_at": "2026-12-29T21:58+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,21 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "9c9140ab54d72e31",
+   "title": "劣化度がバラバラの中古電池をどう束ねるのか――トヨタとマツダの「スイープ蓄電システム」実証を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5idlMyb1FiVW9TN2kwT0JycDQyWHRfY1BURDdzdzQtNmQ4QmRIYWxDZ2dtcGdIS2dLb2dMZndwREpOTkljM0kwOFc1Q1BEZ1lFMlI0cF9mN2stRzJkSVRrNFJPQWo1T1BxSFVn?oc=5",
+   "source": "PR TIMES",
+   "summary": "劣化度がバラバラの中古電池をどう束ねるのか――トヨタとマツダの「スイープ蓄電システム」実証を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-29T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
+  },
   {
    "id": "2c4ff058a118e4d1",
    "title": "太陽光・民間発電など9団体「地域別電力卸売価格制撤回を」",
@@ -302,6 +317,21 @@
    "published": "2026-12-28T18:00+09:00",
    "via": "Googleニュース「FIT・FIP 太陽光」",
    "topic": "その他"
+  },
+  {
+   "id": "85010d4b6c1f34a7",
+   "title": "蓄電池は容量だけで選べるのか――NITEが示した安全性の新しいものさしを読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtTGEyLVJlMHRpT0VfWEtfdmFGWVkwWFBFOTQ1NUYzOGFnLVpkaFItc2pYcldLQVJ2Z0ZHVUNhRXpTMWQwZmhtVG9BSHhmWjdCOFVfOWpnUGxpaVpfcklYUVNIOFZsTDZJb2RB?oc=5",
+   "source": "PR TIMES",
+   "summary": "蓄電池は容量だけで選べるのか――NITEが示した安全性の新しいものさしを読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-28T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
   },
   {
    "id": "3344d861bc29f6de",
@@ -2591,10 +2621,11 @@
    "categories": [
     "storage"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-24T15:15+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "RIA PARTNERS株式会社"
   },
   {
    "id": "3d3f8b4cd1dd54b8",
@@ -43053,34 +43084,6 @@
    "published": "2026-11-05T15:11+09:00",
    "via": "メガソーラービジネス（日経BP）",
    "topic": "次世代技術"
-  },
-  {
-   "id": "7472f3955ce97d3e",
-   "title": "ツルハと東邦銀、オフサイトPPAで太陽光電力を調達",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hV3luaHlmOFBJZmRMQ2tfRVhSekhOcnlWRjZwNUhOZ3cta0hUam1IenJ3Sk9vWWp5ZlRfOTkyWWVjME1wQjF2SzItWUpIWThpNldXbFdVek51ejdHTE5MWmhSd0JfWC1yS3pfeHlzNzZJRnAx?oc=5",
-   "source": "日経BP",
-   "summary": "ツルハと東邦銀、オフサイトPPAで太陽光電力を調達 - ニュース - メガソーラービジネス plus 日経BP",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T15:07+09:00",
-   "via": "メガソーラービジネス（日経BP）",
-   "topic": "住宅・自家消費"
-  },
-  {
-   "id": "c726889a7705656d",
-   "title": "住友重機械、岡山製造所を実質再エネ100％化 太陽光＆CO2フリー電力",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1b1k5SjJCVVlrSnc2QWNLazROeHBNYWNwb0lhYS1idkJmNWFRWTNUR0ROU3c1Zm95N0RZaE54Q2tZT2pCVDJRb0puT3U5d1BXVHhmRHlGVGVNc0VtdER6Qk5xRHprZ2hnRlp3ZDlvVjRIQ1JiYkFCV2xmV24?oc=5",
-   "source": "環境ビジネスオンライン",
-   "summary": "住友重機械、岡山製造所を実質再エネ100％化 太陽光＆CO2フリー電力 環境ビジネスオンライン",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T14:45+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
   }
  ]
 }
