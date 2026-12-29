@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:58+09:00",
+ "updated_at": "2026-12-29T15:58+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,22 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "8c52ab32318c6e7f",
+   "title": "外出しなくても、自宅で姿勢と身体を整える習慣を。 体感型・室内運動器具「ソーラーポール(R)フィット」がCAMPFIREにてクラウドファンディングを開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000012.000096639.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社YAK-OH] [画像1: https://prcdn.freetls.fastly.net/release_image/96639/12/96639-12-95e8fb1d07af2da4356739c250be9c55-1280x720.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&amp...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-29T15:15+09:00",
+   "company": "株式会社YAK-OH",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "市場・企業"
+  },
   {
    "id": "7b3d68849e857d53",
    "title": "【日本蓄電池株式会社】鹿児島県姶良市にて系統用蓄電施設「NC姶良市加治木町蓄電所」受電開始",
@@ -43065,20 +43081,6 @@
    "published": "2026-11-05T13:53+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "34b044f01b6618e1",
-   "title": "「みんなのおうちに太陽光」キャンペーン",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdThaVjIzWEotTTBfbVEzUVRGOXlFSHpsTDFibFJvc0JNOXE5aHZGbEY0ZzZTX0licXRSX0d1dzZoNU4xemQzUjBlRHZkamdKUDhzVVc2SFB0bmhzcTZqdHAtdkJJTEdfa1JEOUd5SFVvWmlFZzdKdC1oUG4xLU4tTW8ySUEtM09DRFhuNTY3ZHp2UQ?oc=5",
-   "source": "大田区",
-   "summary": "「みんなのおうちに太陽光」キャンペーン 大田区",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T13:41+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
   }
  ]
 }
