@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T21:11+09:00",
+ "updated_at": "2026-12-31T00:29+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -46,7 +46,8 @@
    "type": "release",
    "published": "2026-12-30T18:00+09:00",
    "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
   },
   {
    "id": "dbf17b7db8e7ae51",
@@ -60,7 +61,8 @@
    "type": "release",
    "published": "2026-12-30T18:00+09:00",
    "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
+   "topic": "市場・企業",
+   "company": "株式会社マーケットリサーチセンター"
   },
   {
    "id": "5eeb441e118e9983",
@@ -1391,6 +1393,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "036aa50383ab2528",
+   "title": "中国、11年ぶりに電池・太陽光の構造調整…供給過剰にメス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yMjRCS3A3NjlqZTFmaUNsWFBnRHRTMlJZVnVyX0hjU05RUzdBd2w4cDR0djh5cm41Ty1vODc1OUQ5MnRNTHBTOUpxTTU4UjZ4WVRqSUdXcjNlWXRubHViNlFPSkFhODNWM0JCeFE0aUsxWXhW?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "中国、11年ぶりに電池・太陽光の構造調整…供給過剰にメス BigGo ファイナンス",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-27T17:55+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "82bb599508dce067",
    "title": "太陽光発電「高効率電力変換器」の実用化に向け長崎総合科学大学が実証実験(3) | 【長崎】21市町いまコレ！",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CdXBwdzNlX2p1eVpKY2t5TFVWcDBneDdqOUZDRDRQTVJwbGJMblBSam9aRXRDZm0wTDh1LU9KaGhwam81MTk1R2tiaDBEZXFOQ2tveFo1em9QekUyMFJwbC1xeVo3a3Uw?oc=5",
@@ -1445,6 +1461,20 @@
    "published": "2026-12-27T10:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "50c9ca7e3180c550",
+   "title": "ジャパンブランディング、東電と大和ハウスの蓄電所提携を解説する講座",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53cThsOW1QWDc0bFNTSElaYy0xM256azFETU43MTJ2cFI0bnRoV19RRVU5b2ZoTXlhM1dIYlM4cDNYampxem1KUTRWRmJSbU5zNmpXOGJDMk5wRzlBaXI3djZDZGtOZw?oc=5",
+   "source": "とれまがニュース",
+   "summary": "ジャパンブランディング、東電と大和ハウスの蓄電所提携を解説する講座 とれまがニュース",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-27T09:49+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "1458e5351bf9b478",
@@ -3765,6 +3795,20 @@
    "published": "2026-12-24T07:00+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "65bc510284396162",
+   "title": "グリーングロースの河野淳平社長（顔写真想定） - 太陽光発電の収益増支援 グリーングロース（東京）河野淳平社長 - 写真・画像(1/1)",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xY3RNckhrdlJpakljVGhjb3c1eHp4N1RiQm9tVEs4eXpHS0dsdW9zNmlLMmNvOGQ3R3lnOGNLcjBZak1abV9veVpTN19mTG01dkhBMmRkTQ?oc=5",
+   "source": "西日本新聞me",
+   "summary": "グリーングロースの河野淳平社長（顔写真想定） - 太陽光発電の収益増支援 グリーングロース（東京）河野淳平社長 - 写真・画像(1/1) 西日本新聞me",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-24T06:26+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "ae6671768ef22439",
@@ -43034,49 +43078,6 @@
    "published": "2026-11-05T21:03+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
-  },
-  {
-   "id": "5555bfd1657a90a5",
-   "title": "「湖水公園の景観特化型駐車場太陽光」…韓国東西発電、高陽市と再生可能エネルギー普及へ連携",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PR3RlMF9HU3lSd1NUekRRNTZsSUJCTE0zbDlCeVF0TnRPN0l3SGFfMWMtVjdZR2tfVlNxaWx6ZkZpYUhlbFo3TEY5Yk13ekhHX2Zv?oc=5",
-   "source": "매일경제",
-   "summary": "「湖水公園の景観特化型駐車場太陽光」…韓国東西発電、高陽市と再生可能エネルギー普及へ連携 매일경제",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T20:16+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "0b64089c475f9105",
-   "title": "ISMA報告書：インド農業部門は追加で116GWの太陽光モジュールを吸収可能 - ニュースと統計",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY19Hbm5jUE8zY2JQYmUyY3p4N0cxZ2ItQUFsekhGUi05WFhDam11RXRaai1uakdXZXNuTHlaVzlvN3p3QTJMSno3NWY3dUdfcGh5XzdDcWtBM2F2d2dRd3pLcWdoLWlrbU9zX0ZsZU1QSXdSSmd0c2R2eU5wOHZFaTZEMElmSThVdVNFNFU4c2g2RmtDaVRDRG9YVHFzaXp6YnEw?oc=5",
-   "source": "IndexBox",
-   "summary": "ISMA報告書：インド農業部門は追加で116GWの太陽光モジュールを吸収可能 - ニュースと統計 IndexBox",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T20:10+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "海外"
-  },
-  {
-   "id": "34da954e22bca84a",
-   "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】滋賀系統用蓄電所担保ローンファンドID1200』を公開",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wanRmOXRiUjBlZ1BCcWlMNGxJZnhOS014bVdSVHZkWXAwRE4tRUJ3ZEdXNlpvOGZPUU9vQ1luejdsY0ZWOW1ZczE0U2huS2JLN0x4VzZNQm1HS1FWVERFZlRPSkVIckxIVkE?oc=5",
-   "source": "PR TIMES",
-   "summary": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】滋賀系統用蓄電所担保ローンファンドID1200』を公開 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-05T20:06+09:00",
-   "via": "PR TIMES（蓄電池）",
-   "storage_topic": "その他",
-   "company": "SAMURAI証券株式会社"
   }
  ]
 }
