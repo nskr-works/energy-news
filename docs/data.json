@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:12+09:00",
+ "updated_at": "2026-12-30T15:09+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,22 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "13fcc99a407f793d",
+   "title": "太陽光発電コラムの閲覧上位10記事を分析、安全管理・制度関連の5記事が閲覧数の58.9％を占める",
+   "link": "https://prtimes.jp/main/html/rd/p/000000014.000175029.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社グッド・エナジー] [画像1: https://prcdn.freetls.fastly.net/release_image/175029/14/175029-14-1831a666bbd4bce76e9ca9815cd168f6-1672x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-30T13:40+09:00",
+   "company": "株式会社グッド・エナジー",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true,
+   "topic": "政策・制度"
+  },
   {
    "id": "166f5171099a90aa",
    "title": "ヨウ素用いた電池普及へ 規制の一方で新技術開発 注目浴びる太陽光発電 【２０２６年ちば回顧】（４）",
@@ -43067,20 +43083,6 @@
    "via": "Googleニュース「太陽光発電」",
    "topic": "市場・企業",
    "company": "株式会社マーケットリサーチセンター"
-  },
-  {
-   "id": "8d46d1a5739905ce",
-   "title": "【フォトギャラリー】厳格規制で普及にブレーキ？ 岐路に立つ営農型太陽光発電「農家を助ける技術なのに…」",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91OTFjS0Roa0xPRmNxLWl2TWNHT2JNc2d6QlZwTXFQSF9qc3YzYllYMGFhNkM3QnpQMUNNUVhHSWNrVk1NOHhIRzQ1UFZrODBiOVdYcVdB?oc=5",
-   "source": "朝日新聞",
-   "summary": "【フォトギャラリー】厳格規制で普及にブレーキ？ 岐路に立つ営農型太陽光発電「農家を助ける技術なのに…」 朝日新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T15:52+09:00",
-   "via": "Googleニュース「営農型太陽光」",
-   "topic": "営農型"
   }
  ]
 }
