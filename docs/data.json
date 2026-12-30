@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:36+09:00",
+ "updated_at": "2026-12-30T21:11+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,63 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "ce8e87b0c4175d81",
+   "title": "大きな1件より同じ規模を各地に――ブルースカイエナジーの系統用蓄電所4拠点運転開始を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uV1VrVzg3enRuN0w1bkxHOHNZX05ic0V0V016YmxWeUpCNVE0NlJRNjZ6U1M1bVVDdDM5X2lndE9XQTVHMGFkM0JkYm9DZzRrWmYzTlBSRG43RW9nd01sYkVGUUI4X2syaWpJ?oc=5",
+   "source": "PR TIMES",
+   "summary": "大きな1件より同じ規模を各地に――ブルースカイエナジーの系統用蓄電所4拠点運転開始を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-30T18:30+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他",
+   "company": "ジャパンブランディング株式会社"
+  },
+  {
+   "id": "27aab88c74662e08",
+   "title": "蓄電池を「作るための設備」を誰が作るのか――日立など9社の新会社「スイフトファブエナジーシステムズ」を読み解くウェビナーを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZVkFSbUJyTHFVSTVTWFVLVUptVHY0bVdsZ3h3ZDBLRTdyVTQ3RGVyZ3VfNXdBT2J1dFNfQWdGaXlQaEg3ZXZfV2psMUd3ZXliRTJuOUpzSFoyYTkyNnFDSGxEdnIxa1lQdnFz?oc=5",
+   "source": "PR TIMES",
+   "summary": "蓄電池を「作るための設備」を誰が作るのか――日立など9社の新会社「スイフトファブエナジーシステムズ」を読み解くウェビナーを開催 PR TIMES",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-30T18:00+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "dbf17b7db8e7ae51",
+   "title": "ポリウレタン製ソーラーパネルフレームの世界市場（2026年～2032年）、市場規模（フラットフレーム、チルトフレーム）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GRDRwQTM3cUdxUUZBaExFcmktck5BNU03YzZSUFN6WERhdEQ5NXdiNzE5YmhjYWhLUUozazBPNV9jLWdMN1NZ?oc=5",
+   "source": "Newscast.jp",
+   "summary": "ポリウレタン製ソーラーパネルフレームの世界市場（2026年～2032年）、市場規模（フラットフレーム、チルトフレーム）・分析レポートを発表 Newscast.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-30T18:00+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "市場・企業"
+  },
+  {
+   "id": "5eeb441e118e9983",
+   "title": "日本蓄電池、鹿児島県姶良市の蓄電施設が受電開始",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00SEhhTGVwSUQ4a1JRR0toVUw2YU05UkRuLUtLdEZnalNUZFR5MDlMel9IN1ZBdFcwZjhKZ3pFcmVkc0dhLXJn?oc=5",
+   "source": "Dellows News",
+   "summary": "日本蓄電池、鹿児島県姶良市の蓄電施設が受電開始 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-30T17:22+09:00",
+   "via": "Googleニュース「需給調整市場・長期脱炭素電源オークション」",
+   "storage_topic": "その他"
+  },
   {
    "id": "867c63de121310be",
    "title": "「水郷めぐり」の先駆的業者が事業終了 米原市で系統用蓄電所お披露目 滋賀県の2026年を回顧",
@@ -744,6 +801,20 @@
    "topic": "次世代技術"
   },
   {
+   "id": "ee28dc89ccb87c6c",
+   "title": "プレスリリース：蓄電所（系統用蓄電池）の場所選びに 北海道・東北・東京を海底でつなぐ送電線、動き出すのは早くても10年近く先 公表の工期を当社が足した見通し（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45aGJuUjlKOWhsT1hGT0VUSlhmLTllb1g5QjJuNUV1MUpOVTlpZDc4UjM1V0hPQm9ZdG1YQ2NfSVZ3RW53QTBxMm1BSU9NZGhSTWQ0aGhqNWdSTmdQY2JmYTBvTExkcWt6?oc=5",
+   "source": "毎日新聞",
+   "summary": "プレスリリース：蓄電所（系統用蓄電池）の場所選びに 北海道・東北・東京を海底でつなぐ送電線、動き出すのは早くても10年近く先 公表の工期を当社が足した見通し（PR TIMES） 毎日新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-28T15:23+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "9205ad94dd04607e",
    "title": "エコ革、埼玉県嵐山町で系統用蓄電所を開発・施工。ファイナンスリースを活用した設備導入を実現",
    "link": "https://prtimes.jp/main/html/rd/p/000000004.000187675.html",
@@ -1374,6 +1445,21 @@
    "published": "2026-12-27T10:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "1458e5351bf9b478",
+   "title": "太陽光発電について",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YX2xFa3FTWFVJRGVNTXVJeWxrVzdLcmpSOWxWdG5CTm1pWkJheUQ3R3k3bkRKREJhRHJOU2hqQUZJbTlQQjZnUkM3WFk1OGhmMDFxT3NHTGhvaEdBTnh1cW1OWjk4R0lOOEE?oc=5",
+   "source": "経済産業省",
+   "summary": "太陽光発電について 経済産業省",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2026-12-27T09:15+09:00",
+   "via": "経済産業省（Googleニュース経由）",
+   "topic": "政策・制度",
+   "company": ""
   },
   {
    "id": "67c5dea0299e7085",
@@ -3805,6 +3891,21 @@
    "published": "2026-12-24T05:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "186cac7c820bb765",
+   "title": "リチウム蓄電池廃棄物等に係る廃棄物処理法施行規則改正の概要",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxVGNQVGRJQ3VrYmN6VmNlY1VqbkZYdHFNd3pSNUlZR2RtYWt3dE5Xck9TemVGcmhwOG44LVhxS081R1FFdWdHZjhjdWgtdk15YmJ5UXJn?oc=5",
+   "source": "環境省",
+   "summary": "リチウム蓄電池廃棄物等に係る廃棄物処理法施行規則改正の概要 環境省",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2026-12-24T02:25+09:00",
+   "via": "環境省",
+   "storage_topic": "その他",
+   "company": ""
   },
   {
    "id": "0f8f046f5c2ec685",
@@ -42976,109 +43077,6 @@
    "via": "PR TIMES（蓄電池）",
    "storage_topic": "その他",
    "company": "SAMURAI証券株式会社"
-  },
-  {
-   "id": "c00bdc59efc40ce2",
-   "title": "太陽光発電普及の取り組みを評価 長野県が「ソーラーウィーク大賞」特別賞",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rd3M2c1FBNkczdDEwRnZhb0tSMWxJUnV4WUhkbkhMc0M1enRVcU1UUU8zSGVQV2k2TVpVc2dyU2JzR2pHQzdJRDR4S3ByTU5HcS03a1ZsMmYwSEYxanNfQ1VkUGJPZk1tU0kwUk1MNkk?oc=5",
-   "source": "信濃毎日新聞デジタル",
-   "summary": "太陽光発電普及の取り組みを評価 長野県が「ソーラーウィーク大賞」特別賞 信濃毎日新聞デジタル",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T19:31+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "c0eed83d52405cf1",
-   "title": "福島市がメガソーラー規制強化 事業者の責任や義務を拡大 条例改正案を12月市議会に 来年4月施行へ（福島テレビ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbmhDajM5QWpnNXFMRjl0U3VmMDBVT2FxWHJHSlgya015YmlOYllZc1dzR1NRUHBCWndwNk5MT1RoUENnTDF3aE90b1dYMEZZWGNlUXh6b1dWSWRFVEgzRXp1WGNSZEZLcW00eTdlWm1NV092elp5SWVnU3lvMVk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "福島市がメガソーラー規制強化 事業者の責任や義務を拡大 条例改正案を12月市議会に 来年4月施行へ（福島テレビ） Yahoo!ニュース",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T19:22+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "eb4a92b95c41b2ab",
-   "title": "福島市がメガソーラー規制強化 事業者の責任や義務を拡大 条例改正案を12月市議会に 来年4月施行へ：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWMWlwcElCajF4cjRaNkFhWkpWanN5WE1xZF9sMUliWXdxZUM2UHhReDg4WmtxeVI5d3laNWpFTHRveENCWGFJSHFadWpKdEZfYXA4OEFJMktPTGlkbnBHVnRIVFR3Y3FxbXlGamtnVklDZGlwc1Yxdkp3?oc=5",
-   "source": "FTV 福島テレビ",
-   "summary": "福島市がメガソーラー規制強化 事業者の責任や義務を拡大 条例改正案を12月市議会に 来年4月施行へ：ニュース FTV 福島テレビ",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-05T19:21+09:00",
-   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
-   "topic": "政策・制度"
-  },
-  {
-   "id": "3aa257f210d84c62",
-   "title": "外付け日よけ、太陽光発電・蓄電池の設置にかかる支援について 健幸エコハウス普及促進補助金",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd2E2c3lRWVVnMk1kN1U3VmQ4QXI3MnN4UDZjRnBZOHQyaTZOM0ZBaklKRE9uR0tOUDVPWXRqdXJHcnFpY05QTk5taXh1eEZYVW5iWjNRU2NxYm1Sb3RfSHFGV3hBVlJ0NGlPaU1Xc0FHMWJfLWd5Y3F5dGRaWWxpNHdn?oc=5",
-   "source": "草津市",
-   "summary": "外付け日よけ、太陽光発電・蓄電池の設置にかかる支援について 健幸エコハウス普及促進補助金 草津市",
-   "categories": [
-    "solar",
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-05T18:43+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "政策・制度",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "38fe97e53cea7fad",
-   "title": "Energy Vaultと蓄電システムの供給・事業協業に関する戦略的パートナーシップ契約を締結",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41anBzbWtxeDMtVWJ6Ym9kVUY3QUtsa1FfZXRfSWo1UDFZbDBqdXZfQW03UnMzSV8zSXp5cWxzeVcwWnBmblZrNTFFUWcwZHZ6VmtnVFpSNHVaNkptNUNvS0FhNS13NjR6Znc?oc=5",
-   "source": "PR TIMES",
-   "summary": "Energy Vaultと蓄電システムの供給・事業協業に関する戦略的パートナーシップ契約を締結 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-05T18:30+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他",
-   "company": "株式会社パワーエックス"
-  },
-  {
-   "id": "285b8405d9d6fe2b",
-   "title": "系統用蓄電池は着工から運転開始まで何か月かかるのか――規模別の工期を読み解くウェビナーを開催",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lS0d6QnBRZ09Tc0w3SW9fNVczMS1KTHVLRUs2RTV6NlFmbXZHR2RqamRlRmR3VlZNVFhmdnBiRWxTc0JSajNZRHhhZmRYOU55SExrUnhWM2JPRHRXemU4NGFuZ2tBVmFjb3c?oc=5",
-   "source": "PR TIMES",
-   "summary": "系統用蓄電池は着工から運転開始まで何か月かかるのか――規模別の工期を読み解くウェビナーを開催 PR TIMES",
-   "categories": [
-    "storage"
-   ],
-   "type": "release",
-   "published": "2026-11-05T18:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他",
-   "company": "ジャパンブランディング株式会社"
-  },
-  {
-   "id": "f74273fc3e3f0257",
-   "title": "米国で注目が集まる「ポータブル電源＋ソーラーパネル」、Jackery製品がAmazon関連カテゴリーでトップ3を独占※2※3",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XMXVaNldndXJpa0FQX25lTEFDa1FROWJmUGwyX2NnQ2Vxb1hmV1RPVmZfbURoazRRNTlnbWtCTVpPOTBKd0xMVlkzWWRoUjEtYjF2TllRVU9wNVBFeXNmdmcyQ1UzZmJIQWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "米国で注目が集まる「ポータブル電源＋ソーラーパネル」、Jackery製品がAmazon関連カテゴリーでトップ3を独占※2※3 PR TIMES",
-   "categories": [
-    "solar"
-   ],
-   "type": "release",
-   "published": "2026-11-05T17:49+09:00",
-   "via": "PR TIMES（太陽光）",
-   "company": "Jackery Japan",
-   "topic": "海外"
   }
  ]
 }
