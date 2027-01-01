@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T22:07+09:00",
+ "updated_at": "2027-01-02T00:59+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -1153,6 +1153,20 @@
    "type": "news",
    "published": "2026-12-29T01:18+09:00",
    "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "e8c075640dd253b3",
+   "title": "日本蓄電池、奈良県高市郡の蓄電所に系統用蓄電池を設置",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5XLURvT0NLT2lhdXFtZTNuYmp3Nmh2ZHE1TEEtMElKcnRNcVd5OE9VdkNZN3NCOGQ0eGlZVG1UeUV5VmpwNlVJ?oc=5",
+   "source": "Dellows News",
+   "summary": "日本蓄電池、奈良県高市郡の蓄電所に系統用蓄電池を設置 Dellows News",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-29T00:28+09:00",
+   "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
   },
   {
@@ -43048,20 +43062,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tQjE5ZU1OcXNjaThJSGR6LUpPWDVnY3Z5T0lacGtpdVNja2stTUFNeDBGTDJ6ZFdWN1JINkswNGVFNWk3aHE4UXY2UWJ0TGRTUzdXX1Ewb09qVmdUSWU5Qy1kSjU0MmtzcWE3b0FGRVRNQQ?oc=5",
    "source": "みんなの広報宣伝部",
    "summary": "【蓄電関連】カンエイ・TERAS・Bluefield Energy：出力2MWの系統用蓄電所を共同開発、AI活用の市場運用と非常用電源を両立 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-07T10:43+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "c99a1d4dd8c1e230",
-   "title": "【蓄電関連】グリーンエナジー＆カンパニー：神戸市で容量8.1MWhの系統用蓄電所が完成、出力約2MWの設備を企業に引き渡し",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XTmtwNHZfVDdWN3J2amhIcklfRVluSVk5bEFoU283NGYtcDN4NUJKZXR1eDdVbVBmdVVmb1drelhzbGRRM1NUN21oSjBBT0hFN293Z1Zka29XbXpPRUVLeTk1NGlTS0FtZ2E1UlFKdDBRQQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】グリーンエナジー＆カンパニー：神戸市で容量8.1MWhの系統用蓄電所が完成、出力約2MWの設備を企業に引き渡し みんなの広報宣伝部",
    "categories": [
     "storage"
    ],
