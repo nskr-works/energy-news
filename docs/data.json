@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T17:53+09:00",
+ "updated_at": "2027-01-01T22:07+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,20 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "c5b88895f2d45024",
+   "title": "電力運用へ松江に蓄電所建設 ちゅうぎんエナジー、２６年度中に",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQazhlNHNtZWtLMEt1MmhaSjFPX3kzMEpuNjFldG1qSXVSdWtyZFZzWlZKSi1xaDM4Wk9QbGNHQ1BXOTFVM0hqbll5UUtERjUwOHc?oc=5",
+   "source": "山陽新聞",
+   "summary": "電力運用へ松江に蓄電所建設 ちゅうぎんエナジー、２６年度中に 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2027-01-01T20:48+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
   {
    "id": "4fb16de7f80676c5",
    "title": "スマートソーラーコンパクターの世界市場（2026年～2032年）、市場規模（大容量、標準容量）・分析レポートを発表",
@@ -63,6 +77,20 @@
    "topic": "住宅・自家消費"
   },
   {
+   "id": "acbd4678e481717a",
+   "title": "大和ハウス工業の系統蓄電所に蓄電システムを納入",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vM2NYenkzbFZLSVg3WXlHYnJuNXB1SFNmYUhicDNONldfcWZMaGFIaHlKeVZ5c1hCSjB1VVRJZjczNzBSam40Ni1aNzhFX0tjVkxmeXhydzlQQ3J2MDZFNHJ3ME5VWU0?oc=5",
+   "source": "山陽新聞",
+   "summary": "大和ハウス工業の系統蓄電所に蓄電システムを納入 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2027-01-01T10:43+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "f55109175b796d50",
    "title": "【家電総合特集】太陽光発電、住宅用の普及順調 「GX ZEH」が追い風に",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIQ18wYTNrZ1ZaY0U1V3hjYzJoTWE3clFaQ2gzMkUxZFRLYTQ0LTZQX3BMdEt1MjlVNHA3V2plTnFCWmEwenR6Y3M4S3VXMkwtSkE?oc=5",
@@ -75,6 +103,20 @@
    "published": "2027-01-01T07:47+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "住宅・自家消費"
+  },
+  {
+   "id": "d400898870b86b47",
+   "title": "関西電力の蓄電池オンサイト導入サービスで蓄電システムが採用",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVDN6YTZTNllIbko3d2xJLW12RjFaTmtnN2g5a05raC11bzY1YXhfUExONUdBYU96OXFlX0VSeVNZQW94MGZhVnZfdEpvaGxUQUtpMk5LdFlDbGZLS0kyWXpkRlVBR3FseXhud2RFVkI?oc=5",
+   "source": "山陽新聞",
+   "summary": "関西電力の蓄電池オンサイト導入サービスで蓄電システムが採用 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2027-01-01T07:17+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
   },
   {
    "id": "d7a71887983a3be4",
@@ -133,6 +175,20 @@
    "published": "2027-01-01T00:00+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "政策・制度"
+  },
+  {
+   "id": "799fd97f2e67417f",
+   "title": "千歳に系統用蓄電所、27年1月稼働へ 市内で開所式",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlFPMjNQNllVb2h2VlFGQVJrUmdKbGdDZjVDUnJ0ZUptdkFxOTJfWUhxcjM5UnFwbjV3clhNUlhBYmlYcEFfek0zRnVNcndpTTF0NWlndFl2a01xd0xHQzBPZkdweTdsSFZQbnpqZ1FrOUVxNEZIR0FlNVhwTEZjTGEzVTQ4SU5P?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "千歳に系統用蓄電所、27年1月稼働へ 市内で開所式 北海道新聞デジタル",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-31T23:34+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
   },
   {
    "id": "898a55830c4945a6",
@@ -535,6 +591,20 @@
    "topic": "住宅・自家消費"
   },
   {
+   "id": "fc18a7f1831c91e5",
+   "title": "屋上太陽光発電の開発に関する法的情報の普及を目的とした会議。",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzBpUkZjQXM1TGZENkZJVXhSYkZJdkE0a2JVMk5sZ292T3U2MGE5bWhTV0xuUWI0U0NUay1wTEN0STlObWJ2blZTcjdjdFRqX3pac2plcGhWVXFtaGw1cGJ0ZEVjX0txbXZsVFJYQXVIemV6MjV6bzN2alZEMlRzT0ZQMEpYRFprbWIxU1RCV3MyT2M?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "屋上太陽光発電の開発に関する法的情報の普及を目的とした会議。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-30T13:47+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "13fcc99a407f793d",
    "title": "太陽光発電コラムの閲覧上位10記事を分析、安全管理・制度関連の5記事が閲覧数の58.9％を占める",
    "link": "https://prtimes.jp/main/html/rd/p/000000014.000175029.html",
@@ -846,6 +916,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "5324f1eb69ee8b39",
+   "title": "倉元製作所(5216)の今後を分析｜ペロブスカイトで大化けするか？東北電力との実証と赤字31億円",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZZU5EbmZlVU9vWlRJMzMwY3hkMUlIeVpzWkFWUFBuQzBleVNHSGdGaElwTm82Qy1GX0NNVk1uZVoxa3RkbVpxRGhON1dRN3dnNW1oaVcwRExLZw?oc=5",
+   "source": "日本投資機構株式会社",
+   "summary": "倉元製作所(5216)の今後を分析｜ペロブスカイトで大化けするか？東北電力との実証と赤字31億円 日本投資機構株式会社",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-29T17:00+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
    "id": "2c4ff058a118e4d1",
    "title": "太陽光・民間発電など9団体「地域別電力卸売価格制撤回を」",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLURXUldEdXlxZDB0Zy13bDVnVTIwb1c5UzdmazREdlMyQktsclFhNmJyQThJbEE0eGVYdF84THE1dUo5OElOd2c2b2tGMjRKZXJ3SW5MYnNuSmJJcG9CdXNQVHRNVnItaVJnbFpEOUJGMGhxSWtRUTBZVmg2Vk1xaQ?oc=5",
@@ -1070,6 +1154,22 @@
    "published": "2026-12-29T01:18+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "150295379a33ae48",
+   "title": "米新エネルギー法、太陽光企業に家庭用蓄電池市場へのアクセスを拡大",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfOVpQM21Ba0w2azZaR3ZoOWFMWUZsUmxrWkI5a3cyeWduQkZRS0hIU0JjdGJEMFRHckYwYm9jWWpaWXVqekRqZUpPWVpUQm5HOVI4Ymt2RmlrM3lzVU9VNFFBY2hoNXN1c1Q4VkhRdzM?oc=5",
+   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "summary": "米新エネルギー法、太陽光企業に家庭用蓄電池市場へのアクセスを拡大 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "categories": [
+    "solar",
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-28T23:05+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "住宅・自家消費",
+   "storage_topic": "家庭用"
   },
   {
    "id": "a0e4c7cc8a84d965",
@@ -42969,104 +43069,6 @@
    "published": "2026-11-07T10:43+09:00",
    "via": "Googleニュース「系統用蓄電池」",
    "storage_topic": "高圧（特高含む）"
-  },
-  {
-   "id": "40eb7ee30ce01f2a",
-   "title": "【蓄電関連】GBG Technology Japan：電池管理システムがJC-STAR「★1」を取得、系統用蓄電所向け設備のセキュリティ対応を強化",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zN0laZXR5WHF6UlZVVmZ4SnV0R3FxYU1mUHFvd0xuSko5OGZ5X1NnZTd4X1pieDFnRUd5UDdwTjlmZ1dEc0JqWFE4UWZ5N3NJTG9qX05ZLV9DTVFQQlZKYk0xSFRnTWx4ZEpyY1lyYTVSZw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】GBG Technology Japan：電池管理システムがJC-STAR「★1」を取得、系統用蓄電所向け設備のセキュリティ対応を強化 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-07T10:43+09:00",
-   "via": "Googleニュース「蓄電所」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "005d69648765364f",
-   "title": "【太陽光発電】パナソニックHD：ガラス型ペロブスカイト太陽電池の量産を1年前倒し、2029年4月に滋賀県長浜市で本格生産開始",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTVUJIajhvOWdHVmZEXy0wUVdzUjdCZDRNVE1fQUNXN09qdldrcmNqQXgxenJlSUh6TS1vMU9QZU1Cbjh1UzJfeExqNGduZHlpdFdCVlNOVERZbUFEN2h2cjZ0bnJ0OUtyVzZjcjdkUlF3UQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【太陽光発電】パナソニックHD：ガラス型ペロブスカイト太陽電池の量産を1年前倒し、2029年4月に滋賀県長浜市で本格生産開始 みんなの広報宣伝部",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T10:43+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "次世代技術"
-  },
-  {
-   "id": "c9c99901712db43b",
-   "title": "【調査】NEXER Group・RYXTEC：蓄電池の後付けを84.6％が認知せず、導入の最大障壁は費用で61.8",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wTnE0TzBuWmlETVR4dXZfNmNENXA2MEY0YldXT1N0LWY1OFVYeHNJRmZVRmVseUxYTndSY1J5SGRvX0ZmZE50dlF3ZjIwWUpOUkl2Tnp2NF85ajVTWVViMzhzYVU3c2N2SHdxMmNveFJzUQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【調査】NEXER Group・RYXTEC：蓄電池の後付けを84.6％が認知せず、導入の最大障壁は費用で61.8 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-07T10:43+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "f61545aa852ccffc",
-   "title": "【案内】横浜市：岩手県の再エネ施設を巡る事業者向け視察ツアー開催、12月15日から1泊2日で太陽光・水力発電などを見学",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zT2ZXYTdYMUZTb0JYREdGbTBGME9qaEg3cG91TUtGY0wyRmxYdW5ES0tQdnlpZjRfVGtLWGVJOHRGdmJKWlFxbHVCOUNuc3BkblBNSldHeVdlUDFOTmp5ZWJ4UmNKN1dnTXJlM0ZONmVuUQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【案内】横浜市：岩手県の再エネ施設を巡る事業者向け視察ツアー開催、12月15日から1泊2日で太陽光・水力発電などを見学 みんなの広報宣伝部",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T10:43+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "b69eac141fe671d7",
-   "title": "リエン・チエウ・ワード氏がホアヴァン太陽光発電所プロジェクトについて語る。",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM2o2WFBfSEhjNmt1NEVFWlkzU05XWGJLMnMwNWd5VGRpVmcydV9EbGpUa1ZiZktxYXJKbWkzWlZGTUhXOHg4YTBfS0M5WHhLenBQR3pLcXVUOGV6a3Z2SHlmN1dJSW5aQzZyZ0VleWwxMzBDM1RFaHFLbmt2dnpHYk5TUjYxWU1uS19CS3hfRTBJTWVOck9V?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "リエン・チエウ・ワード氏がホアヴァン太陽光発電所プロジェクトについて語る。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T10:40+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
-  },
-  {
-   "id": "f6e9ade66dcc8da8",
-   "title": "パナソニックHD、GSユアサ…蓄電池セクター注目の7銘柄：AI普及が招く電力不足を支える（茂木春輝）",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EVmNjbG5UZDhTbXhUemd5Z3d3UlJsYnd2cHNoOUV4djFwa1lBNExHSmU0aXdhMVJBWnlGay15RU43N2xSbUZ6Njl3WmVpMHB4MnByZHB0dzBtWV9QS1R5dw?oc=5",
-   "source": "Infoseek",
-   "summary": "パナソニックHD、GSユアサ…蓄電池セクター注目の7銘柄：AI普及が招く電力不足を支える（茂木春輝） Infoseek",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-07T08:00+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "その他"
-  },
-  {
-   "id": "3d7ed9bfa2c25e67",
-   "title": "16歳CEOが掲げる「2035年に地上の発電所を不要に」、壮大な宇宙太陽光発電の実現を阻む壁とは？",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00end0Z1ZadXpIR2U3NWhCUHZzZ0t1S1A4Z1lNZi1sVW81OTJmQ2x5WExUZ3lJRkhMVFlsY2hoX0JvRDBQOWVOa2JFMTd4bnFVeEctTmJB?oc=5",
-   "source": "JBpress",
-   "summary": "16歳CEOが掲げる「2035年に地上の発電所を不要に」、壮大な宇宙太陽光発電の実現を阻む壁とは？ JBpress",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T06:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
   }
  ]
 }
