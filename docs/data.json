@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T11:11+09:00",
+ "updated_at": "2027-01-02T17:28+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -20,6 +20,78 @@
  ],
  "items": [
   {
+   "id": "48ce5b1852b38378",
+   "title": "施工面積5割増…屋根にフィルム型太陽電池、日揮HDなどが「シート工法」実証（ニュースイッチ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ceko5QWJXYy1xTnN2bEFrRDBrSjMxNkkydmpKRzdZOWZCQ1VORE5RbmFEQmg4Nmp2N3luVUduM1lXNGtKNm5vdUh2M1c1Skg3QV8yY0s3SFdqaDVjdEJNWVVtSUgxNGw4NmV1TmxaTFF5czdUWjRQWWVLU3RRWjg?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "施工面積5割増…屋根にフィルム型太陽電池、日揮HDなどが「シート工法」実証（ニュースイッチ） Yahoo!ニュース",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2027-01-02T16:04+09:00",
+   "via": "Googleニュース「メガソーラー・ペロブスカイト」",
+   "topic": "次世代技術"
+  },
+  {
+   "id": "795677c8b211c67f",
+   "title": "新エネルギー産業用車両の世界市場（2026年～2032年）、市場規模（リチウムイオン電池、鉛蓄電池、水素燃料電池）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Cd3pQdmNhcFN6YW02SnNIRVpZZVF1RjRUZFFOaEFZb09NUURVMWJ4cnU3T1hFU3E5MC1DeWlmNWRtLVRybnFBTVNCVXdyODA?oc=5",
+   "source": "アットプレス",
+   "summary": "新エネルギー産業用車両の世界市場（2026年～2032年）、市場規模（リチウムイオン電池、鉛蓄電池、水素燃料電池）・分析レポートを発表 アットプレス",
+   "categories": [
+    "storage"
+   ],
+   "type": "release",
+   "published": "2027-01-02T15:30+09:00",
+   "via": "@Press（太陽光・蓄電池）",
+   "storage_topic": "その他",
+   "company": "株式会社マーケットリサーチセンター"
+  },
+  {
+   "id": "824d3cfa1bb75015",
+   "title": "系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlVnQ2NUZEtOOW1ETFdwT1M3cTZDRHBHYXNIYW9qLTJ6cl9VTmpOdjRMUGNXX1dROHE3eWkxeHh4RzZOeXhiOXAwcDNPS25DT3puZkJ4emNnMlgyOHVSNnNJYWx2Z1lXS2MxNUZ5SkdRZ2JmbWZuaXA2dDYzNnBHVEJWRFRkTjVt?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "系統用蓄電池案件の売主と買主をつなぐ取引プラットフォーム「BLUEHOUR」を公開 北海道新聞デジタル",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2027-01-02T15:13+09:00",
+   "via": "Googleニュース「系統用蓄電池」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "83d523f741eb4abe",
+   "title": "系統連系型プレハブキャビンの世界市場（2026年～2032年）、市場規模（太陽光発電用系統連系プレハブキャビン、風力発電用系統連系プレハブキャビン、その他）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44SEVsb2hLdHlfZ3k4eGY5WXNkaGlPa01yY3lRS2hvRDhVYjAwSHd3NjhaS3A2WHM3alc0cG9sdE0zcVdoQjJBVjN6dnA4dWs?oc=5",
+   "source": "アットプレス",
+   "summary": "系統連系型プレハブキャビンの世界市場（2026年～2032年）、市場規模（太陽光発電用系統連系プレハブキャビン、風力発電用系統連系プレハブキャビン、その他）・分析レポートを発表 アットプレス",
+   "categories": [
+    "solar"
+   ],
+   "type": "release",
+   "published": "2027-01-02T15:00+09:00",
+   "via": "@Press（太陽光・蓄電池）",
+   "topic": "発電所・開発",
+   "company": "株式会社マーケットリサーチセンター"
+  },
+  {
+   "id": "5f5d683d8dfee967",
+   "title": "中国、米軍攻撃後もキューバ支援を継続 太陽光発電事業の完成式典",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFM3NaX2hRb3pXS0tfeTFVb3llcFhtSEZ3clVndEoxbE9KSUFaVVFOaUdxOUttb01wMDhGLTNXM1l0dWxwdC0yQXdoOUx2VEU1eExId2xfTnFldVBzUmliMk8tTXVfQ285WmFXag?oc=5",
+   "source": "日本経済新聞",
+   "summary": "中国、米軍攻撃後もキューバ支援を継続 太陽光発電事業の完成式典 日本経済新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2027-01-02T11:50+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
+  {
    "id": "4e8b1e373c6ae71d",
    "title": "30隻の船舶に太陽光発電システムが搭載された。",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3YwajJ2ZXZUaDlLN3hKQWMzTlpTZHppMjdtRmZiWW9fY2lwQ0pCUktRU1Y0RU5PcGJ3cExTYkRoR052VEJ1OFNJRWp4aG53VkRMWDB2MlFlWF91REhnS2hVVVBUU1pfSUVoWDRiU1U1RkhGMXVBOGNhd3pDc3ZaS1hObmpvaXRsYnUxYjVsMUFJMXBlNGtvUTBB?oc=5",
@@ -32,6 +104,20 @@
    "published": "2027-01-02T09:45+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "その他"
+  },
+  {
+   "id": "b2d405badf3d55ab",
+   "title": "新型モジュール採用の「塩田・太陽光発電相互補完」プロジェクト 中国最大級、天津で稼働開始",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2bGJYeGRsOUo2RGpjbHA4N2Z3SFVBY0JGUEtVaVhqQ1FBQzRYb0UxTTUxejJGMHJJNWVyajRxSTBRN2dmSjNwaW5uRUJsTUU4UTBhZWZxMk9PNUZOeEwxeFQtMlE2dw?oc=5",
+   "source": "CGTN Japanese",
+   "summary": "新型モジュール採用の「塩田・太陽光発電相互補完」プロジェクト 中国最大級、天津で稼働開始 CGTN Japanese",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2027-01-02T00:41+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "発電所・開発"
   },
   {
    "id": "c5b88895f2d45024",
@@ -1043,6 +1129,20 @@
    "storage_topic": "その他"
   },
   {
+   "id": "122cbc94020b2015",
+   "title": "ジェイホールディングス[2721]：荘川蓄電所の開発進捗に関するお知らせ（系統連系・受電開始） 2026年12月29日(適時開示) ：日経会社情報DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Qdm9KemVKdHNlOXR6Umwtb2tiYUxZUTZNaEZZUXpZTUUtMjBtdDdXMzBFdEdQSHVKcGt4NWhCTjR4bzkyOFRCVEpNV0J1S19ZNl9BQVg0Sl9mOG13Mno2azVQZVdCbVhEMXc?oc=5",
+   "source": "日本経済新聞",
+   "summary": "ジェイホールディングス[2721]：荘川蓄電所の開発進捗に関するお知らせ（系統連系・受電開始） 2026年12月29日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-29T14:00+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
    "id": "792b09c98cb3391e",
    "title": "エナジーサプライ、2026年上半期（1月～6月）ベストパートナー賞をカナディアン・ソーラー・ジャパン（株）より受賞",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTMkN6dVVTZmh0SjhXZzRZSGUwNGhVblhnYzF0TDlTRTdaUTNoZmJBSlY5a0w2eXVLanlHbjJFM2N3cTBLZ0JBbmMtQUJPejJQdUE?oc=5",
@@ -1508,6 +1608,20 @@
    ],
    "type": "news",
    "published": "2026-12-28T17:08+09:00",
+   "via": "Googleニュース「蓄電所」",
+   "storage_topic": "その他"
+  },
+  {
+   "id": "b87946e806d67c77",
+   "title": "TAOKE ENERGY、群馬と岡山で系統用蓄電所が系統連系を完了",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5T1FNMjlPbE9FdXBES0h2dENWc0tpZnpmcnlLLW5XZTdZcG5ZdWNNd29IVEtaRk9YZzd4eTNhVlNEcWtsYW53OWtWVEpMUnVLMWpGTTBOVXpFOU5zMlFrMXAzN01yenc?oc=5",
+   "source": "山陽新聞",
+   "summary": "TAOKE ENERGY、群馬と岡山で系統用蓄電所が系統連系を完了 山陽新聞",
+   "categories": [
+    "storage"
+   ],
+   "type": "news",
+   "published": "2026-12-28T17:00+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
   },
@@ -42957,118 +43071,6 @@
    "published": "2026-11-08T09:21+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "政策・制度"
-  },
-  {
-   "id": "ce855d6b8dfaebe8",
-   "title": "【海外】Sungrow：豪展示会で家庭用蓄電システム「PowerHarbour」を初披露、最大120kWhの構成と産業・系統向け製品を紹介",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8weExnV0pCUG9NZk11TkV3OWJXRVBRdVc4ZHlDdlJrT1FZMWpxRGt4dWlQRlloOUNFZmxidUZFNE9sS2dId2w0b3VZVXk3RWRpMHNkSjVvdm9ISDBkUjZSSnF5Ylphdlo3Sy1haWxsZVNuZw?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【海外】Sungrow：豪展示会で家庭用蓄電システム「PowerHarbour」を初披露、最大120kWhの構成と産業・系統向け製品を紹介 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-08T07:35+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "storage_topic": "家庭用"
-  },
-  {
-   "id": "4cf75fc869dd8564",
-   "title": "臼杵市の営農型太陽光発電施設でショウガ生育状況など調査 大分短期大学生ら、パネルなしと比較",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55QXFGWWo2b0Z5c3c3MHZkX3hhcnk5RHh2bnRRYXpGSVliR1JNejE2VjlCTzE4SXpNODFHOFFBYmpja2hpbXZDbFFnbDRmUTNyZGIzQnBjWXpTMEVpZW5qYWdMd3dPb0xTejhZYWZENGhHR2k5NUHSAYIBQVVfeXFMTTlXZTV3T2dudVJtTEYxbFRZczM1aW1OTjgzaUFoclR0WW1sZGE3eWJGTDNwLTBXLTg5R3k3Vlhxc3dXUENJcnE1WWtlR1QtNGkyU3FpZGtFZmNNazFwVEZfU1U0a0l3UGRWcVRzY1RKeVVBUjJSMGNQQmNnYnI3RXdNdw?oc=5",
-   "source": "大分合同新聞",
-   "summary": "臼杵市の営農型太陽光発電施設でショウガ生育状況など調査 大分短期大学生ら、パネルなしと比較 大分合同新聞",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-08T03:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "営農型"
-  },
-  {
-   "id": "d32841f8d99386aa",
-   "title": "屋上太陽光発電の推進：地域ごとの目標設定",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVTSEt0XzIyWmhPbnk5QU5wY2lxdzM2OFpjTWtQN0NsMEh2Um9KSGlTS3N1cGdRQzVlZUk4T3pZdE45WlU4YTBIdmJvT0pSY2VTc2RiRmUtVzFNQmF1RmpTT1YtU1hnbnhrd3pLSHBlZGhHMDg4dDJUbE1PVWRKdEFVTnhUeGtiMnQzRE5BZ1p0VDg?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "屋上太陽光発電の推進：地域ごとの目標設定 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T23:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "35ba1c84db3c74b5",
-   "title": "太陽光発電：アジアにおける新たなエネルギー競争。",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95cGRtMURibHdMc1ZiTDh1Q1dpazNkOXE1MnFsQktyaWFXMU5rRFk4djhwVDVaclBvTDljcFhGUHM0NGtPN3RvUlI0RV84UmJiTnRvLVVjXzFzSEY5NWI3U2UwdzZoWHBWLUpZVnlPUDhmZmFaU3J5QVlINWs?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "太陽光発電：アジアにおける新たなエネルギー競争。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T20:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "514d43e16a11b04e",
-   "title": "フォン・クアン氏は、太陽光発電式の照明で農村部の道路を照らしている。",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjNwRDRNcHV6eHVWUjcySk5YcllTd0N3TkphQ0dYcVg1VW0xLWlqeG9tUHZNUnMyVE5EenNQR1ZpcVdCc1Y3N2M1eE43eTNnRFRLX1lvS1diX3VSSi1LcHpodnpseWR3dnZYRDZXTEc1eTVUMzh1SU4tSGFVZlhnZkpGOUgxalI2WmNSOC03WQ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "フォン・クアン氏は、太陽光発電式の照明で農村部の道路を照らしている。 Vietnam.vn",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T19:35+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "760e679893c0ccb5",
-   "title": "UAE、2031年までに世界最大の太陽光発電国に＝IEA報告 - ニュースと統計",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkNWSlJQbzFfT2o0N0gyZjNUb01PR0QybzRxSHJYSlNJX3Z6TktGeU1GdkRfZ3VPa1Z6cG5RdUZCcFlBcHpvdjJna18ycGNfaTlYWE1LNDlxWmc5TVI0ZDlTZThUMVJhWGRxUGFHQWZ5TzlrWTBNb0NQejcxSEVyUlRIZjU2aDh4a0d2eHY2WDdFU0cwQlZyMDZRTmwxOXkyR2dsTEc1Rm1BMUxkXzZqVG5zRlJ0N1U?oc=5",
-   "source": "IndexBox",
-   "summary": "UAE、2031年までに世界最大の太陽光発電国に＝IEA報告 - ニュースと統計 IndexBox",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T19:00+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "21275b04706cb029",
-   "title": "太陽光発電を交流に変換する「パワーコンディショナ」は世界トップクラスの技術！ TMEIC【傑作選】",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nVUlFcC1iZDRlTzBTSFlVWGdLalowLUoxV3g5RUZzck5kTlp0SG9PdHRiQ0ZOQ3ZFeDJsZEY1bkV5TmtkN0xaOTRhWQ?oc=5",
-   "source": "TVer",
-   "summary": "太陽光発電を交流に変換する「パワーコンディショナ」は世界トップクラスの技術！ TMEIC【傑作選】 TVer",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T17:17+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "920d8fd08c6eb25c",
-   "title": "「バルコニーが発電所に！」広島の既存賃貸ビルで超軽量・超薄型の太陽光パネル「ペラペラ太陽光」実証開始",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VSXZGcmVRSml0R09XLUdYc3RDUlZoUnpNM2xGNkg0Wm8zdVQ0LVdWNndjUFhuSDl2bGx3MEhTUS1VcmdRNXZLVENLZmJCdHRVQXlSNlJUU3JHQ01RR2F2alV3VzBOVUk?oc=5",
-   "source": "健美家",
-   "summary": "「バルコニーが発電所に！」広島の既存賃貸ビルで超軽量・超薄型の太陽光パネル「ペラペラ太陽光」実証開始 健美家",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T15:04+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "発電所・開発"
   }
  ]
 }
