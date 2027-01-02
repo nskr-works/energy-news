@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:59+09:00",
+ "updated_at": "2027-01-02T11:11+09:00",
  "solar_topics": [
   "トラブル・地域",
   "営農型",
@@ -19,6 +19,20 @@
   "その他"
  ],
  "items": [
+  {
+   "id": "4e8b1e373c6ae71d",
+   "title": "30隻の船舶に太陽光発電システムが搭載された。",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3YwajJ2ZXZUaDlLN3hKQWMzTlpTZHppMjdtRmZiWW9fY2lwQ0pCUktRU1Y0RU5PcGJ3cExTYkRoR052VEJ1OFNJRWp4aG53VkRMWDB2MlFlWF91REhnS2hVVVBUU1pfSUVoWDRiU1U1RkhGMXVBOGNhd3pDc3ZaS1hObmpvaXRsYnUxYjVsMUFJMXBlNGtvUTBB?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "30隻の船舶に太陽光発電システムが搭載された。 Vietnam.vn",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2027-01-02T09:45+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
+  },
   {
    "id": "c5b88895f2d45024",
    "title": "電力運用へ松江に蓄電所建設 ちゅうぎんエナジー、２６年度中に",
@@ -89,6 +103,20 @@
    "published": "2027-01-01T10:43+09:00",
    "via": "Googleニュース「蓄電所」",
    "storage_topic": "その他"
+  },
+  {
+   "id": "910af413fe5f6e91",
+   "title": "岐阜の巨大ソーラー解体へ 東海道新幹線沿いの「シンボル」",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHbDRtUEs2dkxZQ2t6WGRGMTYyRXc1Zjd2djU2UXdmVVl0T0JKYmdWMzA3Qk1yd1dlZC1hLTBYZ3o2XzdVUFMwSWlTdkhYSUtNa3YxalVGUHBoUQ?oc=5",
+   "source": "山陽新聞",
+   "summary": "岐阜の巨大ソーラー解体へ 東海道新幹線沿いの「シンボル」 山陽新聞",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2027-01-01T08:54+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "f55109175b796d50",
@@ -2681,6 +2709,20 @@
    "via": "Googleニュース「蓄電所」",
    "topic": "発電所・開発",
    "storage_topic": "その他"
+  },
+  {
+   "id": "2bd1d81ae8e044cf",
+   "title": "有機薄膜太陽電池の非常用電源発売",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ma2xiYUlLRVBFQnZPMjkwV2ZWaGFHSFR2Sy1RZ3hNOGVTMjIzWUdnYVhXMzMxd3JjcEdrMG82NzBVU0JjN1I3QUlkZUFLbDIwb0ZfVVB0X1U?oc=5",
+   "source": "www.pveye.jp",
+   "summary": "有機薄膜太陽電池の非常用電源発売 www.pveye.jp",
+   "categories": [
+    "solar"
+   ],
+   "type": "news",
+   "published": "2026-12-26T15:07+09:00",
+   "via": "Googleニュース「太陽光発電」",
+   "topic": "その他"
   },
   {
    "id": "5e284dfadf63354c",
@@ -43027,48 +43069,6 @@
    "published": "2026-11-07T15:04+09:00",
    "via": "Googleニュース「太陽光発電」",
    "topic": "発電所・開発"
-  },
-  {
-   "id": "b3f437682735f024",
-   "title": "中国、太陽光発電の導入量が石炭火力を逆転も利用率は数年連続で低下、業界は「価格シグナル主導の消費」を訴え",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IbHVIa0VZRlFBWTNlSHhtZTJPa2VCd19PbUF1TUkxUUNYWl9qYXZiWDF5b2xPVmxiRzhCdDllaU0zZ3FNUENYT0JldmZmUGFJeF9ZX180S0ZUeE9KZ0UyRWlnSlVXX1VyVXh3eHhMd2tWTWJC?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "中国、太陽光発電の導入量が石炭火力を逆転も利用率は数年連続で低下、業界は「価格シグナル主導の消費」を訴え BigGo ファイナンス",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T13:35+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "市場・企業"
-  },
-  {
-   "id": "ea9b973612d01a75",
-   "title": "トルコの5000億ドルエネルギー計画：2040年までに太陽光・風力175GW、電気自動車2000万台 - ニュースと統計",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGhMOUljQjFWWUFOOFl2OHloLXlPNDl5NFNDQVVtSnkxVnZhNEpMamE0aThSUk9wUXVLd2pfYldRR0tVRk9ocVJLQnptazBSelpzYVJLWkt0MHNTU002X1U1MkRrekh1WnlqZmpfMVJUZ05xTDE2OGl6b0t5Zm9IdkN2cmQ3UVFFVGdNNndOMGVtTEEyZ2hYcFdXQUFpcDlZSDNCdVpodUd5dmx4dFJjQUFxZzZldw?oc=5",
-   "source": "IndexBox",
-   "summary": "トルコの5000億ドルエネルギー計画：2040年までに太陽光・風力175GW、電気自動車2000万台 - ニュースと統計 IndexBox",
-   "categories": [
-    "solar"
-   ],
-   "type": "news",
-   "published": "2026-11-07T13:30+09:00",
-   "via": "Googleニュース「太陽光発電」",
-   "topic": "その他"
-  },
-  {
-   "id": "440ccfa38bcea837",
-   "title": "【蓄電関連】カンエイ・TERAS・Bluefield Energy：出力2MWの系統用蓄電所を共同開発、AI活用の市場運用と非常用電源を両立",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tQjE5ZU1OcXNjaThJSGR6LUpPWDVnY3Z5T0lacGtpdVNja2stTUFNeDBGTDJ6ZFdWN1JINkswNGVFNWk3aHE4UXY2UWJ0TGRTUzdXX1Ewb09qVmdUSWU5Qy1kSjU0MmtzcWE3b0FGRVRNQQ?oc=5",
-   "source": "みんなの広報宣伝部",
-   "summary": "【蓄電関連】カンエイ・TERAS・Bluefield Energy：出力2MWの系統用蓄電所を共同開発、AI活用の市場運用と非常用電源を両立 みんなの広報宣伝部",
-   "categories": [
-    "storage"
-   ],
-   "type": "news",
-   "published": "2026-11-07T10:43+09:00",
-   "via": "Googleニュース「系統用蓄電池」",
-   "storage_topic": "高圧（特高含む）"
   }
  ]
 }
